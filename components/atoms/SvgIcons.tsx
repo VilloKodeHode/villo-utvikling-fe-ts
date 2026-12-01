@@ -1,6 +1,7 @@
 export const ArrowRightIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className={`
             fill-light-ash group-hover:fill-light-snow
             dark:fill-dark-frost
@@ -17,6 +18,7 @@ export const ArrowRightIcon = () => {
 export const ExternalLinkIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className={`
         fill-light-ash group-hover:fill-light-snow dark:fill-dark-frost absolute inline-block w-5 h-5 m-auto ml-1 
         transition-all duration-200 right-4 opacity-90 group-hover:w-6 group-hover:h-6 group-hover:-translate-y-1 group-hover:translate-x-1`}
@@ -33,6 +35,7 @@ export const ExternalLinkIcon = () => {
 export const SendIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className="inline-block w-5 h-5 m-auto ml-1 transition-all duration-200 opacity-70 group-hover:rotate-[405deg] group-hover:opacity-100 group-hover:ml-2 group-hover:w-5 group-hover:h-5 group-hover:animate-pulse stroke-light-ash
             dark:stroke-dark-frost"
       width="218"
@@ -50,38 +53,10 @@ export const SendIcon = () => {
   );
 };
 
-export const EmailIcon = () => {
-  return (
-    <svg
-      className="inline-block w-5 h-5 m-auto ml-2 transition-all duration-200 group-hover:translate-x-1/2 group-hover:-translate-y-1/4 opacity-90 group-hover:rotate-45 group-hover:opacity-100 group-hover:ml-2 group-hover:w-5 group-hover:h-5 group-hover:animate-pulse"
-      width="267"
-      height="200"
-      viewBox="0 0 267 200"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg">
-      <path d="M253.65 0.0877447C252.513 -0.0292482 251.367 -0.0292482 250.229 0.0877447H16.6042C15.1069 0.110777 13.6195 0.334914 12.182 0.754118L132.749 120.618L253.65 0.0877447Z" />
-      <path d="M265.999 11.666L144.514 132.446C141.387 135.549 137.158 137.291 132.749 137.291C128.34 137.291 124.111 135.549 120.984 132.446L0.584063 12.5823C0.213929 13.9404 0.0176778 15.3398 0 16.7471V183.341C0 187.759 1.75814 191.996 4.88766 195.121C8.01717 198.245 12.2617 200 16.6875 200H250.312C254.738 200 258.983 198.245 262.112 195.121C265.242 191.996 267 187.759 267 183.341V16.7471C266.934 15.0117 266.596 13.2973 265.999 11.666ZM28.1184 183.341H16.5206V171.429L77.1797 111.372L88.9444 123.117L28.1184 183.341ZM250.146 183.341H238.464L177.638 123.117L189.403 111.372L250.062 171.429L250.146 183.341Z" />
-    </svg>
-  );
-};
-
-export const WorkIcon = () => {
-  return (
-    <svg
-      className="inline-block w-5 h-5 m-auto ml-2 transition-all duration-200 group-hover:-translate-y-1/2 group-hover:animate-cookie-shake opacity-90 group-hover:opacity-100 group-hover:ml-2 group-hover:w-5 group-hover:h-5"
-      width="210"
-      height="200"
-      viewBox="0 0 210 200"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg">
-      <path d="M21 200C15.225 200 10.283 197.94 6.174 193.821C2.065 189.702 0.007 184.744 0 178.947V63.1579C0 57.3684 2.058 52.414 6.174 48.2947C10.29 44.1754 15.232 42.1123 21 42.1053H63V21.0526C63 15.2632 65.058 10.3088 69.174 6.18947C73.29 2.07018 78.232 0.00701754 84 0H126C131.775 0 136.72 2.06316 140.836 6.18947C144.952 10.3158 147.007 15.2702 147 21.0526V42.1053H189C194.775 42.1053 199.72 44.1684 203.836 48.2947C207.952 52.421 210.007 57.3754 210 63.1579V178.947C210 184.737 207.945 189.695 203.836 193.821C199.727 197.947 194.782 200.007 189 200H21ZM21 178.947H189V63.1579H21V178.947ZM84 42.1053H126V21.0526H84V42.1053Z" />
-    </svg>
-  );
-};
-
 export const SettingIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className={`transition-all stroke-3 cursor-pointer h-[32px] md:h-[46px] flex w-fit stroke-light-obsidian fill-light-charcoal/80 hover:fill-light-charcoal/100 dark:stroke-dark-ice dark:fill-dark-glacier/70 dark:hover:fill-dark-glacier/100 duration-300`}
       width="200"
       height="200"
@@ -112,6 +87,7 @@ export const SettingIcon = () => {
 export const CrossIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className={`fill-light-violet dark:fill-dark-lavender hover:opacity-70 transition duration-500 w-10 h-10`}
       width="200"
       height="200"
@@ -126,6 +102,7 @@ export const CrossIcon = () => {
 export const HamburgerIcon = () => {
   return (
     <svg
+      aria-hidden="true"
       className="h-10 w-10 stroke-light-violet dark:stroke-dark-lavender"
       width="283"
       height="220"

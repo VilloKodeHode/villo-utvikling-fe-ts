@@ -6,7 +6,7 @@ import {
   ThemedPLarge,
 } from "@components/atoms/ThemedText";
 import type { ComponentProps } from "@app-types/PageProps";
-import Image from "next/legacy/image";
+import Image from "next/image";
 
 export const TextAndImageSection = ({ content }: ComponentProps) => {
   //TODO Make wider
@@ -40,18 +40,14 @@ export const TextAndImageSection = ({ content }: ComponentProps) => {
   );
 };
 
+// The intro sections hold each page's H1 (the largest content on screen),
+// so they render without an entrance animation to keep first paint fast.
 export const IntroSection = ({ content }: ComponentProps) => {
   return (
     <section className="grid items-center max-w-6xl justify-center w-full min-h-[calc(100dvh-160px)]">
-      <div className="animate-page-appear-right">
-        <div
-          className={`sm:rounded-lg grid transition-colors duration-1000
-          `}>
-          <div className={`h-full flex flex-col gap-2 md:gap-4`}>
-            <ThemedH1 className="">{content?.title}</ThemedH1>
-            <ThemedPLarge className="">{content?.description}</ThemedPLarge>
-          </div>
-        </div>
+      <div className="h-full flex flex-col gap-2 md:gap-4">
+        <ThemedH1>{content?.title}</ThemedH1>
+        <ThemedPLarge>{content?.description}</ThemedPLarge>
       </div>
     </section>
   );
@@ -60,16 +56,10 @@ export const IntroSection = ({ content }: ComponentProps) => {
 export const AltIntroSection = ({ content }: ComponentProps) => {
   return (
     <section className="grid items-center max-w-6xl justify-center w-full min-h-[calc(100dvh-160px)]">
-      <div className="animate-page-appear-right">
-        <div
-          className={`sm:rounded-lg grid transition-colors duration-1000
-          `}>
-          <div className={`h-full flex flex-col gap-2 md:gap-4`}>
-            <ThemedH1 className="">{content?.title}</ThemedH1>
-            <ThemedPLarge className="">{content?.paragraphOne}</ThemedPLarge>
-            <ThemedPLarge className="">{content?.paragraphTwo}</ThemedPLarge>
-          </div>
-        </div>
+      <div className="h-full flex flex-col gap-2 md:gap-4">
+        <ThemedH1>{content?.title}</ThemedH1>
+        <ThemedPLarge>{content?.paragraphOne}</ThemedPLarge>
+        <ThemedPLarge>{content?.paragraphTwo}</ThemedPLarge>
       </div>
     </section>
   );

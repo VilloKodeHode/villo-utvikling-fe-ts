@@ -1,7 +1,6 @@
 "use client";
 
 import { AddScrollToElement } from "@utils/handleScroll";
-// import { MouseOpacityEffect } from "@utils/mouseOpacityEffect";
 import { ThemeProvider } from "next-themes";
 
 export const AppUserProvider = ({
@@ -10,11 +9,6 @@ export const AppUserProvider = ({
   children: React.ReactNode;
 }) => {
   AddScrollToElement();
-  // MouseOpacityEffect();
 
-  return (
-    <ThemeProvider>
-      {children}
-    </ThemeProvider>
-  );
+  return <ThemeProvider>{children}</ThemeProvider>;
 };

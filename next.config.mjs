@@ -3,9 +3,31 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin();
 
+const productionHost = [
+  { type: "host", value: "(?:www\\.)?villoutvikling\\.(?:no|com)" },
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // your custom Next.js config here (i18n, images, etc)
+  // Locale-prefixed URLs (/no/..., /en/...) are not used in production.
+  // Send them straight to the right domain with a permanent redirect,
+  // instead of next-intl's temporary redirect chain.
+  async redirects() {
+    return [
+      {
+        source: "/no/:path*",
+        has: productionHost,
+        destination: "https://www.villoutvikling.no/:path*",
+        permanent: true,
+      },
+      {
+        source: "/en/:path*",
+        has: productionHost,
+        destination: "https://www.villoutvikling.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 // Enable analyzer conditionally

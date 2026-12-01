@@ -1,6 +1,6 @@
 //Component for displaying project layout
 
-import Image from "next/legacy/image";
+import Image from "next/image";
 import Link from "next/link";
 import { ExternalCTA } from "@components/atoms/Buttons";
 import { ThemedH5, ThemedP } from "@components/atoms/ThemedText";
@@ -19,7 +19,7 @@ export default function ProjectCards({ content }: ComponentProps) {
             `}>
             <Image
               className="object-cover object-center w-full h-48"
-              src={project.src ? project.src : "/logo/logo-lightmode.svg"}
+              src={project.src ? project.src : "/images/logo/logo-lightmode.svg"}
               alt={project.projectName}
               width={400}
               height={300}
@@ -27,14 +27,19 @@ export default function ProjectCards({ content }: ComponentProps) {
           </div>
 
           <div className="h-full p-6">
-            <ThemedH5 className="font-bold">{project.projectName}</ThemedH5>
+            <ThemedH5
+              as="h3"
+              className="font-bold">
+              {project.projectName}
+            </ThemedH5>
             <ThemedP>{project.description}</ThemedP>
           </div>
           <div className="max-w-fit p-4">
             <Link
-              className="w-fit h-fit"
+              className="block w-fit h-fit rounded-full"
               href={project.href}
-              target="_blank">
+              target="_blank"
+              rel="noopener noreferrer">
               <ExternalCTA>{content.cta}</ExternalCTA>
             </Link>
           </div>

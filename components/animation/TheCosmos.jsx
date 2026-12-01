@@ -2,7 +2,6 @@
 
 import { Canvas } from "@react-three/fiber";
 import dynamic from "next/dynamic";
-import { usePathname } from "next/navigation";
 import { Suspense } from "react";
 // import { Nebula } from "./components/Nebula";
 // import { ArrowDownConstellation } from "./components/ArrowDownConstellation";
@@ -27,11 +26,6 @@ const Nebula = dynamic(
 );
 
 export const TheCosmos = () => {
-  const pathname = usePathname();
-
-  // const shouldRender = pathname !== "/";
-
-  // if (!shouldRender) return null;
   return (
     <div className="fixed top-0 left-0 -z-10 w-full h-full pointer-events-none animate-cosmos-appear">
       <Canvas

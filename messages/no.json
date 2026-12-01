@@ -1,4 +1,82 @@
 {
+  "metadata": {
+    "home": {
+      "title": "Villo Utvikling – nettsider for bedrifter i Vestfold og Telemark",
+      "description": "Villo Utvikling lager raske, mobilvennlige nettsider for bedrifter, klubber og privatpersoner. Lokal webutvikler i Stokke i Vestfold."
+    },
+    "about": {
+      "title": "Om Joakim Villo, webutvikler",
+      "description": "Bli kjent med Joakim Villo, webutvikleren bak Villo Utvikling: bakgrunn, teknologiene jeg bruker og personlige prosjekter."
+    },
+    "services": {
+      "title": "Tjenester innen webutvikling",
+      "description": "Nettsider, søkemotoroptimalisering, nettinnhold, CMS og integrasjon med sosiale medier fra Villo Utvikling."
+    },
+    "serviceDetails": {
+      "website": {
+        "title": "Ny nettside",
+        "description": "En rask, sikker og mobilvennlig nettside, med ferdig pris avtalt før prosjektet starter."
+      },
+      "SEO": {
+        "title": "Søkemotoroptimalisering (SEO)",
+        "description": "Bli lettere å finne på Google med teknisk SEO, lokal SEO og bedre innhold på nettsiden."
+      },
+      "webcontent": {
+        "title": "Nettinnhold",
+        "description": "Engasjerende tekst og visuelt innhold til nettsiden din, tilpasset målgruppen og målene dine."
+      },
+      "CMS": {
+        "title": "Innholdshåndteringssystem (CMS)",
+        "description": "Oppdater tekst, bilder og annet innhold på nettsiden selv, uten teknisk kunnskap."
+      },
+      "sosialmedia_integration": {
+        "title": "Integrasjon med sosiale medier",
+        "description": "Vis innhold fra Instagram, Facebook og andre sosiale medier direkte på nettsiden din."
+      }
+    },
+    "portfolio": {
+      "title": "Portefølje",
+      "description": "Kundeprosjekter, erfaring og tilbakemeldinger fra kundene til Villo Utvikling."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "description": "Ta kontakt med Villo Utvikling om ny nettside, SEO eller nettinnhold."
+    }
+  },
+  "business": {
+    "name": "Villo Utvikling",
+    "founder": "Joakim Villo",
+    "description": "Webutvikler i Stokke i Vestfold som lager nettsider for bedrifter, klubber og privatpersoner.",
+    "email": "villokodehode@gmail.com",
+    "phone": "+4793285044",
+    "phoneDisplay": "+47 932 850 44",
+    "streetAddress": "Pikåsveien 1D",
+    "postalCode": "3160",
+    "locality": "Stokke",
+    "region": "Vestfold",
+    "areaServed": ["Vestfold", "Telemark"],
+    "sameAs": [
+      "https://www.linkedin.com/in/joakim-villo-71b814a1/",
+      "https://github.com/VilloKodeHode",
+      "https://www.facebook.com/profile.php?id=61565977223570"
+    ]
+  },
+  "ui": {
+    "skipToContent": "Hopp til hovedinnholdet",
+    "mainNavigation": "Hovedmeny",
+    "openMenu": "Åpne meny",
+    "closeMenu": "Lukk meny",
+    "toggleTheme": "Bytt mellom lyst og mørkt tema",
+    "settings": "Vis innstillinger",
+    "chooseLanguage": "Velg språk",
+    "languages": { "no": "Norsk", "en": "English" },
+    "homeLink": "Villo Utvikling – gå til forsiden",
+    "scrollToTop": "Til toppen av siden",
+    "contactPage": "Gå til kontaktskjemaet",
+    "github": "Joakim Villo på GitHub (åpnes i ny fane)",
+    "linkedin": "Joakim Villo på LinkedIn (åpnes i ny fane)",
+    "facebook": "Joakim Villo på Facebook (åpnes i ny fane)"
+  },
   "heroSection": {
     "slogan": "Smarte nettsider. Klare resultater.",
     "title": "Profesjonell webutvikling og moderne nettsider for bedrifter, klubber og privatpersoner",
@@ -117,7 +195,7 @@
 
       "top_paragraph": "Jeg lager nettsider som er optimalisert for best mulig brukeropplevelse og trafikk på nettet. Den nyeste teknologien blir brukt for å sikre at nettsiden din er rask, moderne og responsiv. Som profesjonell nettsidedesigner spesialiserer jeg meg på å lage imponerende og funksjonelle nettsteder som tilpasses dine unike behov og mål.",
 
-      "middle_title": "Hvorfor du burde velge meg som din nettside-utvikler...",
+      "middle_title": "Hvorfor du bør velge meg som nettsideutvikler...",
 
       "bullitins": [
         {
@@ -137,7 +215,7 @@
         },
         {
           "title": "Brukervennlig database",
-          "description": "Ved behov integreres en database slik at du kan oppdatere innholdet på siden selv ved behov.",
+          "description": "Ved behov integreres en database slik at du kan oppdatere innholdet på siden selv.",
           "icon": "🏢"
         },
         {
@@ -147,19 +225,19 @@
         },
         {
           "title": "Full support",
-          "description": "Du får opplæring på hvordan du kan styre innhold og utseende på nettsiden din via en innholdshåndteringssystem.",
+          "description": "Du får opplæring på hvordan du kan styre innhold og utseende på nettsiden din via et innholdshåndteringssystem.",
           "icon": "👨🏼‍🏫"
         }
       ],
       "bottom_paragraphs": [
         "Med års erfaring innen feltet forstår jeg betydningen av en sterk tilstedeværelse på nett i dagens digitale tidsalder. Mine tjenester er skreddersydd for enkeltpersoner og bedrifter som ønsker å etablere eller forbedre sin online tilstedeværelse. Jeg tar en personlig tilnærming til hvert prosjekt, slik at nettstedet ditt ikke bare ser visuelt tiltalende ut, men også fungerer sømløst på alle enheter.",
-        "Enten du lanserer en helt ny nettside eller ønsker å fornye den eksisterende, er jeg her for å gjøre din visjon til virkelighet. Fra brukervennlig navigasjon til iøynefallende designelementer, legger jeg nøye vekt på hver detalj. La oss samarbeide for å skape en nettside som ikke bare gjenspeiler merket ditt, men også gir resultater og etterlater et varig inntrykk på dine besøkende"
+        "Enten du lanserer en helt ny nettside eller ønsker å fornye den eksisterende, er jeg her for å gjøre din visjon til virkelighet. Fra brukervennlig navigasjon til iøynefallende designelementer, legger jeg nøye vekt på hver detalj. La oss samarbeide for å skape en nettside som ikke bare gjenspeiler merket ditt, men også gir resultater og etterlater et varig inntrykk på dine besøkende."
       ]
     },
     "SEO": {
       "top_title": "Trenger du mer besøkende på siden?",
 
-      "top_paragraph": "Ønsker du å øke synligheten på nettet og tiltrekke trafikk til nettsiden din? Våre tilpassede SEO-tjenester er skapt for dine spesifikke forretningsmål. Enten du ønsker å oppnå topp rangering på Google eller dominere det lokale markedet, er vi eksperter på nøkkelordoptimalisering, on-page og off-page SEO-teknikker, samt innholdsforbedring. I tillegg gir vår gjennomsiktige rapportering deg muligheten til å følge fremgangen og se konkrete resultater",
+      "top_paragraph": "Ønsker du å øke synligheten på nettet og tiltrekke trafikk til nettsiden din? Mine tilpassede SEO-tjenester er laget for dine spesifikke forretningsmål. Enten du ønsker å oppnå topp rangering på Google eller dominere det lokale markedet, er jeg ekspert på nøkkelordoptimalisering, on-page og off-page SEO-teknikker, samt innholdsforbedring. I tillegg gir gjennomsiktig rapportering deg muligheten til å følge fremgangen og se konkrete resultater.",
 
       "middle_title": "Hvorfor velge meg til å oppgradere din SEO...",
 
@@ -196,15 +274,15 @@
         }
       ],
       "bottom_paragraphs": [
-        "Å velge meg betyr suksess. Vi tilpasser SEO-løsninger eksklusivt for din bedrift, forbedrer nettsidens innhold og struktur for høyere rangering. Vår ekspertise omfatter lokale SEO-strategier, transparent rapportering og maksimal online suksess. Med meg øker du trafikken og blir mer synlig for brukere. Velkommen til å forbedre din online tilstedeværelse.",
-        "Ikke la nettsiden din forbli ubemerket. Forbedre din online synlighet, øk organisk trafikk og forbedre konverteringer med våre ekspert SEO-tjenester. Ta kontakt i dag for å diskutere hvordan vi kan forbedre din SEO-strategi og løfte din bedrift til nye høyder i den digitale verden."
+        "Å velge meg betyr suksess. Jeg tilpasser SEO-løsninger eksklusivt for din bedrift og forbedrer nettsidens innhold og struktur for høyere rangering. Min ekspertise omfatter lokale SEO-strategier, transparent rapportering og maksimal online suksess. Med meg øker du trafikken og blir mer synlig for brukere. Velkommen til å forbedre din online tilstedeværelse.",
+        "Ikke la nettsiden din forbli ubemerket. Forbedre din online synlighet, øk organisk trafikk og forbedre konverteringer med profesjonelle SEO-tjenester. Ta kontakt i dag for å diskutere hvordan jeg kan forbedre din SEO-strategi og løfte din bedrift til nye høyder i den digitale verden."
       ]
     },
 
     "webcontent": {
       "top_title": "Trenger du nettinnhold?",
 
-      "top_paragraph": "Levering av engasjerende og innflytelsesrik webinnhold er min ekspertise. Jeg forstår at innholdet på nettstedet ditt spiller en avgjørende rolle i å tiltrekke og beholde besøkende. Med en lidenskap for effektiv kommunikasjon og en evne for kreativitet, tilbyr jeg profesjonelle tjenester innen webinnholdsskaping til bedrifter og enkeltpersoner som ønsker å skape et varig inntrykk på nettet.",
+      "top_paragraph": "Levering av engasjerende og innflytelsesrikt webinnhold er min ekspertise. Jeg forstår at innholdet på nettstedet ditt spiller en avgjørende rolle i å tiltrekke og beholde besøkende. Med en lidenskap for effektiv kommunikasjon og en evne for kreativitet, tilbyr jeg profesjonelle tjenester innen webinnholdsskaping til bedrifter og enkeltpersoner som ønsker å skape et varig inntrykk på nettet.",
 
       "middle_title": "Hvorfor velge meg som din nettinnhold-skaper...",
 
@@ -231,7 +309,7 @@
         },
         {
           "title": "Responsivt innhold",
-          "description": "Fungerer sømløst på ulike enheter og skjermstørrelse.",
+          "description": "Fungerer sømløst på ulike enheter og skjermstørrelser.",
           "icon": "📱"
         },
         {
@@ -249,9 +327,9 @@
     "CMS": {
       "top_title": "Få brukervennlig kontroll på innholdet på din nettside!",
 
-      "top_paragraph": "Ved å koble til en database til nettsiden din kan du enkelt gjennom et brukervennlig grensesnitt endre på og legge til innhold til nettsiden din. Databasen er skalerbar og kan spesifiseres til akkurat dine behov.",
+      "top_paragraph": "Ved å koble en database til nettsiden din kan du enkelt gjennom et brukervennlig grensesnitt endre på og legge til innhold til nettsiden din. Databasen er skalerbar og kan spesifiseres til akkurat dine behov.",
 
-      "middle_title": "Hvorfor velge meg til å lage en CMS for din nettside...",
+      "middle_title": "Hvorfor velge meg til å lage et CMS for din nettside...",
       "bullitins": [
         {
           "title": "Enkel administrasjon",
@@ -285,17 +363,17 @@
         }
       ],
       "bottom_paragraphs": [
-        "Å integrere en CMS for sin nettsiden er et strategisk steg for å videreutvikle din bedrift. I stedet for å måtte be andre oppdatere nettsiden din kan man styre dette helt selv, akkurat når man vil. Ønsker man å delegere bort innholds-oppdatering så kan man enkelt gjøre dette ved å ha flere brukertilganger til CMS'en.",
-        "Enten du trenger en CMS til å styre innhold som bilde, tekst, bloggposter, artikler, nettsiden farger eller til og med utseende, har jeg ferdighetene som krever for å lage dette. Jeg lager en robust CMS som kan brukes til alle dine behov."
+        "Å integrere et CMS på nettsiden er et strategisk steg for å videreutvikle din bedrift. I stedet for å måtte be andre oppdatere nettsiden din kan man styre dette helt selv, akkurat når man vil. Ønsker man å delegere bort innholdsoppdatering, kan man enkelt gjøre dette ved å ha flere brukertilganger til CMS-et.",
+        "Enten du trenger et CMS til å styre innhold som bilder, tekst, bloggposter, artikler, nettsidens farger eller til og med utseendet, har jeg ferdighetene som kreves for å lage dette. Jeg lager et robust CMS som kan brukes til alle dine behov."
       ]
     },
 
     "sosialmedia_integration": {
-      "top_title": "Vis innhold fra din sosiale medier på din nettside!",
+      "top_title": "Vis innhold fra dine sosiale medier på nettsiden din!",
 
       "top_paragraph": "Ved å koble sammen dine sosiale medier med din nettside kan du enkelt vise fram innholdet på en ny og spennende måte.",
 
-      "middle_title": "Hvorfor velge meg til å koble sammen din sosiale media med din nettside...",
+      "middle_title": "Hvorfor velge meg til å koble sammen dine sosiale medier med nettsiden din...",
 
       "bullitins": [
         {
@@ -320,7 +398,7 @@
         },
         {
           "title": "Ingen teknisk kunnskap nødvendig",
-          "description": "Vis og administrer innhold enkelt uten behov for noe tekniske kunnskaper.",
+          "description": "Vis og administrer innhold enkelt uten behov for noen tekniske kunnskaper.",
           "icon": "🛠"
         },
         {
@@ -330,8 +408,8 @@
         }
       ],
       "bottom_paragraphs": [
-        "Å koble sammen dine sosiale medier med din nettside gjør at du kan vise fram innholdet ditt på en ny måte. Du kan velge om det skal være de siste innholdet, noe spesifikt, eller alt. På denne måten kan man selv styre innholdet på din egen nettside.",
-        "Enten du trenger en integrasjon til sosiale medier til å vise innhold som bilder, tekst, bloggposter, artikler, videoer, osv, har jeg ferdighetene som krever for å lage fikse dette. Jeg lager en lager en løsning DU blir stolt av å vise frem til verden."
+        "Å koble sammen dine sosiale medier med din nettside gjør at du kan vise fram innholdet ditt på en ny måte. Du kan velge om det skal være det siste innholdet, noe spesifikt, eller alt. På denne måten kan man selv styre innholdet på din egen nettside.",
+        "Enten du trenger en integrasjon til sosiale medier til å vise innhold som bilder, tekst, bloggposter, artikler, videoer, osv, har jeg ferdighetene som kreves for å fikse dette. Jeg lager en løsning DU blir stolt av å vise frem til verden."
       ]
     }
   },
@@ -368,12 +446,12 @@
       },
       {
         "title": "Content Management System (CMS)",
-        "text": "Integrer et innholdshånderingssystem for at du selv skal kunne styre innholdet på din nettside.",
+        "text": "Integrer et innholdshåndteringssystem for at du selv skal kunne styre innholdet på din nettside.",
         "href": "/services/CMS",
         "buttonText": "Les mer"
       },
       {
-        "title": "Sosiale media integrasjon",
+        "title": "Integrasjon med sosiale medier",
         "text": "Koble sammen dine sosiale medier med din nettside for å vise fram innholdet ditt på en ny og spennende måte.",
         "href": "/services/sosialmedia_integration",
         "buttonText": "Les mer"
@@ -382,13 +460,13 @@
   },
   "portfolio": {
     "title": "Portfolio",
-    "description": "Med lidenskap for front-end-utvikling og et forpliktende fokus på å skape brukersentrerte design, gir jeg liv til din visjon. Utforsk prosjektene jeg har hatt gleden av å jobbe med, hver av dem representerer en blanding av kunst og teknologi som definerer min tilnærming",
+    "description": "Med lidenskap for front-end-utvikling og et forpliktende fokus på å skape brukersentrerte design, gir jeg liv til din visjon. Utforsk prosjektene jeg har hatt gleden av å jobbe med, hver av dem representerer en blanding av kunst og teknologi som definerer min tilnærming.",
     "customer_projects": {
       "title": "Kundeprosjekter",
       "projects": [
         {
           "name": "Wileo AS",
-          "jobDone": "Lagd landingsside og skapt innhold for nettsiden",
+          "jobDone": "Laget landingsside og innhold til nettsiden.",
           "imageUrl": "/images/companies/Wileo-logo.svg",
           "href": "https://wileo.no/",
           "completed": true,
@@ -404,7 +482,7 @@
         },
         {
           "name": "Trond Borg",
-          "jobDone": "Jeg stod for hele Webshoppen hans. Laget med wix",
+          "jobDone": "Jeg sto for hele nettbutikken hans. Laget med Wix.",
           "imageUrl": "/images/companies/TrondBorg_logo.svg",
           "href": "https://www.trond-borg.com/",
           "completed": true,
@@ -412,7 +490,7 @@
         },
         {
           "name": "KVS - Kristensen Vedlikehold Service",
-          "jobDone": "Ny hjemmeside for Kristensen Vedlikehold Service. Laget med next.js",
+          "jobDone": "Ny hjemmeside for Kristensen Vedlikehold Service. Laget med Next.js.",
           "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
           "href": "https://www.kvstrefelling.no/",
           "completed": true,
@@ -420,7 +498,7 @@
         },
         {
           "name": "Bavakt",
-          "jobDone": "Nytt firma-nettsted for Bavakt. Laget med next.js og Sanity.io som headless CMS",
+          "jobDone": "Nytt nettsted for Bavakt. Laget med Next.js og Sanity.io som headless CMS.",
           "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
           "href": "https://www.bavakt.no/",
           "completed": false,
@@ -430,11 +508,12 @@
     },
     "employment": {
       "title": "Erfaring",
+      "skillsUsedLabel": "Teknologier brukt:",
       "companies": [
         {
           "name": "Kodeverket Bergen",
           "jobTitle": "Intern/prosjektleder",
-          "jobDone": "Jeg jobbet som prosjektleder for bygging av nettsiden Hawii.no. Vi brukte Next.js, tailwind css og Sanity for dette prosjektet",
+          "jobDone": "Jeg jobbet som prosjektleder for bygging av nettsiden Hawii.no. Vi brukte Next.js, Tailwind CSS og Sanity for dette prosjektet.",
           "imageUrl": "/images/companies/kodeverket_logo.svg",
           "href": "https://www.kodeverketbergen.no/",
           "progress": "ferdig",
@@ -453,7 +532,7 @@
         {
           "name": "Jobloop",
           "jobTitle": "Faglig kursveileder",
-          "jobDone": "Jeg jobbet som faglig kursveileder for programmering og koding i perioden 2023-2024. Jeg lærte bort HTML, CSS, javascript, figma og react, sammen med en stor bredde utviklerverktøy",
+          "jobDone": "Jeg jobbet som faglig kursveileder for programmering og koding i perioden 2023-2024. Jeg lærte bort HTML, CSS, JavaScript, Figma og React, sammen med et bredt utvalg av utviklerverktøy.",
           "imageUrl": "/images/companies/jobloop_logo.png",
           "href": "https://www.jobloop.no/",
           "progress": "ferdig",
@@ -481,9 +560,9 @@
           ]
         },
         {
-          "name": "Villo utvikling",
+          "name": "Villo Utvikling",
           "jobTitle": "Webutvikler",
-          "jobDone": "Min frilanser jobb. Jeg lager alt fra simple personlige nettsider til nettbutikker, hjemmesider, informasjonssider, osv. I tillegg leverer jeg nettinnhold og forbedrer SEO for økt trafikk.",
+          "jobDone": "Min frilansvirksomhet. Jeg lager alt fra enkle personlige nettsider til nettbutikker, hjemmesider, informasjonssider, osv. I tillegg leverer jeg nettinnhold og forbedrer SEO for økt trafikk.",
           "imageUrl": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
           "href": "https://www.villoutvikling.com/",
           "progress": "nåværende",
@@ -505,7 +584,7 @@
         {
           "name": "Jobloop",
           "jobTitle": "Kursleder",
-          "jobDone": "I Oktober 2024 fikk jeg en høyere stilling hos Jobloop som lokal kursleder. Mine oppgaver ble utvidet og jeg fikk mer ansvar rundt deltakere og andre veiledere, samt mer ansvar i forhold til administrativt arbeid",
+          "jobDone": "I oktober 2024 fikk jeg en høyere stilling hos Jobloop som lokal kursleder. Mine oppgaver ble utvidet og jeg fikk mer ansvar rundt deltakere og andre veiledere, samt mer ansvar i forhold til administrativt arbeid.",
           "imageUrl": "/images/companies/jobloop_logo.png",
           "href": "https://www.jobloop.no/",
           "progress": "nåværende",
@@ -539,7 +618,7 @@
       "testimonials": [
         {
           "id": "Kodeverket_quote",
-          "testimonial": "“Joakim har vært en sentral prosjektleder i Kodeverket med en unik evne til å forstå kundens behov og se det større bilde. Uten han hadde vi ikke klart å levere halvparten av kvaliteten vi har gjort på våre kundeprosjekter, samt oppnå så gode tilbakemeldinger fra kundene våre. Jeg kan kun anbefale å jobbe med Joakim”",
+          "testimonial": "“Joakim har vært en sentral prosjektleder i Kodeverket med en unik evne til å forstå kundens behov og se det større bildet. Uten ham hadde vi ikke klart å levere halvparten av kvaliteten vi har gjort på våre kundeprosjekter, samt oppnå så gode tilbakemeldinger fra kundene våre. Jeg kan kun anbefale å jobbe med Joakim”",
           "person": "Karl H. Rødland",
           "src": "/images/quotes/KarlHaakon.jpg",
           "logoSrc": "/images/quotes/kodeverket_logo.svg",
@@ -547,7 +626,7 @@
         },
         {
           "id": "Wileo_quote",
-          "testimonial": "“I løpet av vårt samarbeid synte jeg spesielt du var god på å forstå problemstillingen, ta initiativ og løse oppdraget effektivt. Kommunikasjon var upåklagelig og effektiv 😊 heia!”",
+          "testimonial": "“I løpet av vårt samarbeid syntes jeg spesielt at du var god på å forstå problemstillingen, ta initiativ og løse oppdraget effektivt. Kommunikasjon var upåklagelig og effektiv 😊 heia!”",
           "person": "Ida C. Filtenborg Hansen",
           "src": "/images/quotes/IdaHansen.avif",
           "logoSrc": "/images/quotes/wileo_logo.png",
@@ -555,7 +634,7 @@
         },
         {
           "id": "TrondBorg_quote",
-          "testimonial": "“Tusen takk for hjelpen i forhold utviklingen av min nettside, med et flott resultat. Jeg fikk hele tiden vært delaktig i prosessen og fikk komme med innspill som var viktige for meg. Resultatet ble supert, med en fabelaktig respons. Da har jeg publisert nettsiden, og det ble veldig bra med god respons. Veldig fornøyd med hjelpen jeg fikk av deg.”",
+          "testimonial": "“Tusen takk for hjelpen i forhold til utviklingen av min nettside, med et flott resultat. Jeg fikk hele tiden vært delaktig i prosessen og fikk komme med innspill som var viktige for meg. Resultatet ble supert, med en fabelaktig respons. Da har jeg publisert nettsiden, og det ble veldig bra med god respons. Veldig fornøyd med hjelpen jeg fikk av deg.”",
           "person": "Trond Borg",
           "src": "/images/quotes/TrondBorg.webp",
           "logoSrc": "/images/companies/TrondBorg_logo.svg",
@@ -563,11 +642,11 @@
         },
         {
           "id": "Vegard_Kristensen_quote",
-          "testimonial": "“Kan anbefale Villo utvikling på det sterkeste. God informasjon og forskjellige løsninger ble presentert underveis. Kommunikasjonen har vært meget god, og resultatet ble over all forventning. Igjen, anbefaler Joakim!”",
+          "testimonial": "“Kan anbefale Villo Utvikling på det sterkeste. God informasjon og forskjellige løsninger ble presentert underveis. Kommunikasjonen har vært meget god, og resultatet ble over all forventning. Igjen, anbefaler Joakim!”",
           "person": "Vegard Kristensen",
           "src": "/images/quotes/VegardKristensen.webp",
           "logoSrc": "/images/companies/KVS-logo-black.svg",
-          "personTitle": "Eier Kristensen Vedlikehold Service"
+          "personTitle": "Eier av Kristensen Vedlikehold Service"
         }
       ]
     }
@@ -578,7 +657,7 @@
       "type": "logo",
       "fileType": "svg",
       "src": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
-      "alt": "Villo utvikling",
+      "alt": "Villo Utvikling",
       "width": 400,
       "height": 400,
       "paragraph": "Engasjerende nettsider for ditt formål: Fra enkle til komplekse nettsider, som er tilpasset alle enheter."
@@ -601,7 +680,7 @@
       "width": 500,
       "height": 300,
       "title": "utvikling",
-      "paragraph": "Ekspertise innenfor utvikling av nettsider som er lette på vedlikeholde og endre innhold på"
+      "paragraph": "Ekspertise innen utvikling av nettsider som er lette å vedlikeholde og endre innhold på"
     },
     {
       "type": "collage",
@@ -611,15 +690,17 @@
       "width": 500,
       "height": 300,
       "title": "innhold",
-      "paragraph": "Originalt høykvalitets innhold til nettsiden din, som er tilpasset ditt formål og målgruppe"
+      "paragraph": "Originalt innhold av høy kvalitet til nettsiden din, som er tilpasset ditt formål og målgruppe"
     }
   ],
   "footer": {
-    "companyName": "Villo utvikling"
+    "emailLabel": "E-post",
+    "phoneLabel": "Telefon",
+    "addressLabel": "Adresse"
   },
   "companyInfo": {
-    "title": "Norsk Webutvikler",
-    "paragraphOne": "Det er ingenting som gir meg større glede enn å se hvordan mine tjenester har en positiv innvirkning på kundens virksomhet. Målet mitt er å bygge sterke, langsiktige og verdifulle forhold med kundene mine. Dette oppnås ved å levere tjenester av høy kvalitet og åpen kommunikasjonen gjennom arbeidesprosessen.",
+    "title": "Norsk webutvikler",
+    "paragraphOne": "Det er ingenting som gir meg større glede enn å se hvordan mine tjenester har en positiv innvirkning på kundens virksomhet. Målet mitt er å bygge sterke, langsiktige og verdifulle forhold med kundene mine. Dette oppnås ved å levere tjenester av høy kvalitet og åpen kommunikasjon gjennom arbeidsprosessen.",
     "paragraphTwo": "Min visjon er å lage gode nettsider for små og mellomstore bedrifter, uten at det skal bli for dyrt, men allikevel å tilby god kvalitet med de nyeste webteknologiene, søkemotoroptimalisering og innhold."
   },
   "introInfo": {
@@ -664,10 +745,10 @@
         "cardColor": "bg-[#e7cf63]",
         "href": "https://villokodehode.github.io/PokeAPI/",
         "hrefCode": "https://github.com/VilloKodeHode/PokeAPI",
-        "description": " En REST-API app for å vise en rekke pokémoner. Bruker 3-lags henting for å hente all data. Nylig opprettet en forbedret versjon, men mangler litt styling (lenke innenfor samme app)."
+        "description": "En REST API-app for å vise en rekke pokémoner. Bruker 3-lags henting for å hente all data. Nylig opprettet en forbedret versjon, men mangler litt styling (lenke innenfor samme app)."
       },
       {
-        "projectName": "Stein, sakser, papir spill",
+        "projectName": "Stein, saks, papir-spill",
         "textColor": "text-Villo-white",
         "src": "/images/projects/RPS-collage.png",
         "mobileSrc": "/images/projects/RPS.png",
@@ -708,10 +789,10 @@
         "cardColor": "bg-[#86e5c1]",
         "href": "https://olas-matlaging.vercel.app/",
         "hrefCode": "https://github.com/VilloKodeHode/om-site",
-        "description": "En satire webside om en fiktiv kokk. Ekstremt enkle oppskrifter for personer som ikke vet hvordan man skal lage mat. Koblet til Sanity CMS for enkelt innholdsoppdatering. Foreløpig bare på engelsk."
+        "description": "En satire webside om en fiktiv kokk. Ekstremt enkle oppskrifter for personer som ikke vet hvordan man skal lage mat. Koblet til Sanity CMS for enkel innholdsoppdatering. Foreløpig bare på engelsk."
       },
       {
-        "projectName": "Stein, sakser, papir spill - Omega versjon",
+        "projectName": "Stein, saks, papir-spill – Omega-versjon",
         "textColor": "text-Villo-white",
         "src": "/images/projects/RPS-collage.png",
         "mobileSrc": "/images/projects/RPS.png",
@@ -719,20 +800,22 @@
         "cardColor": "bg-[#6792e2]",
         "href": "https://rps-omega-seven.vercel.app/",
         "hrefCode": "https://github.com/VilloKodeHode/rps-omega",
-        "description": "Spillet er blitt utvidet videre. I tillegg er koden koden blitt mye mer skalerbar, refaktorert og generell forbedret. Er nå koblet til en database (MongoDB)"
+        "description": "Spillet er blitt utvidet videre. I tillegg er koden blitt mye mer skalerbar, refaktorert og generelt forbedret. Er nå koblet til en database (MongoDB)."
       }
     ]
   },
   "cookie": {
     "title": "Cookies",
-    "why": "Denne nettsiden bruker cookies for å forbedre brukeropplevelsen din",
-    "disclaimer": "Vi lagrer ikke informasjon som kan identifisere deg som person. Cookies blir lagret i 1 år",
+    "why": "Denne nettsiden bruker cookies for å forbedre brukeropplevelsen din.",
+    "disclaimer": "Vi lagrer ikke informasjon som kan identifisere deg som person. Cookies blir lagret i 1 år.",
     "accept": "Godta",
-    "decline": "Avslå"
+    "decline": "Avslå",
+    "toggleLabel": "Informasjon om cookies"
   },
   "contactForm": {
     "title": "Kontaktskjema",
     "description": "Jeg vil gjerne høre fra deg! Enten det er et raskt spørsmål, en idé til samarbeid eller et helt prosjekt — du har kommet til riktig sted.",
+    "heading": "Send meg en melding",
     "formDescription": "Fortell meg hva du trenger. Er det et nytt prosjekt på gang? Trenger du utviklingshjelp eller bare råd? La oss ta en prat.",
     "nameLabel": "Navn",
     "namePlaceholder": "Skriv inn fullt navn",
@@ -741,6 +824,8 @@
     "messageLabel": "Melding",
     "messagePlaceholder": "Skriv meldingen din her...",
     "submitButton": "Send melding",
+    "sendingButton": "Sender...",
+    "errorMessage": "Noe gikk galt, og meldingen ble ikke sendt. Prøv igjen, eller send meg en e-post direkte til",
     "thankYouHeading": "Takk for at du tok kontakt!",
     "thankYouLine1": "Meldingen din er sendt og svever nå gjennom de digitale vindene.",
     "thankYouLine2": "Jeg svarer deg så snart jeg kan. La oss lage noe fantastisk sammen.",

@@ -1,14 +1,18 @@
 import { Link } from "@i18n/routing";
+import { useTranslations } from "next-intl";
 
 export const GithubLogoLink = () => {
+  const t = useTranslations("ui");
   return (
     <a
-      aria-label="Visit Joakim Villo's Github profile"
-      title="Github profile"
+      aria-label={t("github")}
+      title={t("github")}
       href="https://github.com/VilloKodeHode"
       target="_blank"
+      rel="noopener noreferrer"
       className={`transition-all z-40`}>
       <svg
+        aria-hidden="true"
         className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="201"
@@ -22,14 +26,17 @@ export const GithubLogoLink = () => {
 };
 
 export const LinkedInLogoLink = () => {
+  const t = useTranslations("ui");
   return (
     <a
-      aria-label="Visit Joakim Villo's LinkedIn profile"
-      title="LinkedIn profile"
+      aria-label={t("linkedin")}
+      title={t("linkedin")}
       href="https://www.linkedin.com/in/joakim-villo-71b814a1/"
       target="_blank"
+      rel="noopener noreferrer"
       className={`transition-all z-40`}>
       <svg
+        aria-hidden="true"
         className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="200"
@@ -43,14 +50,17 @@ export const LinkedInLogoLink = () => {
 };
 
 export const FacebookLogoLink = () => {
+  const t = useTranslations("ui");
   return (
     <a
-      aria-label="Visit Joakim Villo's Facebook profile"
-      title="Facebook profile"
+      aria-label={t("facebook")}
+      title={t("facebook")}
       href="https://www.facebook.com/profile.php?id=61565977223570"
       target="_blank"
+      rel="noopener noreferrer"
       className={`transition-all z-40`}>
       <svg
+        aria-hidden="true"
         className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="200"
@@ -64,12 +74,15 @@ export const FacebookLogoLink = () => {
 };
 
 export const ContactLogoLink = () => {
+  const t = useTranslations("ui");
   return (
     <Link
-      aria-label="Send email to Joakim Villo"
+      aria-label={t("contactPage")}
+      title={t("contactPage")}
       className="w-fit"
       href="/contact">
       <svg
+        aria-hidden="true"
         className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="267"
         height="200"

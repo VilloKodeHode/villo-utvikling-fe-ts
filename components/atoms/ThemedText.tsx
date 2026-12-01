@@ -1,9 +1,9 @@
-import { SimpleLogoComponent } from "./Logo";
-
 interface ThemedTextProps {
   children: React.ReactNode;
   className?: string;
   reversedColors?: boolean;
+  // Render a different element with the same look, to keep heading levels in order
+  as?: "h2" | "h3" | "h4" | "h5" | "p";
 }
 
 export const ThemedH1 = ({ children, className }: ThemedTextProps) => {
@@ -26,13 +26,17 @@ export const ThemedH2 = ({ children, className }: ThemedTextProps) => {
   );
 };
 
-export const ThemedH3 = ({ children, className }: ThemedTextProps) => {
+export const ThemedH3 = ({
+  children,
+  className,
+  as: Tag = "h3",
+}: ThemedTextProps) => {
   return (
-    <h3
+    <Tag
       className={`text-light-obsidian
        dark:text-dark-ice sm:text-h3 text-h5 leading-h5 sm:leading-h3  ${className}`}>
       {children}
-    </h3>
+    </Tag>
   );
 };
 
@@ -94,25 +98,6 @@ export const ThemedSmall = ({ children, className }: ThemedTextProps) => {
   );
 };
 
-export function ThemedLi({ children, className }) {
-  return (
-    <li
-      className={`flex gap-2 items-center text-base leading-base text-light-obsidian  dark:text-dark-ice ${className}`}>
-      {children}
-    </li>
-  );
-}
-
-export function ThemedLiWithLogo({ children, className }) {
-  return (
-    <li
-      className={`flex gap-2 max-w-xl items-center md:text-h5 text-base md:leading-h5 leading-base text-light-obsidian  dark:text-dark-ice ${className}`}>
-      <SimpleLogoComponent />
-      <p>{children}</p>
-    </li>
-  );
-}
-
 export const ShowCaseHeaderText = ({
   children,
   className,
@@ -126,32 +111,30 @@ export const ShowCaseHeaderText = ({
   );
 };
 
-export const ThemedH4 = ({ children, className }: ThemedTextProps) => {
+export const ThemedH4 = ({
+  children,
+  className,
+  as: Tag = "h4",
+}: ThemedTextProps) => {
   return (
-    <h4
+    <Tag
       className={`text-light-obsidian
      dark:text-dark-ice md:text-xl text-lg ${className}`}>
       {children}
-    </h4>
+    </Tag>
   );
 };
 
-export const ThemedH5 = ({ children, className }: ThemedTextProps) => {
+export const ThemedH5 = ({
+  children,
+  className,
+  as: Tag = "h5",
+}: ThemedTextProps) => {
   return (
-    <h5
+    <Tag
       className={`text-light-obsidian
      dark:text-dark-ice md:text-lg text-md ${className}`}>
       {children}
-    </h5>
-  );
-};
-
-export const CustomText = ({ children, className }: ThemedTextProps) => {
-  return (
-    <h5
-      className={`text-light-obsidian
-     dark:text-dark-ice md:text-lg text-md ${className}`}>
-      {children}
-    </h5>
+    </Tag>
   );
 };

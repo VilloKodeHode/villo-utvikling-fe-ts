@@ -1,5 +1,5 @@
 import { ThemedH2, ThemedH5, ThemedP } from "@components/atoms/ThemedText";
-import Image from "next/legacy/image";
+import Image from "next/image";
 
 export const TestemonialsSection = ({ content }) => {
   return (
@@ -19,14 +19,15 @@ export const TestemonialsSection = ({ content }) => {
                 className="object-cover w-full h-full"
                 src={testimonial.src}
                 alt={testimonial.person}
-                layout="fill"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
               />
             </div>
             <div className="relative z-10 flex flex-col justify-between p-3">
               <Image
                 className="absolute h-full w-full -z-10 transform -translate-x-1/2 -translate-y-1/2 opacity-5 dark:opacity-30 top-1/2 left-1/2"
                 src={testimonial.logoSrc}
-                alt="company logo"
+                alt=""
                 width={300}
                 height={300}
               />
@@ -35,11 +36,15 @@ export const TestemonialsSection = ({ content }) => {
                   {testimonial.testimonial}
                 </ThemedP>
                 <div>
-                  <ThemedH5 className="z-20 max-w-xs font-normal">
+                  <ThemedH5
+                    as="p"
+                    className="z-20 max-w-xs font-normal">
                     - {testimonial.person}
                   </ThemedH5>
-                  <ThemedH5 className="z-20 max-w-xs pl-4 font-thin">
-                    {content.personTitle}
+                  <ThemedH5
+                    as="p"
+                    className="z-20 max-w-xs pl-4 font-thin">
+                    {testimonial.personTitle}
                   </ThemedH5>
                 </div>
               </div>

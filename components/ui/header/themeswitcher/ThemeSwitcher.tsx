@@ -1,17 +1,23 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
+import { useState, useSyncExternalStore } from "react";
+import { useTranslations } from "next-intl";
 import { getCookie, setCookie } from "cookies-next";
 
+const subscribe = () => () => {};
+
 export const ThemeSwitch = () => {
+  const t = useTranslations("ui");
   const { setTheme, resolvedTheme } = useTheme();
   const [runAnimation, setRunAnimation] = useState<boolean>(false);
-  const [hasMounted, setHasMounted] = useState<boolean>(false);
-
-  useEffect(() => {
-    setHasMounted(true);
-  }, []);
+  // false on the server and during hydration, true after. The theme is only
+  // known in the browser, so the button renders after hydration.
+  const hasMounted = useSyncExternalStore(
+    subscribe,
+    () => true,
+    () => false
+  );
 
   const toggleTheme = () => {
     setRunAnimation(true);
@@ -39,7 +45,8 @@ export const ThemeSwitch = () => {
   return (
     // <ThemeSwitchButton onClick={toggleTheme} />
     <button
-      aria-label="Toggle theme"
+      aria-label={t("toggleTheme")}
+      title={t("toggleTheme")}
       type="button"
       className="relative cursor-pointer hover:scale-105 transition-all active:scale-90 w-6 h-6 grid-flow-col"
       onClick={toggleTheme}>

@@ -1,4 +1,82 @@
 {
+  "metadata": {
+    "home": {
+      "title": "Villo Utvikling – websites for businesses in Vestfold and Telemark",
+      "description": "Villo Utvikling builds fast, mobile-friendly websites for businesses, clubs and individuals. Local web developer based in Stokke, Vestfold."
+    },
+    "about": {
+      "title": "About Joakim Villo, web developer",
+      "description": "Get to know Joakim Villo, the web developer behind Villo Utvikling: background, the technologies I use and personal projects."
+    },
+    "services": {
+      "title": "Web development services",
+      "description": "Websites, search engine optimization, web content, CMS and social media integration from Villo Utvikling."
+    },
+    "serviceDetails": {
+      "website": {
+        "title": "New website",
+        "description": "A fast, secure and mobile-friendly website, with a final price agreed before the project starts."
+      },
+      "SEO": {
+        "title": "Search engine optimization (SEO)",
+        "description": "Get found on Google with technical SEO, local SEO and better content on your website."
+      },
+      "webcontent": {
+        "title": "Web content",
+        "description": "Engaging text and visual content for your website, tailored to your audience and goals."
+      },
+      "CMS": {
+        "title": "Content management system (CMS)",
+        "description": "Update text, images and other content on your website yourself, without technical knowledge."
+      },
+      "sosialmedia_integration": {
+        "title": "Social media integration",
+        "description": "Show content from Instagram, Facebook and other social media directly on your website."
+      }
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "Client projects, experience and testimonials from clients of Villo Utvikling."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with Villo Utvikling about a new website, SEO or web content."
+    }
+  },
+  "business": {
+    "name": "Villo Utvikling",
+    "founder": "Joakim Villo",
+    "description": "Web developer in Stokke, Vestfold, building websites for businesses, clubs and individuals.",
+    "email": "villokodehode@gmail.com",
+    "phone": "+4793285044",
+    "phoneDisplay": "+47 932 850 44",
+    "streetAddress": "Pikåsveien 1D",
+    "postalCode": "3160",
+    "locality": "Stokke",
+    "region": "Vestfold",
+    "areaServed": ["Vestfold", "Telemark"],
+    "sameAs": [
+      "https://www.linkedin.com/in/joakim-villo-71b814a1/",
+      "https://github.com/VilloKodeHode",
+      "https://www.facebook.com/profile.php?id=61565977223570"
+    ]
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "mainNavigation": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Switch between light and dark theme",
+    "settings": "Show settings",
+    "chooseLanguage": "Choose language",
+    "languages": { "no": "Norsk", "en": "English" },
+    "homeLink": "Villo Utvikling – go to the homepage",
+    "scrollToTop": "Back to top",
+    "contactPage": "Go to the contact form",
+    "github": "Joakim Villo on GitHub (opens in a new tab)",
+    "linkedin": "Joakim Villo on LinkedIn (opens in a new tab)",
+    "facebook": "Joakim Villo on Facebook (opens in a new tab)"
+  },
   "heroSection": {
     "slogan": "Smart websites. Real results.",
     "title": "Professional web development and modern websites for businesses, clubs, and individuals",
@@ -117,12 +195,12 @@
 
       "top_paragraph": "I create websites that are optimized for the best user experience and web traffic. The latest technology is used to ensure that your website is fast, secure, and responsive. As a professional website designer, I specialize in crafting stunning and functional websites that cater to your unique needs and goals.",
 
-      "middle_title": "Why you should choose me as your website-developer...",
+      "middle_title": "Why you should choose me as your website developer...",
 
       "bullitins": [
         {
           "title": "No middleman",
-          "description": "Normal this takes a big part of the budget, but not with me! A a final price is set before the project starts",
+          "description": "Normally this takes a big part of the budget, but not with me! A final price is set before the project starts.",
           "icon": "🤝🏼"
         },
         {
@@ -160,9 +238,9 @@
     "SEO": {
       "top_title": "Need more visitors on your website?",
 
-      "top_paragraph": "Looking to boost online visibility and drive traffic to your website? Our tailored SEO services are designed for your unique business goals. Whether it's achieving top rankings on Google or local market dominance, we specialize in keyword optimization, on/off-page SEO, and content enhancement. Plus, our transparent reporting lets you track progress and see tangible results.",
+      "top_paragraph": "Looking to boost online visibility and drive traffic to your website? My tailored SEO services are designed for your unique business goals. Whether it's achieving top rankings on Google or local market dominance, I specialize in keyword optimization, on/off-page SEO, and content enhancement. Plus, transparent reporting lets you track progress and see tangible results.",
 
-      "middle_title": "Why you should choose me upgrade your SEO...",
+      "middle_title": "Why you should choose me to upgrade your SEO...",
 
       "bullitins": [
         {
@@ -198,17 +276,17 @@
       ],
 
       "bottom_paragraphs": [
-        "Choosing me means success. We tailor SEO solutions exclusively for your business, improve your website's content and structure for higher rankings. Our expertise includes local SEO strategies, transparent reporting, and maximum online success. With me, you'll increase traffic and become more visible to users. Welcome to improving your online presence.",
-        "Don't let your website go unnoticed. Improve your online visibility, increase organic traffic, and enhance conversions with our expert SEO services. Contact us today to discuss how we can enhance your SEO strategy and elevate your business to new heights in the digital world."
+        "Choosing me means success. I tailor SEO solutions exclusively for your business and improve your website's content and structure for higher rankings. My expertise includes local SEO strategies, transparent reporting, and maximum online success. With me, you'll increase traffic and become more visible to users. Welcome to improving your online presence.",
+        "Don't let your website go unnoticed. Improve your online visibility, increase organic traffic, and enhance conversions with expert SEO services. Contact me today to discuss how I can enhance your SEO strategy and elevate your business to new heights in the digital world."
       ]
     },
 
     "webcontent": {
-      "top_title": "Need webcontent?",
+      "top_title": "Need web content?",
 
-      "paragraph": "Delivering engaging and impactful web content is my expertise. I understand that the content on your website plays a pivotal role in attracting and retaining visitors. With a passion for effective communication and a flair for creativity, I offer professional web content creation services to businesses and individuals looking to make a lasting impression online.",
+      "top_paragraph": "Delivering engaging and impactful web content is my expertise. I understand that the content on your website plays a pivotal role in attracting and retaining visitors. With a passion for effective communication and a flair for creativity, I offer professional web content creation services to businesses and individuals looking to make a lasting impression online.",
 
-      "middle_title": "Why you should choose me as your webcontent-creator...",
+      "middle_title": "Why you should choose me as your web content creator...",
 
       "bullitins": [
         {
@@ -254,7 +332,7 @@
 
       "top_paragraph": "By connecting a database to your website, you can easily change and add content to your website. The database is scalable and can be customized to your specific needs.",
 
-      "middle_title": "Why you should choose me create a CMS for your website...",
+      "middle_title": "Why you should choose me to create a CMS for your website...",
 
       "bullitins": [
         {
@@ -290,17 +368,17 @@
       ],
 
       "bottom_paragraphs": [
-        "Integrating a database for your website is a strategic step towards futher developing your company. Instead of manually updating the content on your website, you can easily manage it yourself. If you want to delegate content updates it can easily be achieved by adding multiple users to the CMS.",
-        "Either you need a CMS to manage images, text, blog posts, articles, website colors or even the websites design, I have the skills to do this. I am here to create a robust CMS that can be used for all your needs."
+        "Integrating a database for your website is a strategic step towards further developing your company. Instead of manually updating the content on your website, you can easily manage it yourself. If you want to delegate content updates, it can easily be achieved by adding multiple users to the CMS.",
+        "Whether you need a CMS to manage images, text, blog posts, articles, website colors or even the website's design, I have the skills to do this. I am here to create a robust CMS that can be used for all your needs."
       ]
     },
 
     "sosialmedia_integration": {
       "top_title": "Show content from your social media on your website!",
 
-      "top_paragraph": "By connecting your social media with your website, you can easily show content from your social media in a new and exiting way.",
+      "top_paragraph": "By connecting your social media with your website, you can easily show content from your social media in a new and exciting way.",
 
-      "middle_title": "Why you should choose me connect your social media with your website...",
+      "middle_title": "Why you should choose me to connect your social media with your website...",
       "bullitins": [
         {
           "title": "Platform integration",
@@ -335,8 +413,8 @@
       ],
 
       "bottom_paragraphs": [
-        "By connecting your sosial media with your website you can show your content in a new way. You can choose between showing the latest content, specific contant, or everything. This way you can manage the content on your own website.",
-        "Either you need an integration with social media to display images, text, blog posts, articles, videos, etc, I have the skills to do this. I will create a solution that you will be proud to show the world."
+        "By connecting your social media with your website, you can show your content in a new way. You can choose between showing the latest content, specific content, or everything. This way you can manage the content on your own website.",
+        "Whether you need an integration with social media to display images, text, blog posts, articles, videos, etc., I have the skills to do this. I will create a solution that you will be proud to show the world."
       ]
     }
   },
@@ -355,7 +433,7 @@
     "cards": [
       {
         "title": "Websites of the highest quality",
-        "text": "With design that follows the current trends and the latest the technology for a modern website.",
+        "text": "With design that follows the current trends and the latest technology for a modern website.",
         "href": "/services/website",
         "buttonText": "Read more"
       },
@@ -366,7 +444,7 @@
         "buttonText": "Read more"
       },
       {
-        "title": "Engaging webcontent",
+        "title": "Engaging web content",
         "text": "Captivating experiences that combine powerful words with eye-catching visuals.",
         "href": "/services/webcontent",
         "buttonText": "Read more"
@@ -379,7 +457,7 @@
       },
       {
         "title": "Social media integration",
-        "text": "Connect your social media with your website to show content from your social media on a new and exciting way.",
+        "text": "Connect your social media with your website to show content from your social media in a new and exciting way.",
         "href": "/services/sosialmedia_integration",
         "buttonText": "Read more"
       }
@@ -396,7 +474,7 @@
           "jobDone": "Created landing page and content for the website",
           "imageUrl": "/images/companies/Wileo-logo.svg",
           "href": "https://wileo.no/",
-          "completed": false,
+          "completed": true,
           "projectInfo": "Completed"
         },
         {
@@ -409,7 +487,7 @@
         },
         {
           "name": "Trond Borg",
-          "jobDone": "Complete webstore with wix",
+          "jobDone": "Complete web store built with Wix.",
           "imageUrl": "/images/companies/TrondBorg_logo.svg",
           "href": "https://www.trond-borg.com/",
           "completed": true,
@@ -417,7 +495,7 @@
         },
         {
           "name": "KVS - Kristensen Vedlikehold Service",
-          "jobDone": "New company homepage for KVS. Made with next.js",
+          "jobDone": "New company homepage for KVS. Made with Next.js.",
           "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
           "href": "https://www.kvstrefelling.no/",
           "completed": true,
@@ -425,7 +503,7 @@
         },
         {
           "name": "Bavakt",
-          "jobDone": "New company homepage for Bavakt. Made with next.js and Sanity.io as headless CMS",
+          "jobDone": "New company homepage for Bavakt. Made with Next.js and Sanity.io as headless CMS.",
           "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
           "href": "https://www.bavakt.no/",
           "completed": false,
@@ -435,11 +513,12 @@
     },
     "employment": {
       "title": "Employment",
+      "skillsUsedLabel": "Skills used:",
       "companies": [
         {
           "name": "Kodeverket Bergen",
           "jobTitle": "Intern/project-leader",
-          "jobDone": "Here I worked as a project manager for building the website Hawii.no. We used Next.js, tailwind css and Sanity for this project",
+          "jobDone": "Here I worked as a project manager for building the website Hawii.no. We used Next.js, Tailwind CSS and Sanity for this project.",
           "imageUrl": "/images/companies/kodeverket_logo.svg",
           "href": "https://www.kodeverketbergen.no/",
           "progress": "done",
@@ -457,7 +536,7 @@
         {
           "name": "Jobloop",
           "jobTitle": "Course instructor",
-          "jobDone": "In this job I worked as a course instructor for programming and coding in the period 2023-2024. I taught HTML, CSS, Javascipt, Figma, and React, along with a wide range of developer tools",
+          "jobDone": "In this job I worked as a course instructor for programming and coding in the period 2023-2024. I taught HTML, CSS, JavaScript, Figma, and React, along with a wide range of developer tools.",
           "imageUrl": "/images/companies/jobloop_logo.png",
           "href": "https://www.jobloop.no/",
           "progress": "done",
@@ -484,9 +563,9 @@
           ]
         },
         {
-          "name": "Villo development",
-          "jobTitle": "Webdeveloper",
-          "jobDone": "My freelancer gig. I create everthing from simple personal sites to complex e-commerce platforms. In addition I also deliver webcontent and improve SEO for increasing traffic.",
+          "name": "Villo Utvikling",
+          "jobTitle": "Web developer",
+          "jobDone": "My freelance business. I create everything from simple personal sites to complex e-commerce platforms. I also deliver web content and improve SEO to increase traffic.",
           "imageUrl": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
           "href": "https://www.villoutvikling.com/",
           "progress": "current",
@@ -507,7 +586,7 @@
         {
           "name": "Jobloop",
           "jobTitle": "Course Leader",
-          "jobDone": "In October 2024 I got promoted within Jobloop to a local course leader. My tasks extended to management, including more responsibility in regards to participants, course instructors and administrative work",
+          "jobDone": "In October 2024 I got promoted within Jobloop to a local course leader. My tasks extended to management, including more responsibility in regards to participants, course instructors and administrative work.",
           "imageUrl": "/images/companies/jobloop_logo.png",
           "href": "https://www.jobloop.no/",
           "progress": "current",
@@ -558,7 +637,7 @@
         },
         {
           "id": "TrondBorg_quote",
-          "testimonial": "Thank you very much for the help with the development of my website, which resulted in a great outcome. I was actively involved in the process and was able to provide input that was important to me. The result turned out fantastic, with a fabulous response. I have now published the website, and it went very well with a positive response. I am very satisfied with the assistance I received from you.”",
+          "testimonial": "“Thank you very much for the help with the development of my website, which resulted in a great outcome. I was actively involved in the process and was able to provide input that was important to me. The result turned out fantastic, with a fabulous response. I have now published the website, and it went very well with a positive response. I am very satisfied with the assistance I received from you.”",
           "person": "Trond Borg",
           "src": "/images/quotes/TrondBorg.webp",
           "logoSrc": "/images/companies/TrondBorg_logo.svg",
@@ -566,7 +645,7 @@
         },
         {
           "id": "Vegard_Kristensen_quote",
-          "testimonial": "“I can strongly recommend Villo development. Good information and different solutions were presented. Communication was very good, and the result was above and beyond expectation. Again, I can recommend Joakim ”",
+          "testimonial": "“I can strongly recommend Villo Utvikling. Good information and different solutions were presented. Communication was very good, and the result was above and beyond expectation. Again, I can recommend Joakim!”",
           "person": "Vegard Kristensen",
           "src": "/images/quotes/VegardKristensen.webp",
           "logoSrc": "/images/companies/KVS-logo-black.svg",
@@ -580,7 +659,7 @@
       "type": "logo",
       "fileType": "svg",
       "src": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
-      "alt": "Villo development",
+      "alt": "Villo Utvikling",
       "width": 400,
       "height": 400,
       "paragraph": "Engaging websites for your business: From simple to complex websites, tailored to all devices."
@@ -617,11 +696,13 @@
     }
   ],
   "footer": {
-    "companyName": "Villo development"
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address"
   },
   "companyInfo": {
     "title": "Norwegian web developer",
-    "paragraphOne": "Seeing my services make a positive impact on a customer's business is what I love the most. My goal is to build strong, long-lasting, and valuable relationships with my customers. I do this by providing high-quality services and open communication throughout the work process",
+    "paragraphOne": "Seeing my services make a positive impact on a customer's business is what I love the most. My goal is to build strong, long-lasting, and valuable relationships with my customers. I do this by providing high-quality services and open communication throughout the work process.",
     "paragraphTwo": "My vision is to create good websites for small and medium-sized businesses without it becoming too expensive, while still offering high quality with the latest web technologies, search engine optimization, and content."
   },
   "introInfo": {
@@ -666,7 +747,7 @@
         "cardColor": "bg-[#e7cf63]",
         "href": "https://villokodehode.github.io/PokeAPI/",
         "hrefCode": "https://github.com/VilloKodeHode/PokeAPI",
-        "description": "A REST API app for displaying a variety of pokemons. Uses 3-layered fetching to retrieve all data. Recently created an improved version, but lacks some styling (link within the same app)."
+        "description": "A REST API app for displaying a variety of Pokémon. Uses 3-layered fetching to retrieve all data. Recently created an improved version, but lacks some styling (link within the same app)."
       },
       {
         "projectName": "Rock, paper, scissors game",
@@ -699,7 +780,7 @@
         "cardColor": "bg-[#86e5c1]",
         "href": "https://voffoffer-k602v0ypn-villokodehode.vercel.app/",
         "hrefCode": "https://github.com/VilloKodeHode/voffoffer",
-        "description": "A webpage with information about house pets. Projects like this are easy and quick to setup. Currently only in norwegian."
+        "description": "A webpage with information about house pets. Projects like this are easy and quick to set up. Currently only in Norwegian."
       },
       {
         "projectName": "Mockup-site: Ola's Matlaging",
@@ -710,7 +791,7 @@
         "cardColor": "bg-[#86e5c1]",
         "href": "https://olas-matlaging.vercel.app/",
         "hrefCode": "https://github.com/VilloKodeHode/om-site",
-        "description": "A satire webpage about a fictional chef. Extremlly simple recipes for people who don't know how to cook. Connected with Sanity CMS for easy content update. Currently only in english"
+        "description": "A satire webpage about a fictional chef. Extremely simple recipes for people who don't know how to cook. Connected with Sanity CMS for easy content updates. Currently only in English."
       },
       {
         "projectName": "Rock, paper, scissors game - Omega version",
@@ -721,7 +802,7 @@
         "cardColor": "bg-[#6792e2]",
         "href": "https://rps-omega-seven.vercel.app/",
         "hrefCode": "https://github.com/VilloKodeHode/rps-omega",
-        "description": "The game is extended even further. Also the code is alot more scalable, refactored and generally improved upon. Now connected a database (MongoDB)"
+        "description": "The game is extended even further. The code is also a lot more scalable, refactored and generally improved. Now connected to a database (MongoDB)."
       }
     ]
   },
@@ -730,11 +811,13 @@
     "why": "This website uses cookies to improve your experience.",
     "disclaimer": "We do not store information that can identify you as a person. Cookies are stored for 1 year.",
     "accept": "Accept",
-    "decline": "Decline"
+    "decline": "Decline",
+    "toggleLabel": "Cookie information"
   },
   "contactForm": {
     "title": "Contact Form",
     "description": "I'd love to hear from you. Whether it's a quick question, a collaboration idea, or a full project — you're in the right place.",
+    "heading": "Send me a message",
     "formDescription": "Tell me what you're looking for. Are you starting something exciting? Need advice or development help? Let's talk.",
     "nameLabel": "Your Name",
     "namePlaceholder": "Enter your full name",
@@ -743,6 +826,8 @@
     "messageLabel": "Message",
     "messagePlaceholder": "Write your message here...",
     "submitButton": "Send Message",
+    "sendingButton": "Sending...",
+    "errorMessage": "Something went wrong, and your message was not sent. Please try again, or email me directly at",
     "thankYouHeading": "Thanks for reaching out!",
     "thankYouLine1": "Your message has been sent and is currently sailing through the digital winds.",
     "thankYouLine2": "I'll get back to you as soon as I can. Let's make something awesome together.",

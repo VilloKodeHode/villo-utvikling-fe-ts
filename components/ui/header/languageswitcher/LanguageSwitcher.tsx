@@ -1,26 +1,29 @@
 "use client";
 
-//TODO: Check if code works:
 import { redirectedPathname } from "@utils/redirectedPathName";
 import { routing } from "@i18n/routing";
-import Image from "next/legacy/image";
+import Image from "next/image";
 // Use <a> instead of <Link> for external domain navigation
 import { usePathname } from "next/navigation";
 
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
-export default function LanguageSwitcher({ className }) {
+export default function LanguageSwitcher({ className = "" }) {
+  const t = useTranslations("ui");
   const pathname = usePathname();
   const currentLocale = useLocale();
 
   return (
     <div className={className}>
-      <ul className="flex gap-3">
+      <ul
+        aria-label={t("chooseLanguage")}
+        className="flex gap-3">
         {routing.locales.map((locale) => (
           <li key={locale}>
             <a
               href={redirectedPathname(pathname, locale)}
-              className={currentLocale === locale ? "" : ""}>
+              hrefLang={locale === "no" ? "nb" : "en"}
+              aria-current={currentLocale === locale ? "true" : undefined}>
               <Image
                 className={`w-fit h-5 hover:scale-125 transition cursor-pointer ${
                   currentLocale === locale
@@ -29,7 +32,7 @@ export default function LanguageSwitcher({ className }) {
                 }`}
                 src={`/images/flags/${locale}.png`}
                 width={450}
-                alt={locale}
+                alt={t(`languages.${locale}`)}
                 height={300}
               />
             </a>

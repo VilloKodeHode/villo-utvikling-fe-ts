@@ -9,13 +9,13 @@ import { NavBar } from "@components/ui/navigation/navbar/NavBar";
 import { Header } from "@components/ui/header/Header";
 import Footer from "@components/ui/footer/Footer";
 import { FloatingUtilsBar } from "@components/ui/header/floatingUtilBar/FloatingUtilBar";
-import type { RootProps } from "@app-types/PageProps";
+import { ScrollToTopButton } from "@components/atoms/ScrollToTopButton";
+import type { PageProps, RootProps } from "@app-types/PageProps";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import {
-  DynamicFloatingArrowUp,
-  DynamicTheCosmos,
-} from "@components/animation/Dynamic3DExports";
+import { DeferredCosmos } from "@components/animation/Dynamic3DExports";
+import { getDictionary } from "@lib/get-dictionary";
+import { businessJsonLd, siteUrls } from "@lib/seo";
 
 export const figtree = Figtree({ subsets: ["latin"], display: "swap" });
 export const noto_emoji = Noto_Color_Emoji({
@@ -24,56 +24,27 @@ export const noto_emoji = Noto_Color_Emoji({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://www.villoutvikling.com"),
-  title: {
-    default: "Villo Utvikling",
-    template: "%s | Villo Utvikling",
-  },
-  description:
-    "Profesjonell frontend- og webutvikling med fokus på responsive, brukervennlige og visuelt tiltalende nettsider for bedrifter, klubber og privatpersoner.",
-  keywords:
-    "webutvikling, frontend utvikling, SEO tjenester, webdesign, nettsider, hjemmeside, bedriftside, klubbside, headless CMS, Sanity, MongoDB, JavaScript, freelance utvikler, rimelige webutvikling priser, profesjonell webutvikler, Vestfold, Tønsberg, Sandefjord, Oslo, Norge",
-  authors: [{ name: "Joakim Villo - Villo Utvikling" }],
-  robots: "index, follow",
-  alternates: {
-    canonical: "https://www.villoutvikling.no",
-    languages: {
-      no: "https://www.villoutvikling.no",
-      en: "https://www.villoutvikling.com",
+// Defaults for every page. Each page sets its own title, description,
+// canonical and hreflang through pageMetadata() in lib/seo.ts.
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+
+  return {
+    metadataBase: new URL(siteUrls[lang]),
+    title: {
+      default: "Villo Utvikling",
+      template: "%s | Villo Utvikling",
     },
-  },
-  openGraph: {
-    title: "Villo Utvikling",
-    description:
-      "Profesjonell frontend- og webutvikling med fokus på responsive, brukervennlige og visuelt tiltalende nettsider for bedrifter, klubber og privatpersoner.",
-    url: "https://www.villoutvikling.com",
-    siteName: "Villo Utvikling",
-    locale: "no-NO",
-    type: "website",
-    images: [
-      {
-        url: "/images/logo/Villo_Utvikling_full-Logo.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Villo Utvikling logo",
-        type: "image/png",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Villo Utvikling",
-    description:
-      "Profesjonell frontend- og webutvikling med fokus på responsive, brukervennlige og visuelt tiltalende nettsider.",
-    images: ["/images/logo/Villo_Utvikling_full-Logo.jpg"],
-  },
-  icons: {
-    icon: "/images/logo/logo-lightmode.svg",
-    apple: "/images/logo/logo-lightmode.svg",
-  },
-  generator: "Next.js 16",
-};
+    description: dictionary.metadata.home.description,
+    authors: [{ name: "Joakim Villo" }],
+    icons: {
+      icon: "/images/logo/logo-lightmode.svg",
+    },
+  };
+}
 
 export function generateStaticParams() {
   return [{ lang: "en" }, { lang: "no" }];
@@ -86,28 +57,49 @@ export default async function RootLayout({ children, params }: RootProps) {
 
   // Cast messages to any for legacy component compatibility
   const dictionary = messages as any;
+  const jsonLd = businessJsonLd(lang as any, dictionary.business);
 
   return (
-    <html lang={lang ? lang : "no"} suppressHydrationWarning>
+    <html
+      lang={lang === "en" ? "en" : "nb"}
+      suppressHydrationWarning>
       <body
         className={`${figtree.className} relative min-h-screen transition-colors duration-1000 bg-light-snow dark:bg-dark-midnight overflow-x-hidden antialiased`}>
-        <NextIntlClientProvider messages={messages}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+        {/* Only the small "ui" namespace is used by client components */}
+        <NextIntlClientProvider messages={{ ui: dictionary.ui }}>
           <AppUserProvider>
-            <DynamicTheCosmos />
+            <a
+              href="#main"
+              className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-200 focus:px-4 focus:py-2 focus:rounded-md bg-light-violet text-light-snow dark:bg-dark-lavender dark:text-dark-midnight font-bold">
+              {dictionary.ui.skipToContent}
+            </a>
+            <div
+              aria-hidden="true"
+              className="fixed inset-0 -z-10 pointer-events-none md:hidden star-background [--star:var(--color-light-dusk)] dark:[--star:var(--color-dark-frost)]"
+            />
+            <DeferredCosmos />
             <Header />
             <FloatingUtilsBar />
-            <NavBar
-              params={{ lang: lang as any }}
-              content={dictionary.menu_items}
-            />
+            <NavBar content={dictionary.menu_items} />
 
             <main
-              className={` flex flex-col animate-appear items-center px-4 sm:px-6 lg:px-12 justify-start overflow-x-hidden sm:mb-24 mb-12 sm:gap-28 gap-14`}>
+              id="main"
+              tabIndex={-1}
+              className="flex flex-col items-center px-4 sm:px-6 lg:px-12 justify-start overflow-x-hidden sm:mb-24 mb-12 sm:gap-28 gap-14 focus:outline-none">
               {children}
             </main>
-            <Footer content={dictionary.footer} />
+            <Footer
+              content={dictionary.footer}
+              business={dictionary.business}
+            />
             <CookiePopup content={dictionary.cookie} />
-            <DynamicFloatingArrowUp />
+            <ScrollToTopButton />
           </AppUserProvider>
           <SpeedInsights />
           <Analytics />

@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import { getDictionary } from "@lib/get-dictionary";
+import { pageMetadata } from "@lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 import { EmploymentSection } from "./sections/EmploymentSection";
@@ -6,6 +8,14 @@ import { ClientsSection } from "./sections/ClientSection";
 import type { PageProps } from "@app-types/PageProps";
 import { IntroSection } from "@components/molecyles/Sections";
 import { TestemonialsSection } from "./sections/TestemonialsSection";
+
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  return pageMetadata(lang, "/portfolio", dictionary.metadata.portfolio);
+}
 
 export default async function Home({ params }: PageProps) {
   const { lang } = await params;
@@ -19,14 +29,6 @@ export default async function Home({ params }: PageProps) {
       <ClientsSection content={content.customer_projects} />
       <EmploymentSection content={content.employment} />
       <TestemonialsSection content={content.testimonials} />
-      {/* <LetsGoCTA
-        type="email"
-        engText="Make me you coworker!"
-        norText="Få meg som medarbeider!"
-        href="/contact"
-      >
-        {language === "Norwegian" ? "Kontakt meg" : "Contact me"}
-      </LetsGoCTA> */}
     </>
   );
 }

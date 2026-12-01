@@ -1,5 +1,5 @@
 import { CTOThemedP, ThemedH2 } from "@components/atoms/ThemedText";
-import Image from "next/legacy/image";
+import Image from "next/image";
 
 export const ClientsSection = ({ content }) => {
   return (
@@ -17,7 +17,8 @@ export const ClientsSection = ({ content }) => {
           <a
             key={clientProject.name}
             href={clientProject.href}
-            target={clientProject.href ? "_blank" : undefined}
+            target="_blank"
+            rel="noopener noreferrer"
             className={`overflow-hidden relative rounded-sm shadow-lg hover:scale-105 transition`}>
             <CTOThemedP className="absolute z-10 transition-all top-0 right-0 p-1 rounded-bl-sm bg-light-violet">
               {clientProject.projectInfo}

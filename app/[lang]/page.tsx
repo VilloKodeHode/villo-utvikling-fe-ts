@@ -1,19 +1,19 @@
-import React, { Suspense } from "react";
+import type { Metadata } from "next";
 import { getDictionary } from "@lib/get-dictionary";
+import { pageMetadata } from "@lib/seo";
 import type { PageProps } from "@app-types/PageProps";
 import { HeroSection } from "./sections/HeroSection";
+import { ShowcaseSection } from "./sections/ShowcaseSection";
+import { ServicePageContent } from "app/[lang]/services/sections/ServicePageContent";
 import { setRequestLocale } from "next-intl/server";
 
-const ShowcaseSection = React.lazy(() =>
-  import("./sections/ShowcaseSection").then((module) => ({
-    default: module.ShowcaseSection,
-  }))
-);
-const ServicePageContent = React.lazy(() =>
-  import("app/[lang]/services/sections/ServicePageContent").then((module) => ({
-    default: module.ServicePageContent,
-  }))
-);
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  return pageMetadata(lang, "", dictionary.metadata.home);
+}
 
 export default async function Home({ params }: PageProps) {
   const { lang } = await params;
@@ -21,7 +21,7 @@ export default async function Home({ params }: PageProps) {
   const dictionary = await getDictionary(lang);
 
   return (
-    <Suspense fallback={<div>Loading...</div>}>
+    <>
       <HeroSection
         params={{ lang }}
         content={dictionary.heroSection}
@@ -32,6 +32,6 @@ export default async function Home({ params }: PageProps) {
         content={dictionary.service_card_section}
         params={{ lang }}
       />
-    </Suspense>
+    </>
   );
 }

@@ -99,7 +99,6 @@
   --animate-return-cog-spin: rotateLeft 0.5s ease-out forwards;
   --animate-out-cog-spin: rotateRight 0.5s ease-out forwards;
   --animate-cookie-shake: cookieShake 2s ease-in-out infinite forwards;
-  --animate-splash-screen-out: splashScreenDissapear 1.5s ease-in-out forwards;
   --animate-blur-in-out: blurInOut 0.3s ease-in-out forwards;
   --animate-blur-in-out-heavy: blurInOutHeavy 0.3s ease-in-out forwards;
   --animate-color-change: color-change-5x 16s linear infinite alternate both;
@@ -194,20 +193,6 @@
     }
     100% {
       opacity: 100%;
-    }
-  }
-  @keyframes splashScreenDissapear {
-    0% {
-      /* filter: blur(12px) */
-      /* transform: translateX(-100%); */
-      opacity: 100%;
-      display: flex;
-    }
-    100% {
-      /* filter: blur(0px) */
-      /* transform: translateX(100%); */
-      opacity: 0%;
-      display: none;
     }
   }
   @keyframes themeInAnimation {
@@ -477,6 +462,35 @@
   text-wrap: balance;
 }
 
+/* Lightweight star background for mobile (the 3D cosmos is desktop only).
+   Set the star color with --star, e.g. [--star:var(--color-dark-frost)] */
+@utility star-background {
+  background-image:
+    radial-gradient(1px 1px at 23px 41px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 97px 160px, var(--star) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 151px 73px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 212px 211px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 266px 118px, var(--star) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 58px 263px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 131px 307px, var(--star) 50%, transparent 100%),
+    radial-gradient(2px 2px at 301px 287px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 189px 389px, var(--star) 50%, transparent 100%),
+    radial-gradient(1px 1px at 37px 371px, var(--star) 50%, transparent 100%);
+  background-size: 331px 419px;
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 @layer utilities {
   @tailwind;
 }
@@ -631,7 +645,4 @@
     0px 0px 10px var(--color-dark-ice),
     0px 0px 15px var(--color-dark-shadow),
     0px 0px 20px var(--color-dark-frost);
-}
-
-.test {
 }

@@ -10,27 +10,29 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: "no",
 
-  // Domain-based routing for production
+  // Domain-based routing for production.
+  // The www domains come first, because next-intl redirects to the first
+  // domain that matches a locale (and Vercel redirects bare domains to www).
   domains:
     process.env.NODE_ENV === "production"
       ? [
-          {
-            domain: "villoutvikling.com",
-            defaultLocale: "en",
-            locales: ["en"],
-          },
           {
             domain: "www.villoutvikling.com",
             defaultLocale: "en",
             locales: ["en"],
           },
           {
-            domain: "villoutvikling.no",
+            domain: "www.villoutvikling.no",
             defaultLocale: "no",
             locales: ["no"],
           },
           {
-            domain: "www.villoutvikling.no",
+            domain: "villoutvikling.com",
+            defaultLocale: "en",
+            locales: ["en"],
+          },
+          {
+            domain: "villoutvikling.no",
             defaultLocale: "no",
             locales: ["no"],
           },

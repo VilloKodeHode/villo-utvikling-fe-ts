@@ -1,5 +1,5 @@
 import { ThemedP } from "@components/atoms/ThemedText";
-import type { ComponentProps } from "@app-types/PageProps";
+import type { DictionaryContent } from "@app-types/PageProps";
 import {
   ContactLogoLink,
   FacebookLogoLink,
@@ -7,8 +7,16 @@ import {
   LinkedInLogoLink,
 } from "@components/atoms/LogoLink";
 
-export default async function Footer({ content }: ComponentProps) {
+export default function Footer({
+  content,
+  business,
+}: {
+  content: DictionaryContent;
+  business: DictionaryContent;
+}) {
   const year = new Date().getFullYear();
+  const linkStyle =
+    "underline-offset-4 hover:underline hover:text-light-violet dark:hover:text-dark-lavender";
 
   return (
     <footer
@@ -27,72 +35,36 @@ export default async function Footer({ content }: ComponentProps) {
             <GithubLogoLink />
             <FacebookLogoLink />
           </div>
-          <ThemedP>Email: Villokodehode@gmail.com</ThemedP>
-          <ThemedP>Phone: +47 932 850 44</ThemedP>
-          <ThemedP>Address: Pikåsveien 1D, 3160 Stokke</ThemedP>
+          <address className="not-italic flex flex-col gap-2">
+            <ThemedP>
+              {content.emailLabel}:{" "}
+              <a
+                className={linkStyle}
+                href={`mailto:${business.email}`}>
+                {business.email}
+              </a>
+            </ThemedP>
+            <ThemedP>
+              {content.phoneLabel}:{" "}
+              <a
+                className={linkStyle}
+                href={`tel:${business.phone}`}>
+                {business.phoneDisplay}
+              </a>
+            </ThemedP>
+            <ThemedP>
+              {content.addressLabel}: {business.streetAddress},{" "}
+              {business.postalCode} {business.locality}
+            </ThemedP>
+          </address>
         </div>
-        {/* Copyright Information */}
         <div
           className={`flex items-center text-center
             text-light-ash dark:text-white
           `}>
-          <h4 className="text-h4">{`© ${year} ${content?.companyName}`}</h4>
+          <p className="text-h4">{`© ${year} ${business.name}`}</p>
         </div>
-
-        {/* Privacy Policy and Terms of Service 
-        {/* <div className={`text-rt${text-light-snow" : "textdark:-dark-ice"}`}
-            <Link href="/privacy-polic">
-              <p className="">Privacy Policy</p>
-            </Link>
-            <Link href="/terms-of-service">
-              <p>Terms of Service</p>
-            </Link>
-          </div> */}
       </div>
     </footer>
   );
 }
-
-// export const FooterLinks = () => {
-
-//   return (
-//     <div className="flex flex-row">
-//       <div className="flex flex-row items-center justify-center m-4">
-//         <Link href="/contact">
-//           <FiMail
-//             className={`w-8 h-8 mr-4  ${
-//               theme === "light"
-//                 ? "text-light-mist hover:text-light-lavender"
-//                 : "text-dark-frost hover:text-dark-deep-violet"
-//             } duration-200  hover:scale-125`}
-//           />
-//         </Link>
-//       </div>
-//       <div className="flex flex-row items-center justify-center m-4">
-//         <a href="https://github.com/VilloKodeHode" target="_blank">
-//           <VscGithubAlt
-//             className={`w-8 h-8 mr-4  ${
-//               theme === "light"
-//                 ? "text-light-mist hover:text-light-lavender"
-//                 : "text-dark-frost hover:text-dark-deep-violet"
-//             } duration-200  hover:scale-125`}
-//           />
-//         </a>
-//       </div>
-//       <div className="flex flex-row items-center justify-center m-4">
-//         <a
-//           href="https://www.linkedin.com/in/joakim-villo-71b814a1/"
-//           target="_blank"
-//         >
-//           <SlSocialLinkedin
-//             className={`w-8 h-8 mr-4  ${
-//               theme === "light"
-//                 ? "text-light-mist hover:text-light-lavender"
-//                 : "text-dark-frost hover:text-dark-deep-violet"
-//             } duration-200  hover:scale-125`}
-//           />
-//         </a>
-//       </div>
-//     </div>
-//   );
-// };

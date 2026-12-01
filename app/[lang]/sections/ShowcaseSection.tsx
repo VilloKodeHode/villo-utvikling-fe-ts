@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/legacy/image";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ShowCaseHeaderText, ThemedP } from "@components/atoms/ThemedText";
 import { useTheme } from "next-themes";
@@ -35,9 +35,8 @@ export const ShowcaseSection = ({ content }) => {
               }`}
             className="animate-rotate-left-logo md:w-screen"
             alt=""
-            // width={2000}
-            // height={2000}
-            fill={true}
+            fill
+            sizes="100vw"
           />
         </div>
         <div className="flex animate-on-scroll justify-center opacity-0 md:flex-row h-[100vh] items-center gap-8 w-full max-w-6xl flex-col">

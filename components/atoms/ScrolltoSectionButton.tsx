@@ -1,6 +1,5 @@
 "use client";
 
-// import { scrollToSection } from "@utils/scrollLogic"
 import { CTAButton } from "./Buttons";
 
 export const ScrollToSectionButton = ({ children }) => {
@@ -23,10 +22,9 @@ export const ScrollToSectionButton = ({ children }) => {
   };
   return (
     <a
-      aria-label="check out my services"
       href="#service_section"
       onClick={(event) => scrollToSection(event, "service_section")}
-      className="">
+      className="rounded-full">
       <CTAButton>{children}</CTAButton>
     </a>
   );

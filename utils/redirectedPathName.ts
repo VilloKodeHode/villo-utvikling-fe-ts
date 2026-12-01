@@ -29,8 +29,8 @@ export const redirectedPathname = (pathname: string, locale: Locale) => {
   }
   // Production: use clean URLs, switch domain for language
   if (locale === "no") {
-    return `https://villoutvikling.no${newPath}`;
+    return `https://www.villoutvikling.no${newPath}`;
   } else {
-    return `https://villoutvikling.com${newPath}`;
+    return `https://www.villoutvikling.com${newPath}`;
   }
 };
