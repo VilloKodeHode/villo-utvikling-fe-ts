@@ -12,6 +12,10 @@
       "title": "Tjenester innen webutvikling",
       "description": "Nettsider, søkemotoroptimalisering, nettinnhold, CMS og integrasjon med sosiale medier fra Villo Utvikling."
     },
+    "packages": {
+      "title": "Pakker og priser",
+      "description": "Nettsidepakker med fast pris for lokale bedrifter: Start, Bedrift og Vedlikehold. Se hva som er inkludert, og bestill en gratis nettsidesjekk."
+    },
     "serviceDetails": {
       "website": {
         "title": "Ny nettside",
@@ -128,7 +132,7 @@
         "TODO(Joakim): resultat for Bavakt, f.eks. flere eller bedre forespørsler"
       ],
       "cta": "Les hele caset",
-      "href": "/portfolio/bavakt",
+      "slug": "bavakt",
       "image": "/images/companies/bavakt-logo_black-4.svg",
       "imageAlt": "Bavakt"
     },
@@ -251,6 +255,96 @@
         "cta": "Velg Vedlikehold"
       }
     ]
+  },
+  "packagesPage": {
+    "title": "Pakker og priser",
+    "description": "Fast pris, tydelig innhold og ingen overraskelser. Velg pakken som passer bedriften din, eller bestill en gratis nettsidesjekk hvis du er usikker.",
+    "comparison": {
+      "_todo": "TODO(Joakim): bekreft innholdet i tabellen",
+      "title": "Sammenlign pakkene",
+      "caption": "Hva som er inkludert i pakkene Start, Bedrift og Vedlikehold",
+      "featureColumn": "Hva du får",
+      "included": "Inkludert",
+      "notIncluded": "Ikke inkludert",
+      "scrollLabel": "Sammenligning av pakkene",
+      "scrollHint": "Sveip sidelengs for å se alle pakkene →",
+      "rows": [
+        {
+          "feature": "Antall sider",
+          "values": {
+            "start": "1",
+            "bedrift": "Opptil rundt 5",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Tilpasset mobil",
+          "values": {
+            "start": true,
+            "bedrift": true,
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Skjema",
+          "values": {
+            "start": "Kontaktskjema",
+            "bedrift": "Forespørsler eller booking",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "SEO",
+          "values": {
+            "start": "Grunnleggende",
+            "bedrift": "SEO-oppsett",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Oppsett av Google-bedriftsprofil",
+          "values": {
+            "start": true,
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "CMS, så du kan endre innholdet selv",
+          "values": {
+            "start": false,
+            "bedrift": true,
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Hosting, oppdateringer og overvåking av oppetid",
+          "values": {
+            "start": "TODO(Joakim)",
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": true
+          }
+        },
+        {
+          "feature": "Små endringer i innholdet",
+          "values": {
+            "start": "TODO(Joakim)",
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": true
+          }
+        }
+      ]
+    },
+    "notIncluded": {
+      "title": "Dette er ikke inkludert",
+      "items": [
+        "TODO(Joakim): list opp hva som ikke er inkludert i pakkene, f.eks. domene, tekster og bilder, nettbutikk eller logo"
+      ]
+    },
+    "addOns": {
+      "title": "Tilleggstjenester",
+      "description": "Trenger du mer enn pakkene dekker? Les mer om tjenestene jeg også tilbyr."
+    }
   },
   "skills": {
     "title": "Min tech-stack",
@@ -584,10 +678,11 @@
 
   "menu_items": [
     { "text": "Hjem", "href": "/" },
+    { "text": "Pakker", "href": "/packages" },
+    { "text": "Tjenester", "href": "/services" },
+    { "text": "Portefølje", "href": "/portfolio" },
     { "text": "Om", "href": "/about" },
-    { "text": "Portfolio", "href": "/portfolio" },
-    { "text": "Kontakt", "href": "/contact" },
-    { "text": "Tjenester", "href": "/services" }
+    { "text": "Kontakt", "href": "/contact" }
   ],
 
   "service_card_section": {
@@ -597,37 +692,37 @@
       {
         "title": "Nettsider av høyeste kvalitet",
         "text": "Med design som følger de siste trendene og den nyeste teknologien for en moderne nettside.",
-        "href": "/services/website",
+        "service": "website",
         "buttonText": "Les mer"
       },
       {
         "title": "Søkemotoroptimalisering",
         "text": "Øk trafikken til din nettside med et bredt spekter av SEO (Søkemotoroptimalisering) tjenester.",
-        "href": "/services/SEO",
+        "service": "SEO",
         "buttonText": "Les mer"
       },
       {
         "title": "Engasjerende nettinnhold",
         "text": "Engasjerende opplevelser på nettet som kombinerer kraftfulle ord med iøynefallende visuelle elementer.",
-        "href": "/services/webcontent",
+        "service": "webcontent",
         "buttonText": "Les mer"
       },
       {
         "title": "Content Management System (CMS)",
         "text": "Integrer et innholdshåndteringssystem for at du selv skal kunne styre innholdet på din nettside.",
-        "href": "/services/CMS",
+        "service": "CMS",
         "buttonText": "Les mer"
       },
       {
         "title": "Integrasjon med sosiale medier",
         "text": "Koble sammen dine sosiale medier med din nettside for å vise fram innholdet ditt på en ny og spennende måte.",
-        "href": "/services/sosialmedia_integration",
+        "service": "sosialmedia_integration",
         "buttonText": "Les mer"
       }
     ]
   },
   "portfolio": {
-    "title": "Portfolio",
+    "title": "Portefølje",
     "description": "Med lidenskap for front-end-utvikling og et forpliktende fokus på å skape brukersentrerte design, gir jeg liv til din visjon. Utforsk prosjektene jeg har hatt gleden av å jobbe med, hver av dem representerer en blanding av kunst og teknologi som definerer min tilnærming.",
     "customer_projects": {
       "title": "Kundeprosjekter",

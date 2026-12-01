@@ -6,6 +6,21 @@ const withNextIntl = createNextIntlPlugin();
 const productionHost = [
   { type: "host", value: "(?:www\\.)?villoutvikling\\.(?:no|com)" },
 ];
+const norwegianHost = [{ type: "host", value: "(?:www\\.)?villoutvikling\\.no" }];
+
+// The .no site used English URLs before. Mirrors the pathnames and
+// serviceSlugs in i18n/routing.ts.
+const oldNorwegianUrls = {
+  "/about": "/om",
+  "/contact": "/kontakt",
+  "/portfolio": "/portefolje",
+  "/services": "/tjenester",
+  "/services/website": "/tjenester/nettside",
+  "/services/SEO": "/tjenester/seo",
+  "/services/webcontent": "/tjenester/nettinnhold",
+  "/services/CMS": "/tjenester/cms",
+  "/services/sosialmedia_integration": "/tjenester/sosiale-medier",
+};
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -26,6 +41,12 @@ const nextConfig = {
         destination: "https://www.villoutvikling.com/:path*",
         permanent: true,
       },
+      ...Object.entries(oldNorwegianUrls).map(([source, destination]) => ({
+        source,
+        has: norwegianHost,
+        destination,
+        permanent: true,
+      })),
     ];
   },
 };

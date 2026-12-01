@@ -2,10 +2,11 @@ import { useTranslations } from "next-intl";
 import NavItem from "../molecules/NavItem";
 import LogoComponent from "@components/atoms/Logo";
 import HamburgerBar from "../hamburgerbar/HamburgerBar";
+import type { StaticPathname } from "@i18n/routing";
 
 interface MenuItem {
   text: string;
-  href: string;
+  href: StaticPathname;
 }
 
 export const NavBar = ({ content: menuItems }: { content: MenuItem[] }) => {

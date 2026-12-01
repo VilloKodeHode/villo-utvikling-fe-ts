@@ -15,7 +15,8 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { DeferredCosmos } from "@components/animation/Dynamic3DExports";
 import { getDictionary } from "@lib/get-dictionary";
-import { businessJsonLd, jsonLdHtml, siteUrls } from "@lib/seo";
+import { businessJsonLd, jsonLdHtml } from "@lib/seo";
+import { siteUrls } from "@i18n/routing";
 
 export const figtree = Figtree({ subsets: ["latin"], display: "swap" });
 export const noto_emoji = Noto_Color_Emoji({

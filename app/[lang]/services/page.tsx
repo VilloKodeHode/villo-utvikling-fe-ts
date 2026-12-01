@@ -3,14 +3,14 @@ import { ServicePageContent } from "./sections/ServicePageContent";
 import { setRequestLocale } from "next-intl/server";
 import type { PageProps } from "@app-types/PageProps";
 import { getDictionary } from "@lib/get-dictionary";
-import { pageMetadata } from "@lib/seo";
+import { localizedPaths, pageMetadata } from "@lib/seo";
 
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  return pageMetadata(lang, "/services", dictionary.metadata.services);
+  return pageMetadata(lang, localizedPaths("/services"), dictionary.metadata.services);
 }
 
 export default async function Home({ params }: PageProps) {

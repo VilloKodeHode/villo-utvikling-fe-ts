@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { getDictionary } from "@lib/get-dictionary";
-import { pageMetadata, serviceSlugs } from "@lib/seo";
+import { pageMetadata, servicePaths } from "@lib/seo";
+import { serviceFromSlug, serviceSlugs, type Locale } from "@i18n/routing";
+import { notFound } from "next/navigation";
 import {
   ThemedH1,
   ThemedH2,
@@ -13,22 +15,31 @@ import type { DynamicPageProps } from "@app-types/PageProps";
 
 import { setRequestLocale } from "next-intl/server";
 
-// Only the services in the JSON files exist. Anything else is a 404.
+// Only the services in serviceSlugs exist, with the slug for each language
+// (e.g. /tjenester/seo and /services/SEO). Anything else is a 404.
 export const dynamicParams = false;
 
-export function generateStaticParams() {
-  return serviceSlugs.map((service) => ({ service }));
+export function generateStaticParams({
+  params,
+}: {
+  params: { lang: string };
+}) {
+  return Object.values(serviceSlugs).map((slugs) => ({
+    service: slugs[params.lang as Locale],
+  }));
 }
 
 export async function generateMetadata({
   params,
 }: DynamicPageProps): Promise<Metadata> {
   const { service, lang } = await params;
+  const key = serviceFromSlug(service, lang);
+  if (!key) notFound();
   const dictionary = await getDictionary(lang);
   return pageMetadata(
     lang,
-    `/services/${service}`,
-    dictionary.metadata.serviceDetails[service]
+    servicePaths(key),
+    dictionary.metadata.serviceDetails[key]
   );
 }
 
@@ -36,8 +47,10 @@ export default async function Page({ params }: DynamicPageProps) {
   const { service, lang } = await params;
   setRequestLocale(lang as any);
 
+  const key = serviceFromSlug(service, lang);
+  if (!key) notFound();
   const dictionary = await getDictionary(lang);
-  const content = dictionary.services[service];
+  const content = dictionary.services[key];
   return (
     <>
       <section className="grid items-center max-w-6xl justify-center w-full min-h-[calc(100dvh-160px)]">

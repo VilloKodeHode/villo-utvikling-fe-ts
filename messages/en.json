@@ -12,6 +12,10 @@
       "title": "Web development services",
       "description": "Websites, search engine optimization, web content, CMS and social media integration from Villo Utvikling."
     },
+    "packages": {
+      "title": "Packages and prices",
+      "description": "Website packages with a fixed price for local businesses: Start, Business and Maintenance. See what's included, and book a free website check."
+    },
     "serviceDetails": {
       "website": {
         "title": "New website",
@@ -128,7 +132,7 @@
         "TODO(Joakim): results for Bavakt, e.g. more or better requests"
       ],
       "cta": "Read the full case study",
-      "href": "/portfolio/bavakt",
+      "slug": "bavakt",
       "image": "/images/companies/bavakt-logo_black-4.svg",
       "imageAlt": "Bavakt"
     },
@@ -251,6 +255,96 @@
         "cta": "Choose Maintenance"
       }
     ]
+  },
+  "packagesPage": {
+    "title": "Packages and prices",
+    "description": "A fixed price, clear contents and no surprises. Choose the package that fits your business, or book a free website check if you're not sure.",
+    "comparison": {
+      "_todo": "TODO(Joakim): confirm the contents of the table",
+      "title": "Compare the packages",
+      "caption": "What's included in the Start, Business and Maintenance packages",
+      "featureColumn": "What you get",
+      "included": "Included",
+      "notIncluded": "Not included",
+      "scrollLabel": "Package comparison",
+      "scrollHint": "Swipe sideways to see all packages →",
+      "rows": [
+        {
+          "feature": "Number of pages",
+          "values": {
+            "start": "1",
+            "bedrift": "Up to about 5",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Mobile-friendly",
+          "values": {
+            "start": true,
+            "bedrift": true,
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Form",
+          "values": {
+            "start": "Contact form",
+            "bedrift": "Requests or booking",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "SEO",
+          "values": {
+            "start": "Basic",
+            "bedrift": "SEO setup",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Google Business Profile setup",
+          "values": {
+            "start": true,
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "CMS, so you can edit the content yourself",
+          "values": {
+            "start": false,
+            "bedrift": true,
+            "vedlikehold": false
+          }
+        },
+        {
+          "feature": "Hosting, updates and uptime monitoring",
+          "values": {
+            "start": "TODO(Joakim)",
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": true
+          }
+        },
+        {
+          "feature": "Small content changes",
+          "values": {
+            "start": "TODO(Joakim)",
+            "bedrift": "TODO(Joakim)",
+            "vedlikehold": true
+          }
+        }
+      ]
+    },
+    "notIncluded": {
+      "title": "What's not included",
+      "items": [
+        "TODO(Joakim): list what's not included in the packages, e.g. domain, text and images, online store or logo"
+      ]
+    },
+    "addOns": {
+      "title": "Add-on services",
+      "description": "Need more than the packages cover? Read more about the other services I offer."
+    }
   },
   "skills": {
     "title": "My tech-stack",
@@ -589,10 +683,11 @@
 
   "menu_items": [
     { "text": "Home", "href": "/" },
-    { "text": "About", "href": "/about" },
+    { "text": "Packages", "href": "/packages" },
+    { "text": "Services", "href": "/services" },
     { "text": "Portfolio", "href": "/portfolio" },
-    { "text": "Contact", "href": "/contact" },
-    { "text": "Services", "href": "/services" }
+    { "text": "About", "href": "/about" },
+    { "text": "Contact", "href": "/contact" }
   ],
 
   "service_card_section": {
@@ -602,31 +697,31 @@
       {
         "title": "Websites of the highest quality",
         "text": "With design that follows the current trends and the latest technology for a modern website.",
-        "href": "/services/website",
+        "service": "website",
         "buttonText": "Read more"
       },
       {
         "title": "Search engine optimization",
         "text": "Increase traffic to your website with a comprehensive range of SEO (Search Engine Optimization) services.",
-        "href": "/services/SEO",
+        "service": "SEO",
         "buttonText": "Read more"
       },
       {
         "title": "Engaging web content",
         "text": "Captivating experiences that combine powerful words with eye-catching visuals.",
-        "href": "/services/webcontent",
+        "service": "webcontent",
         "buttonText": "Read more"
       },
       {
         "title": "Content Management System (CMS)",
         "text": "Integrate a content management system so that you can manage your content on your website.",
-        "href": "/services/CMS",
+        "service": "CMS",
         "buttonText": "Read more"
       },
       {
         "title": "Social media integration",
         "text": "Connect your social media with your website to show content from your social media in a new and exciting way.",
-        "href": "/services/sosialmedia_integration",
+        "service": "sosialmedia_integration",
         "buttonText": "Read more"
       }
     ]

@@ -1,3 +1,4 @@
+import { useLocale } from "next-intl";
 import { ReadMoreButton } from "@components/atoms/Buttons";
 import {
   ThemedH1,
@@ -6,7 +7,7 @@ import {
   ThemedP,
 } from "@components/atoms/ThemedText";
 import type { ComponentPropsWithParams } from "@app-types/PageProps";
-import { Link } from "@i18n/routing";
+import { Link, serviceSlugs, type Locale } from "@i18n/routing";
 
 export const ServicePageContent = ({
   content,
@@ -31,7 +32,7 @@ export const ServicePageContent = ({
               <ServiceCard
                 title={item.title}
                 text={item.text}
-                href={item.href}
+                service={item.service}
                 buttonText={item.buttonText}
               />
             </li>
@@ -42,15 +43,33 @@ export const ServicePageContent = ({
   );
 };
 
-export const ServiceCard = ({ title, text, href, buttonText }) => {
+// service is the key in serviceSlugs, e.g. "SEO" (-> /tjenester/seo on .no)
+export const ServiceCard = ({
+  title,
+  text,
+  service,
+  buttonText,
+  headingAs = "h2",
+}: {
+  title: string;
+  text: string;
+  service: string;
+  buttonText: string;
+  headingAs?: "h2" | "h3";
+}) => {
+  const locale = useLocale() as Locale;
+
   return (
     <Link
-      href={href}
+      href={{
+        pathname: "/services/[service]",
+        params: { service: serviceSlugs[service][locale] },
+      }}
       className="block cursor-pointer rounded-sm">
       <div
         className={`relative z-[99] max-w-sm md:mt-0 md:col-span-1 group grid gap-2 min-h-[240px] p-6 glass-morphism interactive-box`}>
         <ThemedH4
-          as="h2"
+          as={headingAs}
           className={`font-bold z-10 max-w-fit transition-colors dark:group-hover:text-dark-lavender ease-linear group-hover:text-light-violet`}>
           {title}
         </ThemedH4>

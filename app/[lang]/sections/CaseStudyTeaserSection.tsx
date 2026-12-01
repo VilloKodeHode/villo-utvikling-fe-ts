@@ -39,7 +39,7 @@ export const CaseStudyTeaserSection = ({ content }: ComponentProps) => {
             ))}
           </ul>
           <Link
-            href={content?.href}
+            href={{ pathname: "/portfolio/[slug]", params: { slug: content?.slug } }}
             className="mt-2 rounded-full w-fit">
             <ArrowCTA>{content?.cta}</ArrowCTA>
           </Link>

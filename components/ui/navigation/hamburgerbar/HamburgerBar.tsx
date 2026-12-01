@@ -5,11 +5,12 @@ import NavItem from "../molecules/NavItem";
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { CrossIcon, HamburgerIcon } from "@components/atoms/SvgIcons";
+import type { StaticPathname } from "@i18n/routing";
 
 export default function HamburgerBar({
   menuItems,
 }: {
-  menuItems: { text: string; href: string }[];
+  menuItems: { text: string; href: StaticPathname }[];
 }) {
   const t = useTranslations("ui");
   const [isOpen, setIsOpen] = useState(false);

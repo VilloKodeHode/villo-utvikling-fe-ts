@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDictionary } from "@lib/get-dictionary";
-import { faqJsonLd, jsonLdHtml, pageMetadata } from "@lib/seo";
+import { faqJsonLd, jsonLdHtml, localizedPaths, pageMetadata } from "@lib/seo";
 import type { PageProps } from "@app-types/PageProps";
 import { setRequestLocale } from "next-intl/server";
 import { HeroSection } from "./sections/HeroSection";
@@ -17,7 +17,7 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  return pageMetadata(lang, "", dictionary.metadata.home);
+  return pageMetadata(lang, localizedPaths("/"), dictionary.metadata.home);
 }
 
 export default async function Home({ params }: PageProps) {

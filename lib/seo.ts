@@ -1,24 +1,44 @@
 import type { Metadata } from "next";
-import type { Locale } from "@i18n/routing";
-import noMessages from "../messages/no.json";
+import {
+  localizedPath,
+  serviceSlugs,
+  servicePath,
+  siteUrls,
+  type Locale,
+  type Pathname,
+} from "@i18n/routing";
 
-// Each language lives on its own domain (see i18n/routing.ts)
-export const siteUrls = {
-  no: "https://www.villoutvikling.no",
-  en: "https://www.villoutvikling.com",
-};
+// The path of one page in each language, e.g. { no: "/kontakt", en: "/contact" }
+type LocalizedPaths = Record<Locale, string>;
 
-export const serviceSlugs = Object.keys(noMessages.services);
+export const localizedPaths = (pathname: Pathname): LocalizedPaths => ({
+  no: localizedPath(pathname, "no"),
+  en: localizedPath(pathname, "en"),
+});
+
+export const servicePaths = (service: string): LocalizedPaths => ({
+  no: servicePath(service, "no"),
+  en: servicePath(service, "en"),
+});
 
 // Every indexable page. Add new routes here so they get into the sitemap.
-export const sitePaths = [
-  "",
-  "/about",
+const staticPages: Pathname[] = [
+  "/",
+  "/packages",
   "/services",
-  ...serviceSlugs.map((slug) => `/services/${slug}`),
   "/portfolio",
+  "/about",
   "/contact",
 ];
+
+export const sitePages: LocalizedPaths[] = [
+  ...staticPages.map(localizedPaths),
+  ...Object.keys(serviceSlugs).map(servicePaths),
+];
+
+// Full URL. The home page is the bare domain, without a trailing slash.
+export const pageUrl = (locale: Locale, path: string) =>
+  `${siteUrls[locale]}${path === "/" ? "" : path}`;
 
 const ogImage = {
   url: "/images/logo/Villo_Utvikling_full-Logo.jpg",
@@ -31,26 +51,26 @@ const ogImage = {
 export const localeFromHost = (host: string): Locale =>
   host.includes("villoutvikling.com") ? "en" : "no";
 
-export const languageAlternates = (path: string) => ({
-  nb: `${siteUrls.no}${path}`,
-  no: `${siteUrls.no}${path}`,
-  en: `${siteUrls.en}${path}`,
-  "x-default": `${siteUrls.no}${path}`,
+export const languageAlternates = (paths: LocalizedPaths) => ({
+  nb: pageUrl("no", paths.no),
+  no: pageUrl("no", paths.no),
+  en: pageUrl("en", paths.en),
+  "x-default": pageUrl("no", paths.no),
 });
 
 export const pageMetadata = (
   lang: Locale,
-  path: string,
+  paths: LocalizedPaths,
   { title, description }: { title: string; description: string }
 ): Metadata => {
-  const url = `${siteUrls[lang]}${path}`;
+  const url = pageUrl(lang, paths[lang]);
 
   return {
     title,
     description,
     alternates: {
       canonical: url,
-      languages: languageAlternates(path),
+      languages: languageAlternates(paths),
     },
     openGraph: {
       title,

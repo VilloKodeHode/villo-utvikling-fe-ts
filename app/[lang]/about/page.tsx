@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDictionary } from "@lib/get-dictionary";
-import { pageMetadata } from "@lib/seo";
+import { localizedPaths, pageMetadata } from "@lib/seo";
 import { setRequestLocale } from "next-intl/server";
 import {
   AltIntroSection,
@@ -15,7 +15,7 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  return pageMetadata(lang, "/about", dictionary.metadata.about);
+  return pageMetadata(lang, localizedPaths("/about"), dictionary.metadata.about);
 }
 
 export default async function Home({ params }: PageProps) {

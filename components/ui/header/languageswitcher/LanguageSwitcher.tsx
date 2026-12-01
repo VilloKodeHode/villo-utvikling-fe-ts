@@ -1,17 +1,62 @@
 "use client";
 
-import { redirectedPathname } from "@utils/redirectedPathName";
-import { routing } from "@i18n/routing";
 import Image from "next/image";
-// Use <a> instead of <Link> for external domain navigation
-import { usePathname } from "next/navigation";
-
+import { useParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import {
+  localizedPath,
+  routing,
+  serviceFromSlug,
+  serviceSlugs,
+  siteUrls,
+  usePathname,
+  type Locale,
+} from "@i18n/routing";
+
+// Link to the same page in the other language. The languages live on
+// different domains and have translated URLs (and service slugs), so this
+// is a plain <a> with a full URL instead of <Link>.
+const otherLanguageHref = (
+  pathname: string,
+  params: Record<string, string | string[] | undefined>,
+  from: Locale,
+  to: Locale
+) => {
+  const pathParams: Record<string, string> = {};
+  if (typeof params.service === "string") {
+    const service = serviceFromSlug(params.service, from);
+    pathParams.service = service ? serviceSlugs[service][to] : params.service;
+  }
+  if (typeof params.slug === "string") {
+    pathParams.slug = params.slug;
+  }
+  const path = localizedPath(pathname, to, pathParams);
+
+  // Locally, both languages run on the same host with a /no or /en prefix
+  const isLocal =
+    process.env.NODE_ENV === "development" ||
+    (typeof window !== "undefined" &&
+      (window.location.hostname === "localhost" ||
+        window.location.hostname.startsWith("127.")));
+  if (isLocal) {
+    return `/${to}${path === "/" ? "" : path}`;
+  }
+  return `${siteUrls[to]}${path === "/" ? "" : path}`;
+};
 
 export default function LanguageSwitcher({ className = "" }) {
   const t = useTranslations("ui");
-  const pathname = usePathname();
-  const currentLocale = useLocale();
+  const params = useParams();
+  // The internal pathname, e.g. "/services/[service]" on /tjenester/seo.
+  // usePathname() can't resolve dynamic routes while pages are prerendered,
+  // so those are recognized from their params instead.
+  const currentPathname = usePathname();
+  const pathname = params.service
+    ? "/services/[service]"
+    : params.slug
+      ? "/portfolio/[slug]"
+      : currentPathname;
+  const currentLocale = useLocale() as Locale;
 
   return (
     <div className={className}>
@@ -21,7 +66,7 @@ export default function LanguageSwitcher({ className = "" }) {
         {routing.locales.map((locale) => (
           <li key={locale}>
             <a
-              href={redirectedPathname(pathname, locale)}
+              href={otherLanguageHref(pathname, params, currentLocale, locale)}
               hrefLang={locale === "no" ? "nb" : "en"}
               aria-current={currentLocale === locale ? "true" : undefined}>
               <Image
