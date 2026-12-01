@@ -573,6 +573,12 @@
              dark:bg-dark-onyx/50 backdrop-blur-[2px] transition;
     }
 
+    /* Like glass-morphism-card, but without hover, for non-clickable content */
+    .glass-morphism-panel {
+      @apply bg-light-cloud/50 border border-light-dusk
+             dark:bg-dark-onyx/50 dark:border-dark-shadow backdrop-blur-[2px];
+    }
+
     .glass-morphism-card {
       @apply bg-light-cloud/50 hover:bg-light-mist/60 
              border border-light-dusk
@@ -599,7 +605,7 @@
 
     .glass-morphism-button-inverse {
       @apply bg-light-violet text-light-snow hover:bg-light-snow hover:text-light-ash outline-light-dusk hover:outline
-             dark:bg-dark-lavender/90 dark:text-dark-frost dark:hover:bg-dark-onyx/70 dark:hover:text-dark-ice 
+             dark:bg-dark-lavender/90 dark:text-dark-midnight dark:hover:bg-dark-onyx/70 dark:hover:text-dark-ice
              dark:outline-dark-shadow backdrop-blur-sm;
     }
 

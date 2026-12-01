@@ -15,7 +15,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { DeferredCosmos } from "@components/animation/Dynamic3DExports";
 import { getDictionary } from "@lib/get-dictionary";
-import { businessJsonLd, siteUrls } from "@lib/seo";
+import { businessJsonLd, jsonLdHtml, siteUrls } from "@lib/seo";
 
 export const figtree = Figtree({ subsets: ["latin"], display: "swap" });
 export const noto_emoji = Noto_Color_Emoji({
@@ -67,9 +67,7 @@ export default async function RootLayout({ children, params }: RootProps) {
         className={`${figtree.className} relative min-h-screen transition-colors duration-1000 bg-light-snow dark:bg-dark-midnight overflow-x-hidden antialiased`}>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-          }}
+          dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
         />
         {/* Only the small "ui" namespace is used by client components */}
         <NextIntlClientProvider messages={{ ui: dictionary.ui }}>

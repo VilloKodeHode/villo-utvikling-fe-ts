@@ -3,9 +3,9 @@ import Image from "next/image";
 
 export const TestemonialsSection = ({ content }) => {
   return (
-    <div className="flex flex-col items-center gap-8">
+    <section className="flex flex-col items-center gap-8">
       <div className="text-center">
-        <ThemedH2 className="px-12 text-center">
+        <ThemedH2 className="px-12 font-bold text-center">
           {content.sectionTitle}
         </ThemedH2>
       </div>
@@ -13,7 +13,7 @@ export const TestemonialsSection = ({ content }) => {
         {content.testimonials.map((testimonial) => (
           <div
             key={testimonial.id}
-            className="grid grid-cols-1 xl:grid-cols-[1fr_2fr] overflow-hidden 2xl:grid-rows-1 grid-rows-[270px_1fr] gap-4 rounded-xl glass-morphism-card">
+            className="grid grid-cols-1 xl:grid-cols-[1fr_2fr] overflow-hidden xl:grid-rows-1 grid-rows-[270px_1fr] gap-4 rounded-xl glass-morphism-card">
             <div className="relative">
               <Image
                 className="object-cover w-full h-full"
@@ -52,6 +52,6 @@ export const TestemonialsSection = ({ content }) => {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };

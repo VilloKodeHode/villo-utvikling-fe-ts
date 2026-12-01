@@ -98,19 +98,6 @@ export const ThemedSmall = ({ children, className }: ThemedTextProps) => {
   );
 };
 
-export const ShowCaseHeaderText = ({
-  children,
-  className,
-}: ThemedTextProps) => {
-  return (
-    <h2
-      className={`text-light-obsidian
-       dark:text-dark-ice md:text-h2 ml:text-h4 text-h5 ml:leading-h4 leading-h5 md:leading-h2  ${className}`}>
-      {children}
-    </h2>
-  );
-};
-
 export const ThemedH4 = ({
   children,
   className,

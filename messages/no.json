@@ -1,8 +1,8 @@
 {
   "metadata": {
     "home": {
-      "title": "Villo Utvikling – nettsider for bedrifter i Vestfold og Telemark",
-      "description": "Villo Utvikling lager raske, mobilvennlige nettsider for bedrifter, klubber og privatpersoner. Lokal webutvikler i Stokke i Vestfold."
+      "title": "Villo Utvikling – nettsider for lokale bedrifter i Vestfold og Telemark",
+      "description": "Nettsider for håndverkere, servicebedrifter og klubber i Vestfold og Telemark. Fast pris, ferdig på rundt to uker. Bestill en gratis nettsidesjekk."
     },
     "about": {
       "title": "Om Joakim Villo, webutvikler",
@@ -46,7 +46,7 @@
   "business": {
     "name": "Villo Utvikling",
     "founder": "Joakim Villo",
-    "description": "Webutvikler i Stokke i Vestfold som lager nettsider for bedrifter, klubber og privatpersoner.",
+    "description": "Webutvikler i Stokke i Vestfold som lager nettsider for lokale bedrifter, håndverkere og klubber.",
     "email": "villokodehode@gmail.com",
     "phone": "+4793285044",
     "phoneDisplay": "+47 932 850 44",
@@ -77,12 +77,180 @@
     "linkedin": "Joakim Villo på LinkedIn (åpnes i ny fane)",
     "facebook": "Joakim Villo på Facebook (åpnes i ny fane)"
   },
-  "heroSection": {
-    "slogan": "Smarte nettsider. Klare resultater.",
-    "title": "Profesjonell webutvikling og moderne nettsider for bedrifter, klubber og privatpersoner",
-    "subtitle": "Få en nettside som bygger tillit, gir resultater og er enkel å bruke – skreddersydd for dine mål og din virksomhet.",
-    "cta": "Start prosjektet",
-    "ctaTwo": "Se hva jeg tilbyr"
+  "home": {
+    "hero": {
+      "kicker": "For håndverkere, servicebedrifter og klubber",
+      "title": "Nettsider for lokale bedrifter i Vestfold og Telemark – ferdig på 2 uker, fast pris",
+      "subtitle": "Jeg lager raske, mobilvennlige nettsider som gjør det enkelt for kundene å finne deg og ta kontakt. Du snakker direkte med utvikleren, og jeg tar meg av drift og oppdateringer etterpå.",
+      "highlights": [
+        "Fast pris, avtalt før vi starter",
+        "Ferdig på rundt 2 uker",
+        "Lokal utvikler i Stokke"
+      ],
+      "primaryCta": "Bestill gratis nettsidesjekk",
+      "secondaryCta": "Se pakker"
+    },
+    "problems": {
+      "title": "Nettsiden din skal skaffe deg oppdrag",
+      "intro": "Tre vanlige problemer, og hvordan jeg løser dem.",
+      "solutionLabel": "Løsningen:",
+      "items": [
+        {
+          "title": "Kundene søker på mobilen",
+          "problem": "Når noen trenger hjelp, søker de på telefonen. Er nettsiden treg eller vanskelig å bruke, går de videre til neste.",
+          "solution": "Du får en rask nettside som er laget for mobil først."
+        },
+        {
+          "title": "En utdatert nettside koster deg oppdrag",
+          "problem": "Gammel informasjon og kontaktinfo som er vanskelig å finne, gjør at kundene velger en konkurrent.",
+          "solution": "Du får et moderne design med tydelig kontaktinfo og et skjema for å be om tilbud."
+        },
+        {
+          "title": "Du har ikke tid til å drifte nettsiden",
+          "problem": "Du skal drive bedriften din, ikke oppdatere programvare og fikse feil.",
+          "solution": "Jeg tar meg av drift, oppdateringer og sikkerhet, så nettsiden bare fungerer."
+        }
+      ]
+    },
+    "packagesPreview": {
+      "title": "Pakker med fast pris",
+      "subtitle": "Velg pakken som passer bedriften din. Prisen er fast, så du vet hva det koster før vi starter.",
+      "cta": "Se alle pakker og hva som er inkludert",
+      "href": "/packages"
+    },
+    "caseStudy": {
+      "label": "Kundecase",
+      "title": "Bavakt AS: ny nettside og serviceskjema for bassengservice",
+      "text": "Bavakt AS driver bassengservice. Jeg laget en ny nettside og et serviceskjema der kundene kan sende inn forespørsler med bilder vedlagt.",
+      "points": [
+        "Nettside laget med Next.js og Sanity som CMS",
+        "Serviceskjema med opplasting av bilder",
+        "TODO(Joakim): resultat for Bavakt, f.eks. flere eller bedre forespørsler"
+      ],
+      "cta": "Les hele caset",
+      "href": "/portfolio/bavakt",
+      "image": "/images/companies/bavakt-logo_black-4.svg",
+      "imageAlt": "Bavakt"
+    },
+    "process": {
+      "title": "Slik fungerer det",
+      "steps": [
+        {
+          "title": "Gratis nettsidesjekk",
+          "text": "Vi tar en kort prat på rundt 20 minutter. Jeg ser på nettsiden du har i dag, eller hva du trenger, og gir deg konkrete forslag."
+        },
+        {
+          "title": "Fast tilbud",
+          "text": "Du får et tilbud med fast pris og en tydelig plan. Ingen overraskelser."
+        },
+        {
+          "title": "Ferdig på rundt 2 uker",
+          "text": "Jeg bygger nettsiden, og du ser den underveis og kan komme med innspill."
+        },
+        {
+          "title": "Drift og vedlikehold",
+          "text": "Etter lansering tar jeg meg av drift, oppdateringer og små endringer, hvis du ønsker det."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Hva kundene sier",
+      "ids": [
+        "Vegard_Kristensen_quote",
+        "TrondBorg_quote"
+      ]
+    },
+    "faq": {
+      "title": "Ofte stilte spørsmål",
+      "items": [
+        {
+          "question": "Hva koster en nettside?",
+          "answer": "Du får alltid en fast pris før vi starter, så du vet nøyaktig hva det koster. Se pakkene for hva som er inkludert. TODO(Joakim): legg inn prisnivå når pakkeprisene er bestemt."
+        },
+        {
+          "question": "Hvor lang tid tar det?",
+          "answer": "En nettside er normalt ferdig på rundt to uker. Du får en tydelig tidsplan sammen med tilbudet."
+        },
+        {
+          "question": "Hvem eier nettsiden?",
+          "answer": "TODO(Joakim): forklar hvem som eier nettsiden, domenet og innholdet."
+        },
+        {
+          "question": "Hva inngår i vedlikehold?",
+          "answer": "Vedlikehold-pakken dekker hosting, oppdateringer, små endringer i innholdet og overvåking av at nettsiden er oppe. Du betaler en fast pris per måned."
+        },
+        {
+          "question": "Kan jeg oppdatere innholdet selv?",
+          "answer": "Ja. Med Bedrift-pakken får du et CMS der du kan endre tekst og bilder selv, uten teknisk kunnskap, og du får opplæring i hvordan det brukes. Har du Vedlikehold-pakken, kan jeg også gjøre mindre endringer for deg."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Klar for en nettside som jobber for deg?",
+      "text": "Bestill en gratis nettsidesjekk. Jeg ser på hva du har i dag og gir deg konkrete forslag, helt uforpliktende.",
+      "cta": "Bestill gratis nettsidesjekk"
+    }
+  },
+  "packages": {
+    "priceOneTimeLabel": "Engangspris",
+    "priceMonthlyLabel": "Per måned",
+    "deliveryTimeLabel": "Leveringstid",
+    "forWhoLabel": "Passer for",
+    "includedLabel": "Inkludert",
+    "items": [
+      {
+        "id": "start",
+        "_todo": "TODO(Joakim): bekreft navn, innhold, leveringstid og priser",
+        "name": "Start",
+        "description": "En enkel og profesjonell nettside på én side.",
+        "forWho": "Deg som vil bli funnet på nett og gjøre det enkelt for kunder å ta kontakt.",
+        "included": [
+          "Nettside på én side",
+          "Tilpasset mobil",
+          "Kontaktskjema",
+          "Grunnleggende SEO",
+          "Oppsett av Google-bedriftsprofil"
+        ],
+        "deliveryTime": "Rundt 2 uker",
+        "priceOneTime": "TODO(Joakim)",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Velg Start"
+      },
+      {
+        "id": "bedrift",
+        "_todo": "TODO(Joakim): bekreft navn, innhold, leveringstid og priser",
+        "name": "Bedrift",
+        "description": "En nettside med flere sider og skjema for forespørsler.",
+        "forWho": "Bedrifter som vil vise frem flere tjenester og oppdatere innholdet selv.",
+        "included": [
+          "Opptil rundt 5 sider",
+          "Skjema for forespørsler eller booking",
+          "CMS, så du kan endre innholdet selv",
+          "SEO-oppsett"
+        ],
+        "deliveryTime": "Rundt 2 uker",
+        "priceOneTime": "TODO(Joakim)",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Velg Bedrift"
+      },
+      {
+        "id": "vedlikehold",
+        "_todo": "TODO(Joakim): bekreft navn, innhold og pris",
+        "name": "Vedlikehold",
+        "description": "Drift og vedlikehold, så nettsiden alltid fungerer.",
+        "forWho": "Deg som vil slippe å tenke på teknikken.",
+        "included": [
+          "Hosting",
+          "Oppdateringer",
+          "Små endringer i innholdet",
+          "Overvåking av oppetid"
+        ],
+        "deliveryTime": "",
+        "priceOneTime": "",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Velg Vedlikehold"
+      }
+    ]
   },
   "skills": {
     "title": "Min tech-stack",
@@ -652,47 +820,6 @@
     }
   },
 
-  "showCaseList": [
-    {
-      "type": "logo",
-      "fileType": "svg",
-      "src": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
-      "alt": "Villo Utvikling",
-      "width": 400,
-      "height": 400,
-      "paragraph": "Engasjerende nettsider for ditt formål: Fra enkle til komplekse nettsider, som er tilpasset alle enheter."
-    },
-    {
-      "type": "design",
-      "fileType": "png",
-      "src": "/images/showcase/HeroDesign.png",
-      "alt": "Web design",
-      "width": 500,
-      "height": 300,
-      "title": "design",
-      "paragraph": "Gjennomgående design som er estetisk og funksjonelt, med fokus på brukervennlighet og konvertering"
-    },
-    {
-      "type": "development",
-      "fileType": "png",
-      "src": "/images/showcase/HeroDevelopment.png",
-      "alt": "Web development",
-      "width": 500,
-      "height": 300,
-      "title": "utvikling",
-      "paragraph": "Ekspertise innen utvikling av nettsider som er lette å vedlikeholde og endre innhold på"
-    },
-    {
-      "type": "collage",
-      "fileType": "webp",
-      "src": "/images/showcase/HeroCollage.webp",
-      "alt": "Web content",
-      "width": 500,
-      "height": 300,
-      "title": "innhold",
-      "paragraph": "Originalt innhold av høy kvalitet til nettsiden din, som er tilpasset ditt formål og målgruppe"
-    }
-  ],
   "footer": {
     "emailLabel": "E-post",
     "phoneLabel": "Telefon",

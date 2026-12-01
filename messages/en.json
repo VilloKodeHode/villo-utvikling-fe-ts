@@ -1,8 +1,8 @@
 {
   "metadata": {
     "home": {
-      "title": "Villo Utvikling – websites for businesses in Vestfold and Telemark",
-      "description": "Villo Utvikling builds fast, mobile-friendly websites for businesses, clubs and individuals. Local web developer based in Stokke, Vestfold."
+      "title": "Villo Utvikling – websites for local businesses in Vestfold and Telemark",
+      "description": "Websites for tradespeople, service businesses and clubs in Vestfold and Telemark. Fixed price, ready in about two weeks. Book a free website check."
     },
     "about": {
       "title": "About Joakim Villo, web developer",
@@ -46,7 +46,7 @@
   "business": {
     "name": "Villo Utvikling",
     "founder": "Joakim Villo",
-    "description": "Web developer in Stokke, Vestfold, building websites for businesses, clubs and individuals.",
+    "description": "Web developer in Stokke, Vestfold, building websites for local businesses, tradespeople and clubs.",
     "email": "villokodehode@gmail.com",
     "phone": "+4793285044",
     "phoneDisplay": "+47 932 850 44",
@@ -77,12 +77,180 @@
     "linkedin": "Joakim Villo on LinkedIn (opens in a new tab)",
     "facebook": "Joakim Villo on Facebook (opens in a new tab)"
   },
-  "heroSection": {
-    "slogan": "Smart websites. Real results.",
-    "title": "Professional web development and modern websites for businesses, clubs, and individuals",
-    "subtitle": "Get a website that builds trust, delivers results, and is easy to use – tailored to your goals and your business.",
-    "cta": "Start your project",
-    "ctaTwo": "See what I offer"
+  "home": {
+    "hero": {
+      "kicker": "For tradespeople, service businesses and clubs",
+      "title": "Websites for local businesses in Vestfold and Telemark – ready in 2 weeks, fixed price",
+      "subtitle": "I build fast, mobile-friendly websites that make it easy for customers to find you and get in touch. You talk directly to the developer, and I take care of hosting and updates afterwards.",
+      "highlights": [
+        "Fixed price, agreed before we start",
+        "Ready in about 2 weeks",
+        "Local developer in Stokke"
+      ],
+      "primaryCta": "Book a free website check",
+      "secondaryCta": "See packages"
+    },
+    "problems": {
+      "title": "Your website should win you jobs",
+      "intro": "Three common problems, and how I solve them.",
+      "solutionLabel": "The fix:",
+      "items": [
+        {
+          "title": "Customers search on their phones",
+          "problem": "When people need help, they search on their phone. If your website is slow or hard to use, they move on to the next one.",
+          "solution": "You get a fast website built for mobile first."
+        },
+        {
+          "title": "An outdated website costs you jobs",
+          "problem": "Old information and contact details that are hard to find make customers choose a competitor.",
+          "solution": "You get a modern design with clear contact details and a form for requesting a quote."
+        },
+        {
+          "title": "You don't have time to maintain a website",
+          "problem": "You're busy running your business, not updating software and fixing errors.",
+          "solution": "I take care of hosting, updates and security, so your website just works."
+        }
+      ]
+    },
+    "packagesPreview": {
+      "title": "Packages with a fixed price",
+      "subtitle": "Choose the package that fits your business. The price is fixed, so you know what it costs before we start.",
+      "cta": "See all packages and what's included",
+      "href": "/packages"
+    },
+    "caseStudy": {
+      "label": "Case study",
+      "title": "Bavakt AS: new website and service form for a pool service company",
+      "text": "Bavakt AS provides pool services. I built a new website and a service form where customers can send requests with photos attached.",
+      "points": [
+        "Website built with Next.js and Sanity as the CMS",
+        "Service form with photo uploads",
+        "TODO(Joakim): results for Bavakt, e.g. more or better requests"
+      ],
+      "cta": "Read the full case study",
+      "href": "/portfolio/bavakt",
+      "image": "/images/companies/bavakt-logo_black-4.svg",
+      "imageAlt": "Bavakt"
+    },
+    "process": {
+      "title": "How it works",
+      "steps": [
+        {
+          "title": "Free website check",
+          "text": "We have a short chat of about 20 minutes. I look at your current website, or what you need, and give you concrete suggestions."
+        },
+        {
+          "title": "Fixed-price offer",
+          "text": "You get an offer with a fixed price and a clear plan. No surprises."
+        },
+        {
+          "title": "Ready in about 2 weeks",
+          "text": "I build the website, and you see it along the way and can give feedback."
+        },
+        {
+          "title": "Hosting and maintenance",
+          "text": "After launch, I take care of hosting, updates and small changes, if you want me to."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "What my customers say",
+      "ids": [
+        "Vegard_Kristensen_quote",
+        "TrondBorg_quote"
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How much does a website cost?",
+          "answer": "You always get a fixed price before we start, so you know exactly what it costs. See the packages for what's included. TODO(Joakim): add the price level when the package prices are decided."
+        },
+        {
+          "question": "How long does it take?",
+          "answer": "A website is normally ready in about two weeks. You get a clear timeline together with the offer."
+        },
+        {
+          "question": "Who owns the website?",
+          "answer": "TODO(Joakim): explain who owns the website, the domain and the content."
+        },
+        {
+          "question": "What does maintenance include?",
+          "answer": "The Maintenance package covers hosting, updates, small content changes and monitoring that your website is up. You pay a fixed monthly price."
+        },
+        {
+          "question": "Can I update the content myself?",
+          "answer": "Yes. With the Business package you get a CMS where you can change text and images yourself, without technical knowledge, and you get training in how to use it. With the Maintenance package, I can also make smaller changes for you."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Ready for a website that works for you?",
+      "text": "Book a free website check. I'll look at what you have today and give you concrete suggestions, with no obligation.",
+      "cta": "Book a free website check"
+    }
+  },
+  "packages": {
+    "priceOneTimeLabel": "One-time price",
+    "priceMonthlyLabel": "Per month",
+    "deliveryTimeLabel": "Delivery time",
+    "forWhoLabel": "Good for",
+    "includedLabel": "Included",
+    "items": [
+      {
+        "id": "start",
+        "_todo": "TODO(Joakim): confirm name, contents, delivery time and prices",
+        "name": "Start",
+        "description": "A simple, professional one-page website.",
+        "forWho": "You want to be found online and make it easy for customers to get in touch.",
+        "included": [
+          "One-page website",
+          "Mobile-friendly",
+          "Contact form",
+          "Basic SEO",
+          "Google Business Profile setup"
+        ],
+        "deliveryTime": "About 2 weeks",
+        "priceOneTime": "TODO(Joakim)",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Choose Start"
+      },
+      {
+        "id": "bedrift",
+        "_todo": "TODO(Joakim): confirm name, contents, delivery time and prices",
+        "name": "Business",
+        "description": "A website with several pages and a request form.",
+        "forWho": "Businesses that want to show several services and update the content themselves.",
+        "included": [
+          "Up to about 5 pages",
+          "Request or booking form",
+          "CMS, so you can edit the content yourself",
+          "SEO setup"
+        ],
+        "deliveryTime": "About 2 weeks",
+        "priceOneTime": "TODO(Joakim)",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Choose Business"
+      },
+      {
+        "id": "vedlikehold",
+        "_todo": "TODO(Joakim): confirm name, contents and price",
+        "name": "Maintenance",
+        "description": "Hosting and maintenance, so your website always works.",
+        "forWho": "You'd rather not think about the technical side.",
+        "included": [
+          "Hosting",
+          "Updates",
+          "Small content changes",
+          "Uptime monitoring"
+        ],
+        "deliveryTime": "",
+        "priceOneTime": "",
+        "priceMonthly": "TODO(Joakim)",
+        "cta": "Choose Maintenance"
+      }
+    ]
   },
   "skills": {
     "title": "My tech-stack",
@@ -654,47 +822,6 @@
       ]
     }
   },
-  "showCaseList": [
-    {
-      "type": "logo",
-      "fileType": "svg",
-      "src": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
-      "alt": "Villo Utvikling",
-      "width": 400,
-      "height": 400,
-      "paragraph": "Engaging websites for your business: From simple to complex websites, tailored to all devices."
-    },
-    {
-      "type": "design",
-      "fileType": "png",
-      "src": "/images/showcase/HeroDesign.png",
-      "alt": "Web design",
-      "width": 500,
-      "height": 300,
-      "title": "design",
-      "paragraph": "Consistent design that is aesthetic and functional, with a focus on user-friendliness and conversion"
-    },
-    {
-      "type": "development",
-      "fileType": "png",
-      "src": "/images/showcase/HeroDevelopment.png",
-      "alt": "Web development",
-      "width": 500,
-      "height": 300,
-      "title": "development",
-      "paragraph": "Expertise in developing websites that are easy to maintain and change content on"
-    },
-    {
-      "type": "content",
-      "fileType": "webp",
-      "src": "/images/showcase/HeroCollage.webp",
-      "alt": "Web content",
-      "width": 500,
-      "height": 300,
-      "title": "content",
-      "paragraph": "Original high-quality content for your website, customized for your purpose and target audience"
-    }
-  ],
   "footer": {
     "emailLabel": "Email",
     "phoneLabel": "Phone",

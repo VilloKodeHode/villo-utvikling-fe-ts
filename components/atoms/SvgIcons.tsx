@@ -117,3 +117,37 @@ export const HamburgerIcon = () => {
     </svg>
   );
 };
+
+export const CheckIcon = () => {
+  return (
+    <svg
+      aria-hidden="true"
+      className="w-5 h-5 mt-0.5 shrink-0 text-light-violet dark:text-dark-lavender"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 12l5 5L20 7" />
+    </svg>
+  );
+};
+
+export const ChevronDownIcon = ({ className = "" }) => {
+  return (
+    <svg
+      aria-hidden="true"
+      className={`w-5 h-5 shrink-0 ${className}`}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      xmlns="http://www.w3.org/2000/svg">
+      <path d="M6 9l6 6 6-6" />
+    </svg>
+  );
+};

@@ -71,6 +71,23 @@ export const pageMetadata = (
   };
 };
 
+// For <script type="application/ld+json">. Escapes "<" so the content
+// can't close the script tag.
+export const jsonLdHtml = (data: object) =>
+  JSON.stringify(data).replace(/</g, "\\u003c");
+
+export const faqJsonLd = (
+  items: { question: string; answer: string }[]
+) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: items.map(({ question, answer }) => ({
+    "@type": "Question",
+    name: question,
+    acceptedAnswer: { "@type": "Answer", text: answer },
+  })),
+});
+
 export const businessJsonLd = (lang: Locale, business: any) => ({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",

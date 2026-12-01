@@ -20,8 +20,6 @@ export default async function Home({ params }: PageProps) {
   return (
     <div className="grid items-center justify-center w-full min-h-[calc(100dvh-160px)]">
       <ServicePageContent
-        headingLevel={1}
-        showOnScroll={false}
         content={dictionary.service_card_section}
         params={{ lang }}
       />
