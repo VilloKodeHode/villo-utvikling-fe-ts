@@ -20,6 +20,10 @@ export const serviceSlugs: Record<string, { no: string; en: string }> = {
   },
 };
 
+// Case studies, at /portefolje/<slug> and /portfolio/<slug>.
+// The content is in "caseStudies.items" in the JSON files, under the same slug.
+export const caseStudySlugs = ["bavakt"];
+
 export const routing = defineRouting({
   // Optional: Hide the default locale prefix (e.g. /om-oss instead of /no/om-oss)
   localePrefix: "as-needed",

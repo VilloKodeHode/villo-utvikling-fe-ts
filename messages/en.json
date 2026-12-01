@@ -40,7 +40,7 @@
     },
     "portfolio": {
       "title": "Portfolio",
-      "description": "Client projects, experience and testimonials from clients of Villo Utvikling."
+      "description": "Case studies, websites I have built for businesses, client feedback and the experience behind Villo Utvikling."
     },
     "contact": {
       "title": "Contact",
@@ -728,10 +728,38 @@
   },
   "portfolio": {
     "title": "Portfolio",
-    "description": "With a passion for front-end development and a commitment to creating user-centric designs, I bring your vision to life. Explore the projects I've had the privilege to work on, each representing the blend of art and technology that defines my approach.",
+    "description": "Websites I have built for businesses, and what clients say about working with me. Further down you'll find my experience and a few experiments from the lab.",
     "customer_projects": {
       "title": "Customer projects",
+      "visitSite": "Visit the website",
+      "readCaseStudy": "Read the case study",
+      "newTab": "opens in a new tab",
       "projects": [
+        {
+          "name": "Bavakt",
+          "jobDone": "New company homepage for Bavakt. Made with Next.js and Sanity.io as headless CMS.",
+          "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
+          "href": "https://www.bavakt.no/",
+          "completed": false,
+          "projectInfo": "Last phase of the project",
+          "caseStudy": "bavakt"
+        },
+        {
+          "name": "KVS - Kristensen Vedlikehold Service",
+          "jobDone": "New company homepage for KVS. Made with Next.js.",
+          "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
+          "href": "https://www.kvstrefelling.no/",
+          "completed": true,
+          "projectInfo": "Completed"
+        },
+        {
+          "name": "Trond Borg",
+          "jobDone": "Complete web store built with Wix.",
+          "imageUrl": "/images/companies/TrondBorg_logo.svg",
+          "href": "https://www.trond-borg.com/",
+          "completed": true,
+          "projectInfo": "Completed"
+        },
         {
           "name": "Wileo AS",
           "jobDone": "Created landing page and content for the website",
@@ -747,30 +775,19 @@
           "href": "https://www.hawiianalyse.no/",
           "completed": true,
           "projectInfo": "Completed"
-        },
+        }
+      ]
+    },
+    "lab": {
+      "title": "Lab",
+      "description": "This is where I try out new techniques and ideas. These are experiments, not client projects.",
+      "techLabel": "Built with:",
+      "projects": [
         {
-          "name": "Trond Borg",
-          "jobDone": "Complete web store built with Wix.",
-          "imageUrl": "/images/companies/TrondBorg_logo.svg",
-          "href": "https://www.trond-borg.com/",
-          "completed": true,
-          "projectInfo": "Completed"
-        },
-        {
-          "name": "KVS - Kristensen Vedlikehold Service",
-          "jobDone": "New company homepage for KVS. Made with Next.js.",
-          "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
-          "href": "https://www.kvstrefelling.no/",
-          "completed": true,
-          "projectInfo": "Completed"
-        },
-        {
-          "name": "Bavakt",
-          "jobDone": "New company homepage for Bavakt. Made with Next.js and Sanity.io as headless CMS.",
-          "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
-          "href": "https://www.bavakt.no/",
-          "completed": false,
-          "projectInfo": "Last phase of the project"
+          "name": "TheCosmos",
+          "description": "The animated starry sky in the background of this website. The stars sit in layers that move at different speeds as you scroll, with shooting stars, a nebula and an arrow-shaped constellation that takes you further down the page.",
+          "note": "Shown on larger screens, and not if you have turned on reduced motion.",
+          "tech": "Three.js and React Three Fiber"
         }
       ]
     },
@@ -915,6 +932,90 @@
           "personTitle": "Owner of Kristensen Maintenance Service"
         }
       ]
+    }
+  },
+  "caseStudies": {
+    "backLink": "Back to the portfolio",
+    "clientLabel": "Client",
+    "industryLabel": "Industry",
+    "locationLabel": "Location",
+    "deliveredLabel": "Delivered",
+    "techLabel": "Technology",
+    "visitSite": "Visit the website",
+    "newTab": "opens in a new tab",
+    "screenshotsTitle": "Screenshots",
+    "problemTitle": "The challenge",
+    "solutionTitle": "The solution",
+    "builtTitle": "What I built",
+    "resultTitle": "The result",
+    "testimonialTitle": "What the client says",
+    "items": {
+      "bavakt": {
+        "_todo": "TODO(Joakim): The plan says the service form has photo uploads, but the form on bavakt.no has no upload field (checked 1 December 2026). Confirm or remove the point here and on the home page (home.caseStudy.points). The challenge, result and quote are also missing.",
+        "metadata": {
+          "title": "Bavakt AS: website and service form",
+          "description": "How Villo Utvikling built a new website and a service request form for Bavakt AS, a pool service company in Sandefjord, Norway."
+        },
+        "label": "Case study",
+        "title": "Bavakt AS: new website and service form for a pool service company",
+        "intro": "Bavakt AS in Sandefjord services, maintains and repairs swimming pools in Vestfold and Telemark. I built a new website and a service form where customers can book a service.",
+        "client": "Bavakt AS",
+        "industry": "Pool service",
+        "location": "Sandefjord, Norway",
+        "delivered": "Website and service form",
+        "tech": "Next.js and Sanity",
+        "url": "https://www.bavakt.no/",
+        "problem": "TODO(Joakim): What was Bavakt's challenge before the new website? E.g. whether they had no website, an outdated one, or got requests that lacked important information.",
+        "solution": "A website that shows the services clearly, and a service form that asks for what Bavakt needs to answer a request.",
+        "built": [
+          "Website with services, about us, a gallery, contact details and opening hours",
+          "Service form where the customer picks what the request is about and describes the problem",
+          "TODO(Joakim): Photo uploads in the service form (not on bavakt.no yet)",
+          "A hidden form field that helps against spam",
+          "Sanity as the CMS, so Bavakt can update content such as the photo gallery themselves",
+          "Mobile-friendly"
+        ],
+        "result": "TODO(Joakim): Results for Bavakt, e.g. more or better requests.",
+        "testimonial": {
+          "quote": "TODO(Joakim): Quote from Bavakt.",
+          "person": "TODO(Joakim): Name",
+          "personTitle": "Bavakt AS"
+        },
+        "screenshots": [
+          {
+            "src": "/images/case-studies/bavakt/bavakt-forside-pc.webp",
+            "width": 1440,
+            "height": 900,
+            "device": "desktop",
+            "alt": "The bavakt.no front page on a computer, with the Norwegian heading “La oss hjelpe deg med svømmebassenget” (Let us help you with your swimming pool) over a photo of a pool.",
+            "caption": "The front page on a computer"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-forside-mobil.webp",
+            "width": 780,
+            "height": 1688,
+            "device": "mobile",
+            "alt": "The bavakt.no front page on a phone, with the heading and buttons to contact Bavakt and read about them.",
+            "caption": "The front page on a phone"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-serviceskjema-pc.webp",
+            "width": 1440,
+            "height": 1150,
+            "device": "desktop",
+            "alt": "The service form on bavakt.no on a computer, with fields for name, company, email, phone, what the request is about, a subject and a description.",
+            "caption": "The service form on a computer"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-serviceskjema-mobil.webp",
+            "width": 780,
+            "height": 1688,
+            "device": "mobile",
+            "alt": "The service form on bavakt.no on a phone, with one field per line.",
+            "caption": "The service form on a phone"
+          }
+        ]
+      }
     }
   },
   "footer": {

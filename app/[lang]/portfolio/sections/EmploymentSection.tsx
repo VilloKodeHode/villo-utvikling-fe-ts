@@ -10,7 +10,7 @@ import Link from "next/link";
 export const EmploymentSection = ({ content }) => {
   return (
     <section className="px-4 gap-10 grid max-w-7xl sm:px-6 lg:px-8">
-      <ThemedH2 className="px-12 text-center">{content.title} </ThemedH2>
+      <ThemedH2 className="px-12 font-bold text-center">{content.title} </ThemedH2>
       <div className="flex flex-wrap items-center justify-center py-4 gap-8">
         {content.companies.map((company, index) => (
           <div

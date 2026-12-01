@@ -40,7 +40,7 @@
     },
     "portfolio": {
       "title": "Portefølje",
-      "description": "Kundeprosjekter, erfaring og tilbakemeldinger fra kundene til Villo Utvikling."
+      "description": "Kundecase, nettsider jeg har laget for bedrifter, tilbakemeldinger fra kundene og erfaringen bak Villo Utvikling."
     },
     "contact": {
       "title": "Kontakt",
@@ -723,10 +723,38 @@
   },
   "portfolio": {
     "title": "Portefølje",
-    "description": "Med lidenskap for front-end-utvikling og et forpliktende fokus på å skape brukersentrerte design, gir jeg liv til din visjon. Utforsk prosjektene jeg har hatt gleden av å jobbe med, hver av dem representerer en blanding av kunst og teknologi som definerer min tilnærming.",
+    "description": "Nettsider jeg har laget for bedrifter, og hva kundene sier om samarbeidet. Lenger ned finner du erfaringen min og noen eksperimenter fra laben.",
     "customer_projects": {
       "title": "Kundeprosjekter",
+      "visitSite": "Se nettsiden",
+      "readCaseStudy": "Les caset",
+      "newTab": "åpnes i ny fane",
       "projects": [
+        {
+          "name": "Bavakt",
+          "jobDone": "Nytt nettsted for Bavakt. Laget med Next.js og Sanity.io som headless CMS.",
+          "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
+          "href": "https://www.bavakt.no/",
+          "completed": false,
+          "projectInfo": "Siste fase av prosjektet",
+          "caseStudy": "bavakt"
+        },
+        {
+          "name": "KVS - Kristensen Vedlikehold Service",
+          "jobDone": "Ny hjemmeside for Kristensen Vedlikehold Service. Laget med Next.js.",
+          "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
+          "href": "https://www.kvstrefelling.no/",
+          "completed": true,
+          "projectInfo": "Fullført"
+        },
+        {
+          "name": "Trond Borg",
+          "jobDone": "Jeg sto for hele nettbutikken hans. Laget med Wix.",
+          "imageUrl": "/images/companies/TrondBorg_logo.svg",
+          "href": "https://www.trond-borg.com/",
+          "completed": true,
+          "projectInfo": "Fullført"
+        },
         {
           "name": "Wileo AS",
           "jobDone": "Laget landingsside og innhold til nettsiden.",
@@ -742,30 +770,19 @@
           "href": "https://www.hawiianalyse.no/",
           "completed": true,
           "projectInfo": "Fullført"
-        },
+        }
+      ]
+    },
+    "lab": {
+      "title": "Lab",
+      "description": "Her tester jeg nye teknikker og ideer. Dette er eksperimenter, ikke kundeprosjekter.",
+      "techLabel": "Laget med:",
+      "projects": [
         {
-          "name": "Trond Borg",
-          "jobDone": "Jeg sto for hele nettbutikken hans. Laget med Wix.",
-          "imageUrl": "/images/companies/TrondBorg_logo.svg",
-          "href": "https://www.trond-borg.com/",
-          "completed": true,
-          "projectInfo": "Fullført"
-        },
-        {
-          "name": "KVS - Kristensen Vedlikehold Service",
-          "jobDone": "Ny hjemmeside for Kristensen Vedlikehold Service. Laget med Next.js.",
-          "imageUrl": "/images/companies/KVS-full-logo-alternative-black.svg",
-          "href": "https://www.kvstrefelling.no/",
-          "completed": true,
-          "projectInfo": "Fullført"
-        },
-        {
-          "name": "Bavakt",
-          "jobDone": "Nytt nettsted for Bavakt. Laget med Next.js og Sanity.io som headless CMS.",
-          "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
-          "href": "https://www.bavakt.no/",
-          "completed": false,
-          "projectInfo": "Siste fase av prosjektet"
+          "name": "TheCosmos",
+          "description": "Den animerte stjernehimmelen i bakgrunnen på denne nettsiden. Stjernene ligger i lag som beveger seg i ulik fart når du scroller, med stjerneskudd, en stjernetåke og et stjernebilde formet som en pil som tar deg videre ned på siden.",
+          "note": "Vises på større skjermer, og ikke hvis du har slått på redusert bevegelse.",
+          "tech": "Three.js og React Three Fiber"
         }
       ]
     },
@@ -915,6 +932,90 @@
     }
   },
 
+  "caseStudies": {
+    "backLink": "Tilbake til porteføljen",
+    "clientLabel": "Kunde",
+    "industryLabel": "Bransje",
+    "locationLabel": "Sted",
+    "deliveredLabel": "Leveranse",
+    "techLabel": "Teknologi",
+    "visitSite": "Se nettsiden",
+    "newTab": "åpnes i ny fane",
+    "screenshotsTitle": "Skjermbilder",
+    "problemTitle": "Utfordringen",
+    "solutionTitle": "Løsningen",
+    "builtTitle": "Dette laget jeg",
+    "resultTitle": "Resultatet",
+    "testimonialTitle": "Hva kunden sier",
+    "items": {
+      "bavakt": {
+        "_todo": "TODO(Joakim): Planen sier at serviceskjemaet har bildeopplasting, men skjemaet på bavakt.no har ikke noe opplastingsfelt (sjekket 1. desember 2026). Bekreft eller fjern punktet her og på forsiden (home.caseStudy.points). Utfordring, resultat og sitat mangler også.",
+        "metadata": {
+          "title": "Bavakt AS: nettside og serviceskjema",
+          "description": "Slik laget Villo Utvikling ny nettside og et serviceskjema for Bavakt AS, som driver bassengservice i Sandefjord."
+        },
+        "label": "Kundecase",
+        "title": "Bavakt AS: ny nettside og serviceskjema for bassengservice",
+        "intro": "Bavakt AS i Sandefjord gjør service, vedlikehold og reparasjon av svømmebasseng i Vestfold og Telemark. Jeg laget en ny nettside og et serviceskjema der kundene kan bestille service.",
+        "client": "Bavakt AS",
+        "industry": "Bassengservice",
+        "location": "Sandefjord",
+        "delivered": "Nettside og serviceskjema",
+        "tech": "Next.js og Sanity",
+        "url": "https://www.bavakt.no/",
+        "problem": "TODO(Joakim): Hva var utfordringen til Bavakt før den nye nettsiden? F.eks. om de manglet nettside, hadde en utdatert side, eller fikk forespørsler som manglet viktig informasjon.",
+        "solution": "En nettside som viser tjenestene tydelig, og et serviceskjema som spør om det Bavakt trenger for å svare på en henvendelse.",
+        "built": [
+          "Nettside med tjenester, om oss, galleri, kontaktinformasjon og åpningstider",
+          "Serviceskjema der kunden velger hva henvendelsen gjelder og beskriver problemet",
+          "TODO(Joakim): Opplasting av bilder i serviceskjemaet (ikke på bavakt.no ennå)",
+          "Skjult felt i skjemaet som hjelper mot spam",
+          "Sanity som CMS, så Bavakt kan oppdatere innhold som bildegalleriet selv",
+          "Tilpasset mobil"
+        ],
+        "result": "TODO(Joakim): Resultat for Bavakt, f.eks. flere eller bedre forespørsler.",
+        "testimonial": {
+          "quote": "TODO(Joakim): Sitat fra Bavakt.",
+          "person": "TODO(Joakim): Navn",
+          "personTitle": "Bavakt AS"
+        },
+        "screenshots": [
+          {
+            "src": "/images/case-studies/bavakt/bavakt-forside-pc.webp",
+            "width": 1440,
+            "height": 900,
+            "device": "desktop",
+            "alt": "Forsiden til bavakt.no på PC, med overskriften «La oss hjelpe deg med svømmebassenget» over et bilde av et basseng.",
+            "caption": "Forsiden på PC"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-forside-mobil.webp",
+            "width": 780,
+            "height": 1688,
+            "device": "mobile",
+            "alt": "Forsiden til bavakt.no på mobil, med overskriften og knappene «Kontakt oss» og «Les om oss».",
+            "caption": "Forsiden på mobil"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-serviceskjema-pc.webp",
+            "width": 1440,
+            "height": 1150,
+            "device": "desktop",
+            "alt": "Serviceskjemaet på bavakt.no på PC, med felt for navn, firma, e-post, telefon, hva henvendelsen gjelder, emne og beskrivelse.",
+            "caption": "Serviceskjemaet på PC"
+          },
+          {
+            "src": "/images/case-studies/bavakt/bavakt-serviceskjema-mobil.webp",
+            "width": 780,
+            "height": 1688,
+            "device": "mobile",
+            "alt": "Serviceskjemaet på bavakt.no på mobil, med ett felt per linje.",
+            "caption": "Serviceskjemaet på mobil"
+          }
+        ]
+      }
+    }
+  },
   "footer": {
     "emailLabel": "E-post",
     "phoneLabel": "Telefon",

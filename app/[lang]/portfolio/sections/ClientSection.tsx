@@ -1,46 +1,61 @@
-import { CTOThemedP, ThemedH2 } from "@components/atoms/ThemedText";
 import Image from "next/image";
+import { Link } from "@i18n/routing";
+import { ThemedH2, ThemedH4, ThemedP } from "@components/atoms/ThemedText";
+import { ArrowCTA, ExternalCTA } from "@components/atoms/Buttons";
+import type { ComponentProps } from "@app-types/PageProps";
 
-export const ClientsSection = ({ content }) => {
+export const ClientsSection = ({ content }: ComponentProps) => {
   return (
-    <section
-      data-scroll-target
-      className="relative z-10 flex flex-col gap-10 justify-self-center mx-auto max-w-7xl min-h-[30vh] py-12">
-      <div
-        className={`absolute w-screen h-full translate-x-1/2 -z-10 top-1/2 -translate-y-1/2 right-1/2 glass-morphism-section`}
-      />
-
-      <ThemedH2 className="text-center">{content.title} </ThemedH2>
-
-      <div className={`z-10 flex flex-wrap justify-center gap-12`}>
-        {content.projects.map((clientProject) => (
-          <a
-            key={clientProject.name}
-            href={clientProject.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`overflow-hidden relative rounded-sm shadow-lg hover:scale-105 transition`}>
-            <CTOThemedP className="absolute z-10 transition-all top-0 right-0 p-1 rounded-bl-sm bg-light-violet">
-              {clientProject.projectInfo}
-            </CTOThemedP>
-
-            <div
-              className={`z-20 group grid justify-center transition-all glass-morphism-card`}>
-              <div className="w-60 h-60  p-8">
-                <Image
-                  // placeholder="blur"
-                  // blurDataURL="/images/logo/logo-lightmode.svg"
-                  className={`object-contain w-full h-full dark:invert`}
-                  src={clientProject.imageUrl}
-                  alt={clientProject.name}
-                  width={300}
-                  height={300}
-                />
-              </div>
+    <section className="grid w-full gap-8 max-w-6xl">
+      <ThemedH2 className="font-bold text-center">{content?.title}</ThemedH2>
+      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {content?.projects.map((project) => (
+          <li
+            key={project.name}
+            className="flex flex-col gap-4 p-6 rounded-lg glass-morphism-panel">
+            <div className="grid h-32 p-4 rounded-lg place-items-center bg-light-snow/70 dark:bg-dark-midnight/50">
+              <Image
+                src={project.imageUrl}
+                alt=""
+                width={300}
+                height={300}
+                className="object-contain w-full h-24 dark:invert"
+              />
             </div>
-          </a>
+            <p className="text-sm font-bold text-light-violet dark:text-dark-lavender">
+              {project.projectInfo}
+            </p>
+            <ThemedH4
+              as="h3"
+              className="font-bold">
+              {project.name}
+            </ThemedH4>
+            <ThemedP className="grow">{project.jobDone}</ThemedP>
+            <div className="flex flex-wrap gap-3">
+              {project.caseStudy && (
+                <Link
+                  href={{
+                    pathname: "/portfolio/[slug]",
+                    params: { slug: project.caseStudy },
+                  }}
+                  className="rounded-full">
+                  <ArrowCTA>{content.readCaseStudy}</ArrowCTA>
+                </Link>
+              )}
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full">
+                <ExternalCTA>
+                  {content.visitSite}
+                  <span className="sr-only"> ({content.newTab})</span>
+                </ExternalCTA>
+              </a>
+            </div>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 };
