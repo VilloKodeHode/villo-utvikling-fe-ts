@@ -98,52 +98,10 @@
   --animate-out-cog-spin: rotateRight 0.5s ease-out forwards;
   --animate-blur-in-out: blurInOut 0.3s ease-in-out forwards;
   --animate-blur-in-out-heavy: blurInOutHeavy 0.3s ease-in-out forwards;
-  --animate-color-change: color-change-5x 16s linear infinite alternate both;
 
   @keyframes filler {
   }
 
-  @keyframes color-change-5x {
-    0% {
-      background: var(--color-light-snow);
-    }
-    20% {
-      background: var(--color-dark-lavender);
-    }
-    40% {
-      background: var(--color-dark-storm);
-    }
-    60% {
-      background: var(--color-dark-onyx);
-    }
-    80% {
-      background: var(--color-light-violet);
-    }
-    100% {
-      background: var(--color-light-dusk);
-    }
-  }
-
-  @keyframes buttonHover {
-    0% {
-      color: #c9fef5;
-    }
-    50% {
-      color: #22555c;
-    }
-    100% {
-      color: #c9fef5;
-    }
-  }
-
-  @keyframes glow {
-    0% {
-      opacity: 30%;
-    }
-    100% {
-      opacity: 100%;
-    }
-  }
   @keyframes slideRight {
     0% {
       translate: -100%;
@@ -461,39 +419,6 @@
 
   @layer components {
     /* @tailwind; */
-    .color_palette_gradient {
-      background: linear-gradient(
-        to right,
-        var(--color-light-snow),
-        var(--color-light-mist),
-        var(--color-light-cloud),
-        var(--color-light-fog),
-        var(--color-light-dusk),
-        var(--color-light-charcoal),
-        var(--color-light-graphite),
-        var(--color-light-ash),
-        var(--color-light-obsidian)
-      );
-    }
-    .color_palette_gradient_dark {
-      background: linear-gradient(
-        to right,
-        var(--color-dark-midnight),
-        var(--color-dark-onyx),
-        var(--color-dark-slate),
-        var(--color-dark-shadow),
-        var(--color-dark-storm),
-        var(--color-dark-twilight),
-        var(--color-dark-glacier),
-        var(--color-dark-frost),
-        var(--color-dark-ice)
-      );
-    }
-
-    .interactive-box {
-      @apply transition duration-200 ease-linear hover:scale-[1.05] active:scale-95 rounded-sm;
-    }
-
     .button-style {
       @apply sm:text-p text-sm sm:leading-p leading-sm rounded-full transition duration-200 ease-linear hover:scale-[1.05] active:scale-95 px-6 py-4 font-bold uppercase shadow-lg cursor-pointer flex justify-center items-center;
     }
@@ -509,39 +434,14 @@
              dark:border-dark-shadow backdrop-blur-[2px];
     }
 
-    .glass-morphism-plain {
-      @apply bg-light-mist/50 transition duration-200
-             dark:bg-dark-onyx/70 backdrop-blur-sm;
-    }
-
     .glass-morphism-ui {
       @apply bg-light-mist/50 transition duration-200
              dark:bg-dark-onyx/50 backdrop-blur-sm;
     }
 
-    .glass-morphism-section {
-      @apply bg-light-cloud/50 
-             dark:bg-dark-onyx/50 backdrop-blur-[2px] transition;
-    }
-
-    /* Like glass-morphism-card, but without hover, for non-clickable content */
     .glass-morphism-panel {
       @apply bg-light-cloud/50 border border-light-dusk
              dark:bg-dark-onyx/50 dark:border-dark-shadow backdrop-blur-[2px];
-    }
-
-    .glass-morphism-card {
-      @apply bg-light-cloud/50 hover:bg-light-mist/60 
-             border border-light-dusk
-             dark:bg-dark-onyx/50 dark:hover:bg-dark-shadow/60 
-             dark:border-dark-shadow backdrop-blur-[2px] transition;
-    }
-
-    .glass-morphism-card-alternative {
-      @apply bg-light-cloud/50 hover:bg-light-mist/60 
-             border border-light-dusk
-             dark:bg-dark-storm/30 dark:hover:bg-dark-storm/80 
-             dark:border-dark-shadow backdrop-blur-[2px];
     }
 
     .glass-morphism-tool_bar {
@@ -559,13 +459,6 @@
              dark:bg-dark-lavender/90 dark:text-dark-midnight dark:hover:bg-dark-onyx/70 dark:hover:text-dark-ice
              dark:outline-dark-shadow backdrop-blur-sm;
     }
-
-    .glass-morphism-inverse {
-      @apply bg-light-dusk/60 hover:bg-light-cloud/50 
-             border border-light-charcoal 
-             dark:bg-dark-twilight/50 dark:hover:bg-dark-glacier/60 
-             dark:border-dark-shadow backdrop-blur-sm;
-    }
   }
 
   body {
@@ -573,33 +466,4 @@
     background: var(--background);
     font-family: Arial, Helvetica, sans-serif;
   }
-}
-
-.scroll-into-view {
-  animation: appearing 2s ease forwards;
-  /* You can customize the animation properties (duration, timing function, etc.) */
-}
-
-@keyframes appearing {
-  from {
-    opacity: 0;
-    /* scale: 0; */
-  }
-  to {
-    /* scale: 1; */
-    opacity: 1;
-  }
-}
-
-.gradient-container {
-  position: relative;
-  background-color: none;
-}
-
-.service_icon {
-  text-shadow:
-    0px 0px 5px var(--color-dark-frost),
-    0px 0px 10px var(--color-dark-ice),
-    0px 0px 15px var(--color-dark-shadow),
-    0px 0px 20px var(--color-dark-frost);
 }

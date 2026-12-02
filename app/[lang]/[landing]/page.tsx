@@ -4,10 +4,9 @@ import { setRequestLocale } from "next-intl/server";
 import { getDictionary } from "@lib/get-dictionary";
 import { landingPaths, pageMetadata } from "@lib/seo";
 import { landingFromSlug, landingSlugs, type Locale } from "@i18n/routing";
-import { ThemedH2, ThemedPLarge } from "@components/atoms/ThemedText";
-import { CheckIcon } from "@components/atoms/SvgIcons";
 import { HeroSection } from "../sections/HeroSection";
 import { ProblemSection } from "../sections/ProblemSection";
+import { DetailsSection } from "../sections/DetailsSection";
 import { PackagesPreviewSection } from "../sections/PackagesPreviewSection";
 import { CaseStudyTeaserSection } from "../sections/CaseStudyTeaserSection";
 import { FinalCtaSection } from "../sections/FinalCtaSection";
@@ -77,26 +76,7 @@ export default async function LandingPage({ params }: LandingPageProps) {
     <>
       <HeroSection content={hero} />
       <ProblemSection content={problems} />
-      <section className="grid w-full gap-6 max-w-3xl">
-        <ThemedH2 className="font-bold text-balance">
-          {item.details.title}
-        </ThemedH2>
-        {item.details.paragraphs.map((paragraph: string) => (
-          <ThemedPLarge key={paragraph}>{paragraph}</ThemedPLarge>
-        ))}
-        {item.details.points.length > 0 && (
-          <ul className="grid gap-3 sm:grid-cols-2">
-            {item.details.points.map((point: string) => (
-              <li
-                key={point}
-                className="flex gap-2 text-light-obsidian dark:text-dark-ice">
-                <CheckIcon />
-                {point}
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+      <DetailsSection content={item.details} />
       <PackagesPreviewSection
         content={packagesIntro}
         packages={packages}

@@ -3,7 +3,8 @@ import { ChevronDownIcon } from "@components/atoms/SvgIcons";
 import type { ComponentProps } from "@app-types/PageProps";
 
 // Native <details> works with keyboard and screen readers without any JS.
-// The FAQPage JSON-LD for these questions is added on the home page.
+// The FAQPage JSON-LD for these questions is added by the page (home and
+// the service pages).
 export const FaqSection = ({ content }: ComponentProps) => {
   return (
     <section className="grid w-full gap-8 max-w-3xl">

@@ -1,8 +1,8 @@
 import { ThemedH2, ThemedPLarge } from "@components/atoms/ThemedText";
-import { ServiceCard } from "../../services/sections/ServicePageContent";
+import { ServiceCards } from "../../services/sections/ServiceCards";
 import type { DictionaryContent } from "@app-types/PageProps";
 
-// The existing service pages, offered as add-ons to the packages.
+// The service pages, offered as add-ons to the packages.
 // "website" is left out, because that is what the packages are.
 export const AddOnsSection = ({
   content,
@@ -17,21 +17,10 @@ export const AddOnsSection = ({
         <ThemedH2 className="font-bold">{content.title}</ThemedH2>
         <ThemedPLarge>{content.description}</ThemedPLarge>
       </div>
-      <ul className="flex flex-wrap justify-center gap-4 md:gap-6">
-        {cards
-          .filter((card) => card.service !== "website")
-          .map((card) => (
-            <li key={card.service}>
-              <ServiceCard
-                title={card.title}
-                text={card.text}
-                service={card.service}
-                buttonText={card.buttonText}
-                headingAs="h3"
-              />
-            </li>
-          ))}
-      </ul>
+      <ServiceCards
+        cards={cards.filter((card) => card.service !== "website")}
+        headingAs="h3"
+      />
     </section>
   );
 };

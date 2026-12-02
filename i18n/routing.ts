@@ -14,10 +14,7 @@ export const serviceSlugs: Record<string, { no: string; en: string }> = {
   SEO: { no: "seo", en: "SEO" },
   webcontent: { no: "nettinnhold", en: "webcontent" },
   CMS: { no: "cms", en: "CMS" },
-  sosialmedia_integration: {
-    no: "sosiale-medier",
-    en: "sosialmedia_integration",
-  },
+  sosialmedia_integration: { no: "sosiale-medier", en: "social-media" },
 };
 
 // Case studies, at /portefolje/<slug> and /portfolio/<slug>.

@@ -5,12 +5,12 @@
       "description": "Websites for tradespeople, service businesses and clubs in Vestfold and Telemark. Fixed price, ready in 2–4 weeks. Book a free website check."
     },
     "about": {
-      "title": "About Joakim Villo, web developer",
-      "description": "Get to know Joakim Villo, the web developer behind Villo Utvikling: background, the technologies I use and personal projects."
+      "title": "About Joakim Villo, web developer in Stokke",
+      "description": "Joakim Villo runs Villo Utvikling in Stokke, Norway, and builds websites for local businesses in Vestfold and Telemark. Read about my background and how I work."
     },
     "services": {
-      "title": "Web development services",
-      "description": "Websites, search engine optimization, web content, CMS and social media integration from Villo Utvikling."
+      "title": "Services: websites, SEO, content and CMS",
+      "description": "Websites, search engine optimization, text and images, CMS and social media for local businesses in Vestfold and Telemark."
     },
     "packages": {
       "title": "Packages and prices",
@@ -18,24 +18,24 @@
     },
     "serviceDetails": {
       "website": {
-        "title": "New website",
-        "description": "A fast, secure and mobile-friendly website, with a final price agreed before the project starts."
+        "title": "A new website for your business",
+        "description": "A fast, mobile-friendly website with a contact form, a fixed price and ready in 2–4 weeks. For local businesses in Vestfold and Telemark."
       },
       "SEO": {
         "title": "Search engine optimization (SEO)",
-        "description": "Get found on Google with technical SEO, local SEO and better content on your website."
+        "description": "Get found on Google in local searches, with a correctly set up website and Google Business Profile."
       },
       "webcontent": {
-        "title": "Web content",
-        "description": "Engaging text and visual content for your website, tailored to your audience and goals."
+        "title": "Web content: text and images",
+        "description": "Help with the text and images on your website, so customers understand what you offer and get in touch."
       },
       "CMS": {
-        "title": "Content management system (CMS)",
-        "description": "Update text, images and other content on your website yourself, without technical knowledge."
+        "title": "Content management (CMS)",
+        "description": "Change text, images and opening hours on your website yourself, without knowing code. Included in the Business package."
       },
       "sosialmedia_integration": {
-        "title": "Social media integration",
-        "description": "Show content from Instagram, Facebook and other social media directly on your website."
+        "title": "Social media on your website",
+        "description": "Links, share images and posts from Facebook, Instagram and YouTube, so your website and social media work together."
       }
     },
     "portfolio": {
@@ -363,341 +363,358 @@
       "description": "Need more than the packages cover? Read more about the other services I offer."
     }
   },
-  "skills": {
-    "title": "My tech-stack",
-    "paragraph": "This is my tech-stack. I use the best methods to ensure that the website is fast, modern and responsive.",
-    "skills": [
-      {
-        "name": "HTML",
-        "logo": "html",
-        "imageSrc": "/images/skills/html-logo.png",
-        "alt": "HTML logo",
-        "options": {
-          "saturate": "70",
-          "width": 53.5,
-          "colored": true
-        }
-      },
-      {
-        "name": "CSS",
-        "logo": "css",
-        "imageSrc": "/images/skills/css-logo.png",
-        "alt": "CSS3 logo",
-        "options": {
-          "saturate": "70",
-          "width": 53.5,
-          "colored": true
-        }
-      },
-      {
-        "name": "Javascript",
-        "logo": "javascript",
-        "imageSrc": "/images/skills/javascript-logo.png",
-        "alt": "Javascript logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "React",
-        "logo": "react",
-        "imageSrc": "/images/skills/react-logo.png",
-        "alt": "React logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "Nextjs",
-        "logo": "nextjs",
-        "imageSrc": "/images/skills/nextjs-logo.png",
-        "alt": "Nextjs logo",
-        "options": {
-          "saturate": "10",
-          "width": 53.5,
-          "colored": false
-        }
-      },
-      {
-        "name": "Tailwind CSS",
-        "logo": "tailwindcss",
-        "imageSrc": "/images/skills/tailwindcss-logo.png",
-        "alt": "Tailwind CSS logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "Figma",
-        "logo": "figma",
-        "imageSrc": "/images/skills/figma-logo.png",
-        "alt": "Figma logo",
-        "options": {
-          "saturate": "70",
-          "width": 40,
-          "colored": true
-        }
-      },
-      {
-        "name": "Sanity",
-        "logo": "sanity",
-        "imageSrc": "/images/skills/sanity-logo.png",
-        "alt": "Sanity logo",
-        "options": {
-          "saturate": "70",
-          "width": 45,
-          "colored": true
-        }
-      },
-      {
-        "name": "MongoDB",
-        "logo": "mongodb",
-        "imageSrc": "/images/skills/mongodb-logo.png",
-        "alt": "Mongo DB logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      }
-    ]
-  },
   "services": {
     "website": {
-      "top_title": "Need a new website?",
-
-      "top_paragraph": "I create websites that are optimized for the best user experience and web traffic. The latest technology is used to ensure that your website is fast, secure, and responsive. As a professional website designer, I specialize in crafting stunning and functional websites that cater to your unique needs and goals.",
-
-      "middle_title": "Why you should choose me as your website developer...",
-
-      "bullitins": [
-        {
-          "title": "No middleman",
-          "description": "Normally this takes a big part of the budget, but not with me! A final price is set before the project starts.",
-          "icon": "🤝🏼"
-        },
-        {
-          "title": "Project insight",
-          "description": "You get the opportunity to provide feedback throughout the entire development process to achieve the desired result.",
-          "icon": "🙋🏽"
-        },
-        {
-          "title": "Secure and modern website",
-          "description": "To create a website that is secure, user-friendly, and scalable, the latest technology is used.",
-          "icon": "🖥️"
-        },
-        {
-          "title": "User-friendly database",
-          "description": "If needed, a database will be integrated for you to manage your website content with.",
-          "icon": "🏢"
-        },
-        {
-          "title": "Search engine optimization",
-          "description": "You get more traffic to the site and make it easier to search for it on search engines.",
-          "icon": "👁️"
-        },
-        {
-          "title": "Full support",
-          "description": "You get taught how you can manage the content on your website by using a content management system.",
-          "icon": "👨🏼‍🏫"
-        }
-      ],
-
-      "bottom_paragraphs": [
-        "With years of experience in the field, I understand the importance of a strong online presence in today's digital age. My services are tailored to individuals and businesses looking to establish or enhance their online footprint. I take a personalized approach to every project, ensuring that your website not only looks visually appealing but also functions seamlessly across devices.",
-        "Whether you're launching a brand-new website or looking to revamp your existing one, I'm here to turn your vision into a reality. From user-friendly navigation to eye-catching design elements, I pay meticulous attention to every detail. Let's work together to create a website that not only reflects your brand but also drives results and leaves a lasting impression on your visitors."
-      ]
+      "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the packages and the rest of the website, not on facts you have confirmed.",
+      "hero": {
+        "kicker": "New website",
+        "title": "A website that makes it easy for customers to get in touch",
+        "subtitle": "I build fast, mobile-friendly websites for local businesses. You get a fixed price before we start, and the website is ready 2–4 weeks after I get your text and images."
+      },
+      "problems": {
+        "title": "Why a new website?",
+        "intro": "Three common reasons businesses get in touch.",
+        "items": [
+          {
+            "title": "You don't have a website",
+            "problem": "Customers can't find you on Google, or only find a phone number in a directory.",
+            "solution": "A simple website with what customers want to know: what you do, where you are and how to reach you."
+          },
+          {
+            "title": "Your website is old or slow",
+            "problem": "It's hard to use on a phone, and the information is out of date.",
+            "solution": "A new website that is built for mobile first and loads fast."
+          },
+          {
+            "title": "Requests are missing information",
+            "problem": "You have to call back to find out what the customer actually needs.",
+            "solution": "A form that asks for what you need to know before you reply."
+          }
+        ]
+      },
+      "details": {
+        "title": "What you get",
+        "paragraphs": [
+          "The website is built with Next.js, which makes it fast and secure. It's designed for mobile first, because that's where most of your customers look.",
+          "You see the website along the way and can give feedback. Once it's done, I take care of hosting, updates and small changes for NOK 390 a month, or you pay a higher one-time price and run it yourself."
+        ],
+        "points": [
+          "Mobile-friendly",
+          "Contact or request form",
+          "Basic SEO",
+          "Google Business Profile setup",
+          "The domain in your name",
+          "Fixed price before we start"
+        ]
+      },
+      "packages": {
+        "title": "Packages for a new website",
+        "subtitle": "Start is one page, and Business has several pages and a CMS. Maintenance keeps the website up to date afterwards.",
+        "ids": [
+          "start",
+          "bedrift",
+          "vedlikehold"
+        ]
+      },
+      "faq": {
+        "title": "Questions about a new website",
+        "items": [
+          {
+            "question": "What do you need from me?",
+            "answer": "The text and images you want on the website, and your logo if you have one. If you're unsure about the text, I can help as an add-on."
+          },
+          {
+            "question": "Can I keep my current domain?",
+            "answer": "Yes. If you already have a domain, I connect the new website to it. The domain is in your name."
+          },
+          {
+            "question": "What happens to my old website?",
+            "answer": "The new website replaces the old one at the same address. Content you want to keep can come along. If there's a lot of content to move, we agree on it as an add-on."
+          }
+        ]
+      }
     },
     "SEO": {
-      "top_title": "Need more visitors on your website?",
-
-      "top_paragraph": "Looking to boost online visibility and drive traffic to your website? My tailored SEO services are designed for your unique business goals. Whether it's achieving top rankings on Google or local market dominance, I specialize in keyword optimization, on/off-page SEO, and content enhancement. Plus, transparent reporting lets you track progress and see tangible results.",
-
-      "middle_title": "Why you should choose me to upgrade your SEO...",
-
-      "bullitins": [
-        {
-          "title": "Customized SEO solutions",
-          "description": "Tailored to meet your specific business needs and goals.",
-          "icon": "🔍"
-        },
-        {
-          "title": "Higher search engine rankings",
-          "description": "Boost visibility on Google and ensure your website reaches your target audience.",
-          "icon": "📈"
-        },
-        {
-          "title": "SEO-optimized content",
-          "description": "Improves content quality and relevance to engage both users and search engines.",
-          "icon": "🔑"
-        },
-        {
-          "title": "Local SEO expertise",
-          "description": "Attracts more local customers through targeted local SEO strategies.",
-          "icon": "📍"
-        },
-        {
-          "title": "Increased website traffic",
-          "description": "SEO improvements that drive more visitors and make your site easier to find.",
-          "icon": "🚦"
-        },
-        {
-          "title": "SEO insights & reporting",
-          "description": "Track your SEO progress with detailed analytics and transparent reports.",
-          "icon": "📊"
-        }
-      ],
-
-      "bottom_paragraphs": [
-        "Choosing me means success. I tailor SEO solutions exclusively for your business and improve your website's content and structure for higher rankings. My expertise includes local SEO strategies, transparent reporting, and maximum online success. With me, you'll increase traffic and become more visible to users. Welcome to improving your online presence.",
-        "Don't let your website go unnoticed. Improve your online visibility, increase organic traffic, and enhance conversions with expert SEO services. Contact me today to discuss how I can enhance your SEO strategy and elevate your business to new heights in the digital world."
-      ]
+      "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the packages and the rest of the website, not on facts you have confirmed.",
+      "hero": {
+        "kicker": "Search engine optimization (SEO)",
+        "title": "Get found when people nearby search for what you do",
+        "subtitle": "Most customers start on Google. I make sure your website is built so Google understands what you offer and where you are."
+      },
+      "problems": {
+        "title": "Why can't customers find you?",
+        "intro": "Three common reasons, and what I do about them.",
+        "items": [
+          {
+            "title": "Google doesn't understand the website",
+            "problem": "Without titles, descriptions and a clear structure, it's hard for Google to know what the page is about.",
+            "solution": "The right titles, descriptions, headings and structured data on every page."
+          },
+          {
+            "title": "You don't show up on the map",
+            "problem": "Without a Google Business Profile, you don't appear when people search for services nearby.",
+            "solution": "I set up your Google Business Profile and connect it to your website."
+          },
+          {
+            "title": "The website is slow on mobile",
+            "problem": "Slow pages rank lower, and customers give up.",
+            "solution": "A fast website that is built for mobile first."
+          }
+        ]
+      },
+      "details": {
+        "title": "What I do",
+        "paragraphs": [
+          "No one can promise you the top spot on Google. But a website that is fast, clear and set up correctly gives you a good starting point, especially in local searches.",
+          "Basic SEO is included in Start, and Business gets a more thorough SEO setup with separate pages for your services. If you already have a website, I can look at it in a free website check."
+        ],
+        "points": [
+          "Titles and descriptions for every page",
+          "Headings and structure Google understands",
+          "Structured data about your business",
+          "A sitemap, so Google finds every page",
+          "Google Business Profile",
+          "A fast website on mobile"
+        ]
+      },
+      "packages": {
+        "title": "SEO in the packages",
+        "subtitle": "Basic SEO is included in Start, and Business gets a more thorough setup.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Questions about SEO",
+        "items": [
+          {
+            "question": "How long before I see results?",
+            "answer": "It varies. Google often takes a few weeks to pick up changes, and your ranking depends on how many others compete for the same searches."
+          },
+          {
+            "question": "Can you promise me the top spot on Google?",
+            "answer": "No, and you should be wary of anyone who does. What I can promise is that the website is set up correctly, so you have a good starting point."
+          },
+          {
+            "question": "Can you improve the SEO on my current website?",
+            "answer": "It depends on how the website is built. Book a free website check, and I'll look at what can be done."
+          }
+        ]
+      }
     },
-
     "webcontent": {
-      "top_title": "Need web content?",
-
-      "top_paragraph": "Delivering engaging and impactful web content is my expertise. I understand that the content on your website plays a pivotal role in attracting and retaining visitors. With a passion for effective communication and a flair for creativity, I offer professional web content creation services to businesses and individuals looking to make a lasting impression online.",
-
-      "middle_title": "Why you should choose me as your web content creator...",
-
-      "bullitins": [
-        {
-          "title": "Engaging content",
-          "description": "Captures your audience's attention and enhances user experience.",
-          "icon": "🎯"
-        },
-        {
-          "title": "Tailor-made solutions",
-          "description": "Content crafted to align with your unique business goals and needs.",
-          "icon": "🛠"
-        },
-        {
-          "title": "User-friendly design",
-          "description": "Visually appealing and easy-to-navigate content for your audience.",
-          "icon": "🎨"
-        },
-        {
-          "title": "Timely delivery",
-          "description": "Ensuring your content is ready when you need it.",
-          "icon": "⏳"
-        },
-        {
-          "title": "Responsive content",
-          "description": "Seamlessly adapts to various devices and screen sizes.",
-          "icon": "📱"
-        },
-        {
-          "title": "Brand-building content",
-          "description": "Resonates with your audience, drives engagement, and builds loyalty.",
-          "icon": "🚀"
-        }
-      ],
-
-      "bottom_paragraphs": [
-        "With a passion for effective communication and a flair for creativity, I offer professional web content creation services to businesses and individuals looking to make a lasting impression online. My approach to content creation is tailored to your unique needs and objectives.",
-        "Whether you require compelling blog posts, informative articles, persuasive product descriptions, or engaging social media content, I have the skills to deliver. I conduct thorough research to ensure that the content is not only well-informed but also relevant to your target audience."
-      ]
+      "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the packages and the rest of the website, not on facts you have confirmed.",
+      "hero": {
+        "kicker": "Web content",
+        "title": "Text and images that explain what you do",
+        "subtitle": "Text and images aren't included in the packages, but many people find them the hardest part. I can help you write and set up the content, so the website is clear to your customers."
+      },
+      "problems": {
+        "title": "When the content gets in the way",
+        "intro": "Three common challenges.",
+        "items": [
+          {
+            "title": "You don't know what to write",
+            "problem": "It's hard to describe your own business, and the text ends up too short or too long.",
+            "solution": "I ask you questions and write drafts for you to approve."
+          },
+          {
+            "title": "The text is written for you, not the customer",
+            "problem": "Jargon and long paragraphs make it hard for customers to understand what you offer.",
+            "solution": "Short, clear text that answers what customers want to know."
+          },
+          {
+            "title": "The images slow the website down",
+            "problem": "Large photos straight from your phone make the pages load slowly.",
+            "solution": "I crop and compress the images, and write alt text for them."
+          }
+        ]
+      },
+      "details": {
+        "title": "What I can help with",
+        "paragraphs": [
+          "You know your business best. I help you get it onto the website in a way that both your customers and Google understand.",
+          "Text and images are an add-on to the packages. The price depends on how much content there is, so we agree on a price after a free website check."
+        ],
+        "points": [
+          "Text about your services",
+          "About us text",
+          "Page structure",
+          "Editing text you've written yourself",
+          "Cropping and compressing images",
+          "Alt text for the images"
+        ]
+      },
+      "packages": {
+        "title": "The packages",
+        "subtitle": "Text and images come in addition to the packages. Choose the package first, and we'll work out how much help you need with the content.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Questions about web content",
+        "items": [
+          {
+            "question": "Do I have to write everything myself?",
+            "answer": "No. You can write it yourself and get help editing it, or let me write drafts for you to approve."
+          },
+          {
+            "question": "How much does help with content cost?",
+            "answer": "It depends on how much content there is. We agree on a fixed price after a free website check, before I start."
+          },
+          {
+            "question": "Can I change the text myself later?",
+            "answer": "Yes. With the Business package you get a CMS where you change text and images yourself. With Start, I make small changes for you as part of the maintenance."
+          }
+        ]
+      }
     },
-
     "CMS": {
-      "top_title": "Get user-friendly control of your content on your website!",
-
-      "top_paragraph": "By connecting a database to your website, you can easily change and add content to your website. The database is scalable and can be customized to your specific needs.",
-
-      "middle_title": "Why you should choose me to create a CMS for your website...",
-
-      "bullitins": [
-        {
-          "title": "Easy content management",
-          "description": "Update your content effortlessly without any technical knowledge. You decide what is displayed",
-          "icon": "⚙"
-        },
-        {
-          "title": "Scalable solution",
-          "description": "Designed to grow with your business and adapt to future needs.",
-          "icon": "📈"
-        },
-        {
-          "title": "Customized to your needs",
-          "description": "Built to match your specific requirements for optimal functionality.",
-          "icon": "🎛"
-        },
-        {
-          "title": "Secure data storage",
-          "description": "Reliable storage and handling of sensitive information.",
-          "icon": "🔐"
-        },
-        {
-          "title": "Automatic backups",
-          "description": "Protects your content from loss and unexpected issues.",
-          "icon": "💾"
-        },
-        {
-          "title": "Seamless integration",
-          "description": "Compatible with popular tools and third-party services.",
-          "icon": "🔗"
-        }
-      ],
-
-      "bottom_paragraphs": [
-        "Integrating a database for your website is a strategic step towards further developing your company. Instead of manually updating the content on your website, you can easily manage it yourself. If you want to delegate content updates, it can easily be achieved by adding multiple users to the CMS.",
-        "Whether you need a CMS to manage images, text, blog posts, articles, website colors or even the website's design, I have the skills to do this. I am here to create a robust CMS that can be used for all your needs."
-      ]
+      "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the packages and the rest of the website, not on facts you have confirmed.",
+      "hero": {
+        "kicker": "Content management (CMS)",
+        "title": "Change text and images yourself, without knowing code",
+        "subtitle": "With a CMS you update opening hours, prices and images yourself, whenever it suits you. It's included in the Business package."
+      },
+      "problems": {
+        "title": "When the website can't be changed",
+        "intro": "Three common problems.",
+        "items": [
+          {
+            "title": "You have to ask someone for every change",
+            "problem": "Even new opening hours mean contacting whoever built the website.",
+            "solution": "You change the content yourself in a simple editor."
+          },
+          {
+            "title": "The website gets out of date",
+            "problem": "When changes are a hassle, they don't get made, and customers see old information.",
+            "solution": "Updating a text or replacing an image takes a couple of minutes."
+          },
+          {
+            "title": "You're afraid of breaking something",
+            "problem": "In many tools, one wrong change can break the whole layout.",
+            "solution": "You only change the content. The design and the technical side stay in place."
+          }
+        ]
+      },
+      "details": {
+        "title": "How it works",
+        "paragraphs": [
+          "I use Sanity as the CMS. You log in in your browser, change the text or image and press publish. The change shows up on the website shortly after.",
+          "You get training in how to use it when the website is ready. Bavakt, for example, uses Sanity to update its photo gallery itself."
+        ],
+        "points": [
+          "Change text and images",
+          "Update opening hours and prices",
+          "Add photos of jobs you've done",
+          "Log in from your browser",
+          "Training when the website is ready",
+          "Included in Business"
+        ]
+      },
+      "packages": {
+        "title": "CMS in the packages",
+        "subtitle": "The CMS is included in Business. With Start, I make small changes for you as part of the maintenance.",
+        "ids": [
+          "bedrift",
+          "vedlikehold"
+        ]
+      },
+      "faq": {
+        "title": "Questions about the CMS",
+        "items": [
+          {
+            "question": "Do I need technical skills?",
+            "answer": "No. If you can write an email and upload a photo, you can use the CMS. You get training when the website is ready."
+          },
+          {
+            "question": "Can I break the website?",
+            "answer": "You only change the content, not the design or the code. If something goes wrong, I'll help you fix it."
+          },
+          {
+            "question": "Can I get a CMS on a Start website?",
+            "answer": "Start is designed to be simple, without a CMS. If you need to change the content often, Business is a better fit. I make small changes on Start for you with the maintenance."
+          }
+        ]
+      }
     },
-
     "sosialmedia_integration": {
-      "top_title": "Show content from your social media on your website!",
-
-      "top_paragraph": "By connecting your social media with your website, you can easily show content from your social media in a new and exciting way.",
-
-      "middle_title": "Why you should choose me to connect your social media with your website...",
-      "bullitins": [
-        {
-          "title": "Platform integration",
-          "description": "Connects effortlessly with Instagram, Facebook, Twitter, and more.",
-          "icon": "🔗"
-        },
-        {
-          "title": "Automatic content updates",
-          "description": "Syncs your social media content directly to your website.",
-          "icon": "🔄"
-        },
-        {
-          "title": "Time-saving synchronization",
-          "description": "Easily publish posts across multiple platforms without extra effort.",
-          "icon": "⏳"
-        },
-        {
-          "title": "Design-matched content",
-          "description": "Social media posts are styled to seamlessly match your website's design.",
-          "icon": "📱"
-        },
-        {
-          "title": "No technical knowledge needed",
-          "description": "Easily display and manage content without any coding skills.",
-          "icon": "🛠"
-        },
-        {
-          "title": "Increased visibility",
-          "description": "Enhance your social media reach by sharing content across multiple platforms.",
-          "icon": "👀"
-        }
-      ],
-
-      "bottom_paragraphs": [
-        "By connecting your social media with your website, you can show your content in a new way. You can choose between showing the latest content, specific content, or everything. This way you can manage the content on your own website.",
-        "Whether you need an integration with social media to display images, text, blog posts, articles, videos, etc., I have the skills to do this. I will create a solution that you will be proud to show the world."
-      ]
+      "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the packages and the rest of the website, not on facts you have confirmed.",
+      "hero": {
+        "kicker": "Social media",
+        "title": "Make your website and social media work together",
+        "subtitle": "Many businesses are more active on Facebook and Instagram than on their website. I connect them, so customers find their way in both directions."
+      },
+      "problems": {
+        "title": "When your website and social media live separate lives",
+        "intro": "Three common problems.",
+        "items": [
+          {
+            "title": "Customers can't find you on social media",
+            "problem": "The website has no links to your profiles, or the links are out of date.",
+            "solution": "Clear links to your profiles on every page."
+          },
+          {
+            "title": "Shared links look dull",
+            "problem": "When someone shares your website on Facebook, it shows up without an image or with the wrong text.",
+            "solution": "Share images and text for every page, so links look good when they're shared."
+          },
+          {
+            "title": "What you post doesn't show on the website",
+            "problem": "Photos of finished jobs only live on Facebook or Instagram.",
+            "solution": "Posts or videos from Facebook, Instagram or YouTube shown directly on the website."
+          }
+        ]
+      },
+      "details": {
+        "title": "What I can set up",
+        "paragraphs": [
+          "The simplest things often matter most: clear links to your profiles and share images that look good when your website is shared.",
+          "If you want to show posts or videos from social media on the website, we agree on it as an add-on. Keep in mind that embedded content from social media can set cookies for visitors, and then the website needs a consent banner."
+        ],
+        "points": [
+          "Links to your profiles",
+          "Share images and text for every page",
+          "Embedded posts from Facebook or Instagram",
+          "Videos from YouTube"
+        ]
+      },
+      "packages": {
+        "title": "The packages",
+        "subtitle": "Social media integration comes in addition to the packages. We'll work out what you need in a free website check.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Questions about social media",
+        "items": [
+          {
+            "question": "Can the website show my latest posts automatically?",
+            "answer": "It may be possible, but Facebook and Instagram limit what other websites can fetch. We'll look at what's possible for your business in a free website check."
+          },
+          {
+            "question": "Does the website use cookies if I show posts from social media?",
+            "answer": "Embedded content from Facebook, Instagram and YouTube can set cookies. Visitors then need to give consent first, and we take that into account when we set up the website."
+          },
+          {
+            "question": "Do I need to be active on social media?",
+            "answer": "No. The website works fine without it. If you are active on social media, it's still a good idea to connect it to your website."
+          }
+        ]
+      }
     }
   },
-
+  "servicePages": {
+    "primaryCta": "Book a free website check",
+    "secondaryCta": "See packages",
+    "solutionLabel": "The fix:",
+    "otherServicesTitle": "Other services"
+  },
   "menu_items": [
     { "text": "Home", "href": "/" },
     { "text": "Packages", "href": "/packages" },
@@ -708,37 +725,43 @@
   ],
 
   "service_card_section": {
-    "title": "Services and solutions",
-    "subtitle": "I offer a wide range of services to help you achieve your goals",
+    "kicker": "Services",
+    "title": "What I can help you with",
+    "subtitle": "Everything you need for a website that brings you more work: the website itself, getting found, the content and the tools around it. Most of it is included in the packages, and the rest can be added.",
     "cards": [
       {
-        "title": "Websites of the highest quality",
-        "text": "With design that follows the current trends and the latest technology for a modern website.",
         "service": "website",
+        "tag": "Included in Start and Business",
+        "title": "New website",
+        "text": "A fast, mobile-friendly website with a contact form, at a fixed price and ready in 2–4 weeks.",
         "buttonText": "Read more"
       },
       {
-        "title": "Search engine optimization",
-        "text": "Increase traffic to your website with a comprehensive range of SEO (Search Engine Optimization) services.",
         "service": "SEO",
+        "tag": "Included in Start and Business",
+        "title": "Search engine optimization (SEO)",
+        "text": "Get found on Google when people nearby search for what you offer.",
         "buttonText": "Read more"
       },
       {
-        "title": "Engaging web content",
-        "text": "Captivating experiences that combine powerful words with eye-catching visuals.",
         "service": "webcontent",
+        "tag": "Add-on",
+        "title": "Web content: text and images",
+        "text": "Help with the text and images on your website, so they explain what you do and make customers get in touch.",
         "buttonText": "Read more"
       },
       {
-        "title": "Content Management System (CMS)",
-        "text": "Integrate a content management system so that you can manage your content on your website.",
         "service": "CMS",
+        "tag": "Included in Business",
+        "title": "Edit the content yourself (CMS)",
+        "text": "Change text, images and opening hours yourself, without knowing anything about code.",
         "buttonText": "Read more"
       },
       {
-        "title": "Social media integration",
-        "text": "Connect your social media with your website to show content from your social media in a new and exciting way.",
         "service": "sosialmedia_integration",
+        "tag": "Add-on",
+        "title": "Social media on your website",
+        "text": "Links, share images and posts from Facebook and Instagram, so your website and social media work together.",
         "buttonText": "Read more"
       }
     ]
@@ -797,16 +820,56 @@
     },
     "lab": {
       "title": "Lab",
-      "description": "This is where I try out new techniques and ideas. These are experiments, not client projects.",
-      "techLabel": "Built with:",
+      "description": "This is where I try out new techniques and ideas. These are experiments and practice projects, not client work.",
+      "techLabel": "Made with:",
       "projects": [
         {
           "name": "TheCosmos",
           "description": "The animated starry sky in the background of this website. The stars sit in layers that move at different speeds as you scroll, with shooting stars, a nebula and an arrow-shaped constellation that takes you further down the page.",
           "note": "Shown on larger screens, and not if you have turned on reduced motion.",
           "tech": "Three.js and React Three Fiber"
+        },
+        {
+          "name": "Gift helper",
+          "description": "An app that helps you find gift ideas for others.",
+          "image": "/images/projects/GH-collage.png",
+          "href": "https://villokodehode.github.io/gift-helper-web/"
+        },
+        {
+          "name": "Multi-step form",
+          "description": "An order form in several steps, which can be adapted for orders on a website.",
+          "image": "/images/projects/MSF-collage.png",
+          "href": "https://villokodehode.github.io/multi-step-form/"
+        },
+        {
+          "name": "Pokédex",
+          "description": "An app that shows Pokémon with data from an open REST API.",
+          "image": "/images/projects/POKEDEXV1-collage.png",
+          "href": "https://villokodehode.github.io/PokeAPI/"
+        },
+        {
+          "name": "Rock, paper, scissors",
+          "description": "An extended version of rock, paper, scissors, with storage in a database.",
+          "tech": "MongoDB",
+          "image": "/images/projects/RPS-collage.png",
+          "href": "https://rps-omega-seven.vercel.app/"
+        },
+        {
+          "name": "Kjælevenner (example site)",
+          "description": "An example site with information about pets. Norwegian only.",
+          "image": "/images/projects/KV-collage.png",
+          "href": "https://voffoffer-k602v0ypn-villokodehode.vercel.app/"
+        },
+        {
+          "name": "Ola's Matlaging (example site)",
+          "description": "A satirical example site about a fictional chef, with recipes for people who can't cook. The content is managed in Sanity. English only.",
+          "tech": "Sanity",
+          "image": "/images/projects/OM-collage.png",
+          "href": "https://olas-matlaging.vercel.app/"
         }
-      ]
+      ],
+      "linkLabel": "Open the project",
+      "newTab": "opens in a new tab"
     },
     "employment": {
       "title": "Employment",
@@ -825,9 +888,18 @@
             "bg": "bg-[#7fe5d3]"
           },
           "skillsUsed": [
-            { "name": "Next.js", "href": "https://nextjs.org/" },
-            { "name": "Tailwind CSS", "href": "https://tailwindcss.com/" },
-            { "name": "Sanity", "href": "https://www.sanity.io/" }
+            {
+              "name": "Next.js",
+              "href": "https://nextjs.org/"
+            },
+            {
+              "name": "Tailwind CSS",
+              "href": "https://tailwindcss.com/"
+            },
+            {
+              "name": "Sanity",
+              "href": "https://www.sanity.io/"
+            }
           ]
         },
         {
@@ -855,15 +927,21 @@
               "name": "JavaScript",
               "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
             },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" }
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            }
           ]
         },
         {
           "name": "Villo Utvikling",
           "jobTitle": "Web developer",
           "jobDone": "My freelance business. I create everything from simple personal sites to complex e-commerce platforms. I also deliver web content and improve SEO to increase traffic.",
-          "imageUrl": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
+          "imageUrl": "/images/logo/Villo_Utvikling_full-Logo.png",
           "href": "https://www.villoutvikling.com/",
           "progress": "current",
           "colors": {
@@ -872,12 +950,30 @@
             "bg": "bg-[#a082ff]"
           },
           "skillsUsed": [
-            { "name": "Next.js", "href": "https://nextjs.org/" },
-            { "name": "Tailwind CSS", "href": "https://tailwindcss.com/" },
-            { "name": "Sanity", "href": "https://www.sanity.io/" },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" },
-            { "name": "Wix", "href": "https://wix.com/" }
+            {
+              "name": "Next.js",
+              "href": "https://nextjs.org/"
+            },
+            {
+              "name": "Tailwind CSS",
+              "href": "https://tailwindcss.com/"
+            },
+            {
+              "name": "Sanity",
+              "href": "https://www.sanity.io/"
+            },
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            },
+            {
+              "name": "Wix",
+              "href": "https://wix.com/"
+            }
           ]
         },
         {
@@ -905,10 +1001,22 @@
               "name": "JavaScript",
               "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
             },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" },
-            { "name": "Tailwind CSS", "href": "https://tailwindcss.com/" },
-            { "name": "Next.js", "href": "https://nextjs.org/" }
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            },
+            {
+              "name": "Tailwind CSS",
+              "href": "https://tailwindcss.com/"
+            },
+            {
+              "name": "Next.js",
+              "href": "https://nextjs.org/"
+            }
           ]
         }
       ]
@@ -1059,7 +1167,6 @@
     ],
     "items": {
       "handverkere": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Tradespeople",
         "metadata": {
           "title": "Websites for tradespeople in Vestfold and Telemark",
@@ -1115,7 +1222,6 @@
         }
       },
       "servicebedrifter": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Service businesses",
         "metadata": {
           "title": "Websites for service businesses in Vestfold and Telemark",
@@ -1170,7 +1276,6 @@
         }
       },
       "tonsberg": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Tønsberg",
         "metadata": {
           "title": "Websites in Tønsberg: fixed price and a local developer",
@@ -1220,7 +1325,6 @@
         }
       },
       "sandefjord": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Sandefjord",
         "metadata": {
           "title": "Websites in Sandefjord: local web developer in Stokke",
@@ -1270,7 +1374,6 @@
         }
       },
       "larvik": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Larvik",
         "metadata": {
           "title": "Websites in Larvik with a fixed price",
@@ -1319,7 +1422,6 @@
         }
       },
       "skien": {
-        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
         "linkLabel": "Skien",
         "metadata": {
           "title": "Websites in Skien and Telemark",
@@ -1427,111 +1529,77 @@
     "addressLabel": "Address",
     "privacyLink": "Privacy"
   },
-  "companyInfo": {
-    "title": "Norwegian web developer",
-    "paragraphOne": "Seeing my services make a positive impact on a customer's business is what I love the most. My goal is to build strong, long-lasting, and valuable relationships with my customers. I do this by providing high-quality services and open communication throughout the work process.",
-    "paragraphTwo": "My vision is to create good websites for small and medium-sized businesses without it becoming too expensive, while still offering high quality with the latest web technologies, search engine optimization, and content."
-  },
-  "introInfo": {
-    "title": "About me",
-    "subtitle": "Joakim Villo",
-    "paragraph": "I'm a trained developer who's currently a leader in programming and web development courses held here in Norway. I hold two bachelor's degrees in other fields, and previous work has been related to those degrees. In 2022, I switched to programming and coding, which has now become my true passion in life.",
-    "src": "/images/portraits/JoakimNy.webp",
-    "alt": "Joakim Villo"
-  },
-  "personal_projects": {
-    "title": "Personal projects",
-    "cta": "check it out",
-    "projects": [
-      {
-        "projectName": "Gift helper",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/GH-collage.png",
-        "mobileSrc": "/images/projects/GH1.png",
-        "alt": "Gift helper",
-        "cardColor": "bg-[#e882db]",
-        "href": "https://villokodehode.github.io/gift-helper-web/",
-        "hrefCode": "https://github.com/VilloKodeHode/gift-helper-web",
-        "description": "An app to help you find gifts for others. No known bugs, but the selection of gifts is not very extensive yet. It can be modified as needed and integrated into other websites."
-      },
-      {
-        "projectName": "Multistep form",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/MSF-collage.png",
-        "mobileSrc": "/images/projects/Multi page form.png",
-        "alt": "Flersteg skjema",
-        "cardColor": "bg-[#f8828e]",
-        "href": "https://villokodehode.github.io/multi-step-form/",
-        "hrefCode": "https://github.com/VilloKodeHode/multi-step-form",
-        "description": "Multi-step order form that can be customized and adapted to serve as an order form for a website."
-      },
-      {
-        "projectName": "Pokedex v1 and v2",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/POKEDEXV1-collage.png",
-        "mobileSrc": "/images/projects/POKEDEXV1-1.png",
-        "alt": "Pokedex v1",
-        "cardColor": "bg-[#e7cf63]",
-        "href": "https://villokodehode.github.io/PokeAPI/",
-        "hrefCode": "https://github.com/VilloKodeHode/PokeAPI",
-        "description": "A REST API app for displaying a variety of Pokémon. Uses 3-layered fetching to retrieve all data. Recently created an improved version, but lacks some styling (link within the same app)."
-      },
-      {
-        "projectName": "Rock, paper, scissors game",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/RPS-collage.png",
-        "mobileSrc": "/images/projects/RPS.png",
-        "alt": "Stein sakser papir app",
-        "cardColor": "bg-[#6792e2]",
-        "href": "https://villokodehode.github.io/Rock--Paper--Scissors--Lizard--Spock-game/#/",
-        "hrefCode": "https://github.com/VilloKodeHode/Rock--Paper--Scissors--Lizard--Spock-game",
-        "description": "This is a rock-paper-scissors game with two expanded versions. The game is fully customizable, allowing for easy adaptation to any desired specifications."
-      },
-      {
-        "projectName": "Advice generator",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/AG-collage.png",
-        "mobileSrc": "/images/projects/Advice generator.png",
-        "alt": "App for gode råd",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://villokodehode.github.io/advice-generator/",
-        "hrefCode": "https://github.com/VilloKodeHode/advice-generator",
-        "description": "A simple app that fetches advice from an API. The project was quick to develop. Known issue: Recently discovered that it does not work on Firefox (planned to fix)."
-      },
-      {
-        "projectName": "Mockup-site: Kjælevenner",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/KV-collage.png",
-        "mobileSrc": "/images/projects/KV-collage.png",
-        "alt": "Kjælevenner mockup side",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://voffoffer-k602v0ypn-villokodehode.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/voffoffer",
-        "description": "A webpage with information about house pets. Projects like this are easy and quick to set up. Currently only in Norwegian."
-      },
-      {
-        "projectName": "Mockup-site: Ola's Matlaging",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/OM-collage.png",
-        "mobileSrc": "/images/projects/OM-collage.png",
-        "alt": "Ola's Matlaging mockup side",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://olas-matlaging.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/om-site",
-        "description": "A satire webpage about a fictional chef. Extremely simple recipes for people who don't know how to cook. Connected with Sanity CMS for easy content updates. Currently only in English."
-      },
-      {
-        "projectName": "Rock, paper, scissors game - Omega version",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/RPS-collage.png",
-        "mobileSrc": "/images/projects/RPS.png",
-        "alt": "Stein sakser papir app v2.",
-        "cardColor": "bg-[#6792e2]",
-        "href": "https://rps-omega-seven.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/rps-omega",
-        "description": "The game is extended even further. The code is also a lot more scalable, refactored and generally improved. Now connected to a database (MongoDB)."
-      }
-    ]
+  "about": {
+    "_todo": "TODO(Joakim): Review and confirm the facts (background, job and tools) before the page goes live.",
+    "kicker": "About Villo Utvikling",
+    "title": "Hi, I'm Joakim",
+    "paragraphs": [
+      "I run Villo Utvikling from Stokke in Vestfold, Norway, and build websites for tradespeople, service businesses and clubs in Vestfold and Telemark.",
+      "When you work with me, you talk directly to the person who builds your website. You get a fixed price before we start, and you always know what's happening."
+    ],
+    "image": "/images/portraits/JoakimNy.webp",
+    "imageAlt": "Joakim Villo",
+    "howIWork": {
+      "title": "How I work",
+      "items": [
+        {
+          "title": "You talk to the developer",
+          "text": "You explain what you need, and I'm the one who builds it. Nothing gets lost between a salesperson and a developer."
+        },
+        {
+          "title": "Fixed price and a clear plan",
+          "text": "You get an offer with a fixed price and a plan before we start, and you know what's included."
+        },
+        {
+          "title": "You see the website along the way",
+          "text": "You see the website while I build it, and can give feedback before it goes live."
+        },
+        {
+          "title": "Calls are planned ahead",
+          "text": "I run Villo Utvikling alongside a full-time job. That's why we schedule calls ahead of time, and most of the communication happens by email."
+        }
+      ]
+    },
+    "background": {
+      "title": "Background",
+      "paragraphs": [
+        "I have two bachelor's degrees in other fields and worked in those fields before I switched to programming in 2022.",
+        "Since then I've been project manager for the Hawii.no website at Kodeverket Bergen, and worked as a programming instructor at Jobloop, where I'm now a course leader for courses in programming and web development.",
+        "Alongside that, I've built websites for businesses such as Bavakt, Kristensen Vedlikehold Service and Trond Borg."
+      ],
+      "cta": "See my client projects and experience"
+    },
+    "tools": {
+      "title": "Tools I use",
+      "intro": "Modern tools that make the websites fast, secure and easy to update.",
+      "items": [
+        {
+          "name": "Next.js",
+          "logo": "/images/skills/nextjs-logo.png",
+          "text": "Makes the websites fast and good for Google."
+        },
+        {
+          "name": "React",
+          "logo": "/images/skills/react-logo.png",
+          "text": "Used to build the parts of the website."
+        },
+        {
+          "name": "Tailwind CSS",
+          "logo": "/images/skills/tailwindcss-logo.png",
+          "text": "Used for the design, so the website looks good on every screen."
+        },
+        {
+          "name": "Sanity",
+          "logo": "/images/skills/sanity-logo.png",
+          "text": "The CMS where you change text and images yourself."
+        },
+        {
+          "name": "Figma",
+          "logo": "/images/skills/figma-logo.png",
+          "text": "A design tool for sketches and drafts."
+        }
+      ]
+    }
   },
   "contactForm": {
     "title": "Book a free website check",

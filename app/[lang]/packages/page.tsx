@@ -3,7 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import { getDictionary } from "@lib/get-dictionary";
 import { localizedPaths, pageMetadata } from "@lib/seo";
 import type { PageProps } from "@app-types/PageProps";
-import { ThemedH1, ThemedPLarge } from "@components/atoms/ThemedText";
+import { PageHeaderSection } from "../sections/PageHeaderSection";
 import { PackageCards } from "./sections/PackageCards";
 import { ComparisonTable } from "./sections/ComparisonTable";
 import { AddOnsSection } from "./sections/AddOnsSection";
@@ -29,10 +29,10 @@ export default async function PackagesPage({ params }: PageProps) {
 
   return (
     <>
-      <section className="grid w-full gap-4 pt-10 max-w-6xl sm:pt-16">
-        <ThemedH1>{content.title}</ThemedH1>
-        <ThemedPLarge className="max-w-3xl">{content.description}</ThemedPLarge>
-      </section>
+      <PageHeaderSection
+        title={content.title}
+        intro={content.description}
+      />
       <PackageCards packages={dictionary.packages} />
       <ComparisonTable
         content={content.comparison}

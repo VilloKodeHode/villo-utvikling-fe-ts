@@ -1,57 +1,45 @@
-import { ThemedH2, ThemedH5, ThemedP } from "@components/atoms/ThemedText";
 import Image from "next/image";
+import { ThemedH2, ThemedP } from "@components/atoms/ThemedText";
+import type { ComponentProps } from "@app-types/PageProps";
 
-export const TestemonialsSection = ({ content }) => {
+// Quote cards: the quote first, then a small photo with the name and title
+export const TestemonialsSection = ({ content }: ComponentProps) => {
   return (
-    <section className="flex flex-col items-center gap-8">
-      <div className="text-center">
-        <ThemedH2 className="px-12 font-bold text-center">
-          {content.sectionTitle}
-        </ThemedH2>
-      </div>
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-        {content.testimonials.map((testimonial) => (
-          <div
+    <section className="grid w-full gap-8 max-w-6xl">
+      <ThemedH2 className="font-bold text-center">
+        {content?.sectionTitle}
+      </ThemedH2>
+      <ul className="grid gap-6 md:grid-cols-2">
+        {content?.testimonials.map((testimonial) => (
+          <li
             key={testimonial.id}
-            className="grid grid-cols-1 xl:grid-cols-[1fr_2fr] overflow-hidden xl:grid-rows-1 grid-rows-[270px_1fr] gap-4 rounded-xl glass-morphism-card">
-            <div className="relative">
-              <Image
-                className="object-cover w-full h-full"
-                src={testimonial.src}
-                alt={testimonial.person}
-                fill
-                sizes="(min-width: 768px) 50vw, 100vw"
-              />
-            </div>
-            <div className="relative z-10 flex flex-col justify-between p-3">
-              <Image
-                className="absolute h-full w-full -z-10 transform -translate-x-1/2 -translate-y-1/2 opacity-5 dark:opacity-30 top-1/2 left-1/2"
-                src={testimonial.logoSrc}
-                alt=""
-                width={300}
-                height={300}
-              />
-              <div className="flex flex-col justify-between h-full">
-                <ThemedP className="z-20 max-w-xs italic">
+            className="p-6 rounded-lg sm:p-8 glass-morphism-panel">
+            <figure className="flex flex-col justify-between h-full gap-6">
+              <blockquote>
+                <ThemedP className="text-lg italic">
                   {testimonial.testimonial}
                 </ThemedP>
-                <div>
-                  <ThemedH5
-                    as="p"
-                    className="z-20 max-w-xs font-normal">
-                    - {testimonial.person}
-                  </ThemedH5>
-                  <ThemedH5
-                    as="p"
-                    className="z-20 max-w-xs pl-4 font-thin">
+              </blockquote>
+              <figcaption className="flex items-center gap-4">
+                {/* The name is right next to it, so the photo is decorative */}
+                <Image
+                  src={testimonial.src}
+                  alt=""
+                  width={128}
+                  height={128}
+                  className="object-cover rounded-full size-14 shrink-0"
+                />
+                <span className="grid text-light-obsidian dark:text-dark-ice">
+                  <span className="font-bold">{testimonial.person}</span>
+                  <span className="text-sm text-light-charcoal dark:text-dark-glacier">
                     {testimonial.personTitle}
-                  </ThemedH5>
-                </div>
-              </div>
-            </div>
-          </div>
+                  </span>
+                </span>
+              </figcaption>
+            </figure>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 };

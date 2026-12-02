@@ -47,8 +47,8 @@ export function SendCTA({
 export function ReadMoreButton({ children, className }: ButtonProps) {
   return (
     <span
-      className={`relative cursor-pointer flex w-fit h-fit justify-center items-center group font-bold uppercase transition duration-200 ease-linear ${className} text-light-ash hover:text-light-violet dark:text-dark-frost dark:hover:text-dark-lavender
-       rounded-full shadow-md xl:w-fit active:scale-95 text-p leading-p hover:scale-[1.05] origin-center`}>
+      className={`relative cursor-pointer flex w-fit h-fit justify-center items-center group font-bold uppercase transition-colors duration-200 ease-linear ${className} text-light-ash hover:text-light-violet group-hover:text-light-violet dark:text-dark-frost dark:hover:text-dark-lavender dark:group-hover:text-dark-lavender
+       text-p leading-p`}>
       {children}
       <span
         className={`absolute w-full h-[1px] py-[1px] bottom-0
@@ -56,15 +56,6 @@ bg-light-ash group-hover:bg-light-violet
 dark:bg-dark-frost dark:group-hover:bg-dark-lavender
           `}
       />
-    </span>
-  );
-}
-
-export function BadgeButton({ children, className, borderColor }: ButtonProps) {
-  return (
-    <span
-      className={`button-style-alternative px-2 py-1 text-sm font-medium rounded glass-morphism text-light-obsidian dark:text-dark-ice ${borderColor} ${className}`}>
-      {children}
     </span>
   );
 }

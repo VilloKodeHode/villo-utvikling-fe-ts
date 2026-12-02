@@ -3,12 +3,8 @@ import { setRequestLocale } from "next-intl/server";
 import type { PageProps } from "@app-types/PageProps";
 import { getDictionary } from "@lib/get-dictionary";
 import { localizedPaths, pageMetadata } from "@lib/seo";
-import {
-  ThemedH1,
-  ThemedH3,
-  ThemedP,
-  ThemedPLarge,
-} from "@components/atoms/ThemedText";
+import { ThemedH3, ThemedP } from "@components/atoms/ThemedText";
+import { PageHeaderSection } from "../sections/PageHeaderSection";
 import { ContactformSection } from "./components/ContactformSection";
 
 export async function generateMetadata({
@@ -34,10 +30,10 @@ export default async function ContactPage({ params }: PageProps) {
 
   return (
     <>
-      <section className="grid w-full gap-4 pt-10 max-w-6xl sm:pt-16">
-        <ThemedH1>{content.title}</ThemedH1>
-        <ThemedPLarge className="max-w-3xl">{content.description}</ThemedPLarge>
-      </section>
+      <PageHeaderSection
+        title={content.title}
+        intro={content.description}
+      />
 
       <div className="grid items-start w-full gap-10 max-w-6xl lg:grid-cols-[2fr_3fr]">
         <section className="grid gap-6">

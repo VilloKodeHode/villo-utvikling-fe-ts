@@ -4,7 +4,7 @@ import { localizedPaths, pageMetadata } from "@lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 import type { PageProps } from "@app-types/PageProps";
-import { ThemedH1, ThemedPLarge } from "@components/atoms/ThemedText";
+import { PageHeaderSection } from "../sections/PageHeaderSection";
 import { CaseStudyTeaserSection } from "../sections/CaseStudyTeaserSection";
 import { FinalCtaSection } from "../sections/FinalCtaSection";
 import { ClientsSection } from "./sections/ClientSection";
@@ -29,10 +29,10 @@ export default async function PortfolioPage({ params }: PageProps) {
   const content = dictionary.portfolio;
   return (
     <>
-      <section className="grid w-full gap-4 pt-10 max-w-6xl sm:pt-16">
-        <ThemedH1>{content.title}</ThemedH1>
-        <ThemedPLarge className="max-w-3xl">{content.description}</ThemedPLarge>
-      </section>
+      <PageHeaderSection
+        title={content.title}
+        intro={content.description}
+      />
       <CaseStudyTeaserSection content={dictionary.home.caseStudy} />
       <ClientsSection content={content.customer_projects} />
       <TestemonialsSection content={content.testimonials} />

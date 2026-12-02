@@ -5,12 +5,12 @@
       "description": "Nettsider for håndverkere, servicebedrifter og klubber i Vestfold og Telemark. Fast pris, ferdig på 2–4 uker. Bestill en gratis nettsidesjekk."
     },
     "about": {
-      "title": "Om Joakim Villo, webutvikler",
-      "description": "Bli kjent med Joakim Villo, webutvikleren bak Villo Utvikling: bakgrunn, teknologiene jeg bruker og personlige prosjekter."
+      "title": "Om Joakim Villo, webutvikler i Stokke",
+      "description": "Joakim Villo driver Villo Utvikling i Stokke og lager nettsider for lokale bedrifter i Vestfold og Telemark. Les om bakgrunnen min og hvordan jeg jobber."
     },
     "services": {
-      "title": "Tjenester innen webutvikling",
-      "description": "Nettsider, søkemotoroptimalisering, nettinnhold, CMS og integrasjon med sosiale medier fra Villo Utvikling."
+      "title": "Tjenester: nettsider, SEO, innhold og CMS",
+      "description": "Nettsider, søkemotoroptimalisering, tekster og bilder, CMS og sosiale medier for lokale bedrifter i Vestfold og Telemark."
     },
     "packages": {
       "title": "Pakker og priser",
@@ -18,24 +18,24 @@
     },
     "serviceDetails": {
       "website": {
-        "title": "Ny nettside",
-        "description": "En rask, sikker og mobilvennlig nettside, med ferdig pris avtalt før prosjektet starter."
+        "title": "Ny nettside for bedriften din",
+        "description": "En rask og mobilvennlig nettside med kontaktskjema, fast pris og ferdig på 2–4 uker. For lokale bedrifter i Vestfold og Telemark."
       },
       "SEO": {
         "title": "Søkemotoroptimalisering (SEO)",
-        "description": "Bli lettere å finne på Google med teknisk SEO, lokal SEO og bedre innhold på nettsiden."
+        "description": "Bli lettere å finne på Google i lokale søk, med riktig oppsett av nettsiden og Google-bedriftsprofil."
       },
       "webcontent": {
-        "title": "Nettinnhold",
-        "description": "Engasjerende tekst og visuelt innhold til nettsiden din, tilpasset målgruppen og målene dine."
+        "title": "Nettinnhold: tekster og bilder",
+        "description": "Hjelp med tekster og bilder til nettsiden, så kundene forstår hva du tilbyr og tar kontakt."
       },
       "CMS": {
-        "title": "Innholdshåndteringssystem (CMS)",
-        "description": "Oppdater tekst, bilder og annet innhold på nettsiden selv, uten teknisk kunnskap."
+        "title": "Innholdshåndtering (CMS)",
+        "description": "Endre tekst, bilder og åpningstider på nettsiden selv, uten å kunne koding. Inngår i Bedrift-pakken."
       },
       "sosialmedia_integration": {
-        "title": "Integrasjon med sosiale medier",
-        "description": "Vis innhold fra Instagram, Facebook og andre sosiale medier direkte på nettsiden din."
+        "title": "Sosiale medier på nettsiden",
+        "description": "Lenker, delingsbilder og innlegg fra Facebook, Instagram og YouTube, så nettsiden og sosiale medier henger sammen."
       }
     },
     "portfolio": {
@@ -363,336 +363,358 @@
       "description": "Trenger du mer enn pakkene dekker? Les mer om tjenestene jeg også tilbyr."
     }
   },
-  "skills": {
-    "title": "Min tech-stack",
-    "paragraph": "Dette er tech-stacken jeg bruker. Jeg bruker de beste metodene for å sikre at nettstedet er raskt, moderne og responsivt.",
-    "skills": [
-      {
-        "name": "HTML",
-        "logo": "html",
-        "imageSrc": "/images/skills/html-logo.png",
-        "alt": "HTML logo",
-        "options": {
-          "saturate": "70",
-          "width": 53.5,
-          "colored": true
-        }
-      },
-      {
-        "name": "CSS",
-        "logo": "css",
-        "imageSrc": "/images/skills/css-logo.png",
-        "alt": "CSS3 logo",
-        "options": {
-          "saturate": "70",
-          "width": 53.5,
-          "colored": true
-        }
-      },
-      {
-        "name": "Javascript",
-        "logo": "javascript",
-        "imageSrc": "/images/skills/javascript-logo.png",
-        "alt": "Javascript logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "React",
-        "logo": "react",
-        "imageSrc": "/images/skills/react-logo.png",
-        "alt": "React logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "Nextjs",
-        "logo": "nextjs",
-        "imageSrc": "/images/skills/nextjs-logo.png",
-        "alt": "Nextjs logo",
-        "options": {
-          "saturate": "10",
-          "width": 53.5,
-          "colored": false
-        }
-      },
-      {
-        "name": "Tailwind CSS",
-        "logo": "tailwindcss",
-        "imageSrc": "/images/skills/tailwindcss-logo.png",
-        "alt": "Tailwind CSS logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      },
-      {
-        "name": "Figma",
-        "logo": "figma",
-        "imageSrc": "/images/skills/figma-logo.png",
-        "alt": "Figma logo",
-        "options": {
-          "saturate": "70",
-          "width": 40,
-          "colored": true
-        }
-      },
-      {
-        "name": "Sanity",
-        "logo": "sanity",
-        "imageSrc": "/images/skills/sanity-logo.png",
-        "alt": "Sanity logo",
-        "options": {
-          "saturate": "70",
-          "width": 45,
-          "colored": true
-        }
-      },
-      {
-        "name": "MongoDB",
-        "logo": "mongodb",
-        "imageSrc": "/images/skills/mongodb-logo.png",
-        "alt": "Mongo DB logo",
-        "options": {
-          "saturate": "70",
-          "width": 60,
-          "colored": true
-        }
-      }
-    ]
-  },
   "services": {
     "website": {
-      "top_title": "Trenger du ny nettside?",
-
-      "top_paragraph": "Jeg lager nettsider som er optimalisert for best mulig brukeropplevelse og trafikk på nettet. Den nyeste teknologien blir brukt for å sikre at nettsiden din er rask, moderne og responsiv. Som profesjonell nettsidedesigner spesialiserer jeg meg på å lage imponerende og funksjonelle nettsteder som tilpasses dine unike behov og mål.",
-
-      "middle_title": "Hvorfor du bør velge meg som nettsideutvikler...",
-
-      "bullitins": [
-        {
-          "title": "Ingen mellomledd",
-          "description": "Normalt tar dette en stor del av budsjettet, men ikke hos meg! Vi avtaler ferdig pris før prosjektet starter.",
-          "icon": "🤝🏼"
-        },
-        {
-          "title": "Full innsikt",
-          "description": "Man får muligheten til å gi tilbakemeldinger under hele utviklingsprosessen for å oppnå best mulig resultat.",
-          "icon": "🙋🏽"
-        },
-        {
-          "title": "Sikker og moderne nettside",
-          "description": "For å lage en nettside som er sikker, brukervennlig og skalerbar brukes den nyeste teknologien.",
-          "icon": "🖥️"
-        },
-        {
-          "title": "Brukervennlig database",
-          "description": "Ved behov integreres en database slik at du kan oppdatere innholdet på siden selv.",
-          "icon": "🏢"
-        },
-        {
-          "title": "Søkemotoroptimalisering",
-          "description": "Du får mer trafikk til nettsiden og blir lettere å søke opp på søkemotorer.",
-          "icon": "👁️"
-        },
-        {
-          "title": "Full support",
-          "description": "Du får opplæring på hvordan du kan styre innhold og utseende på nettsiden din via et innholdshåndteringssystem.",
-          "icon": "👨🏼‍🏫"
-        }
-      ],
-      "bottom_paragraphs": [
-        "Med års erfaring innen feltet forstår jeg betydningen av en sterk tilstedeværelse på nett i dagens digitale tidsalder. Mine tjenester er skreddersydd for enkeltpersoner og bedrifter som ønsker å etablere eller forbedre sin online tilstedeværelse. Jeg tar en personlig tilnærming til hvert prosjekt, slik at nettstedet ditt ikke bare ser visuelt tiltalende ut, men også fungerer sømløst på alle enheter.",
-        "Enten du lanserer en helt ny nettside eller ønsker å fornye den eksisterende, er jeg her for å gjøre din visjon til virkelighet. Fra brukervennlig navigasjon til iøynefallende designelementer, legger jeg nøye vekt på hver detalj. La oss samarbeide for å skape en nettside som ikke bare gjenspeiler merket ditt, men også gir resultater og etterlater et varig inntrykk på dine besøkende."
-      ]
+      "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra pakkene og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+      "hero": {
+        "kicker": "Ny nettside",
+        "title": "En nettside som gjør det enkelt for kundene å ta kontakt",
+        "subtitle": "Jeg lager raske, mobilvennlige nettsider for lokale bedrifter. Du får fast pris før vi starter, og nettsiden er ferdig 2–4 uker etter at jeg har fått tekst og bilder."
+      },
+      "problems": {
+        "title": "Hvorfor en ny nettside?",
+        "intro": "Tre vanlige grunner til at bedrifter tar kontakt.",
+        "items": [
+          {
+            "title": "Du har ingen nettside",
+            "problem": "Kundene finner deg ikke på Google, eller bare et telefonnummer i en katalog.",
+            "solution": "En enkel nettside med det kundene lurer på: hva du gjør, hvor du holder til og hvordan de når deg."
+          },
+          {
+            "title": "Nettsiden er gammel eller treg",
+            "problem": "Den er vanskelig å bruke på mobilen, og informasjonen er utdatert.",
+            "solution": "En ny nettside som er laget for mobil først og laster raskt."
+          },
+          {
+            "title": "Forespørslene mangler informasjon",
+            "problem": "Du må ringe tilbake for å finne ut hva kunden egentlig trenger.",
+            "solution": "Et skjema som spør om det du trenger å vite før du svarer."
+          }
+        ]
+      },
+      "details": {
+        "title": "Dette får du",
+        "paragraphs": [
+          "Nettsiden bygges med Next.js, som gjør den rask og sikker. Den er laget for mobil først, fordi det er der de fleste kundene dine leter.",
+          "Du ser nettsiden underveis og kan komme med innspill. Når den er ferdig, tar jeg meg av hosting, oppdateringer og små endringer for 390 kr i måneden, eller du betaler en høyere engangspris og drifter den selv."
+        ],
+        "points": [
+          "Tilpasset mobil",
+          "Kontaktskjema eller skjema for forespørsler",
+          "Grunnleggende SEO",
+          "Oppsett av Google-bedriftsprofil",
+          "Domenet i ditt navn",
+          "Fast pris før vi starter"
+        ]
+      },
+      "packages": {
+        "title": "Pakkene for ny nettside",
+        "subtitle": "Start er én side, og Bedrift har flere sider og et CMS. Vedlikehold holder nettsiden oppdatert etterpå.",
+        "ids": [
+          "start",
+          "bedrift",
+          "vedlikehold"
+        ]
+      },
+      "faq": {
+        "title": "Spørsmål om ny nettside",
+        "items": [
+          {
+            "question": "Hva trenger du fra meg?",
+            "answer": "Tekstene og bildene du vil ha på nettsiden, og logoen din hvis du har en. Er du usikker på tekstene, kan jeg hjelpe deg som et tillegg."
+          },
+          {
+            "question": "Kan jeg beholde domenet jeg har?",
+            "answer": "Ja. Har du allerede et domene, kobler jeg den nye nettsiden til det. Domenet står i ditt navn."
+          },
+          {
+            "question": "Hva skjer med den gamle nettsiden?",
+            "answer": "Den nye nettsiden erstatter den gamle på samme adresse. Innhold du vil beholde, kan vi ta med. Er det mye innhold å flytte, avtaler vi det som et tillegg."
+          }
+        ]
+      }
     },
     "SEO": {
-      "top_title": "Trenger du mer besøkende på siden?",
-
-      "top_paragraph": "Ønsker du å øke synligheten på nettet og tiltrekke trafikk til nettsiden din? Mine tilpassede SEO-tjenester er laget for dine spesifikke forretningsmål. Enten du ønsker å oppnå topp rangering på Google eller dominere det lokale markedet, er jeg ekspert på nøkkelordoptimalisering, on-page og off-page SEO-teknikker, samt innholdsforbedring. I tillegg gir gjennomsiktig rapportering deg muligheten til å følge fremgangen og se konkrete resultater.",
-
-      "middle_title": "Hvorfor velge meg til å oppgradere din SEO...",
-
-      "bullitins": [
-        {
-          "title": "Tilpassede SEO-løsninger",
-          "description": "Skreddersydd for å møte dine spesifikke forretningsbehov og mål.",
-          "icon": "🔍"
-        },
-        {
-          "title": "Høyere søkemotorrangering",
-          "description": "Oppnå bedre synlighet på Google og nå målgruppen din mer effektivt.",
-          "icon": "📈"
-        },
-        {
-          "title": "Kvalitetsinnhold for SEO",
-          "description": "Forbedrer innholdets relevans for både brukere og søkemotorer.",
-          "icon": "🔑"
-        },
-        {
-          "title": "Lokal SEO-strategi",
-          "description": "Tiltrekker flere kunder i ditt nærområde med spesialiserte metoder.",
-          "icon": "📍"
-        },
-        {
-          "title": "Økt nettsidetrafikk",
-          "description": "SEO-tiltak som sikrer at du blir lettere å finne på nett.",
-          "icon": "🚦"
-        },
-        {
-          "title": "Innsikt og rapportering",
-          "description": "Få oversikt over SEO-fremgangen med detaljert rapportering og analyser.",
-          "icon": "📊"
-        }
-      ],
-      "bottom_paragraphs": [
-        "Å velge meg betyr suksess. Jeg tilpasser SEO-løsninger eksklusivt for din bedrift og forbedrer nettsidens innhold og struktur for høyere rangering. Min ekspertise omfatter lokale SEO-strategier, transparent rapportering og maksimal online suksess. Med meg øker du trafikken og blir mer synlig for brukere. Velkommen til å forbedre din online tilstedeværelse.",
-        "Ikke la nettsiden din forbli ubemerket. Forbedre din online synlighet, øk organisk trafikk og forbedre konverteringer med profesjonelle SEO-tjenester. Ta kontakt i dag for å diskutere hvordan jeg kan forbedre din SEO-strategi og løfte din bedrift til nye høyder i den digitale verden."
-      ]
+      "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra pakkene og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+      "hero": {
+        "kicker": "Søkemotoroptimalisering (SEO)",
+        "title": "Bli funnet når noen i nærheten søker etter det du gjør",
+        "subtitle": "De fleste kunder starter på Google. Jeg sørger for at nettsiden din er bygget slik at Google forstår hva du tilbyr og hvor du holder til."
+      },
+      "problems": {
+        "title": "Hvorfor finner ikke kundene deg?",
+        "intro": "Tre vanlige grunner, og hva jeg gjør med dem.",
+        "items": [
+          {
+            "title": "Google forstår ikke nettsiden",
+            "problem": "Uten titler, beskrivelser og god struktur er det vanskelig for Google å vite hva siden handler om.",
+            "solution": "Riktige titler, beskrivelser, overskrifter og strukturerte data på hver side."
+          },
+          {
+            "title": "Du vises ikke i kartet",
+            "problem": "Uten en Google-bedriftsprofil dukker du ikke opp når noen søker etter tjenester i nærheten.",
+            "solution": "Jeg setter opp Google-bedriftsprofilen din og kobler den til nettsiden."
+          },
+          {
+            "title": "Nettsiden er treg på mobil",
+            "problem": "Trege sider gir dårligere plassering og kunder som gir opp.",
+            "solution": "En rask nettside som er laget for mobil først."
+          }
+        ]
+      },
+      "details": {
+        "title": "Dette gjør jeg",
+        "paragraphs": [
+          "Ingen kan love deg førsteplassen på Google. Men en nettside som er rask, tydelig og riktig satt opp, gir deg et godt utgangspunkt, særlig i lokale søk.",
+          "Grunnleggende SEO inngår i Start, og Bedrift får et grundigere SEO-oppsett med egne sider for tjenestene dine. Har du allerede en nettside, kan jeg se på den i en gratis nettsidesjekk."
+        ],
+        "points": [
+          "Titler og beskrivelser for hver side",
+          "Overskrifter og struktur som Google forstår",
+          "Strukturerte data om bedriften din",
+          "Sitemap, så Google finner alle sidene",
+          "Google-bedriftsprofil",
+          "Rask nettside på mobil"
+        ]
+      },
+      "packages": {
+        "title": "SEO i pakkene",
+        "subtitle": "Grunnleggende SEO inngår i Start, og Bedrift får et grundigere oppsett.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Spørsmål om SEO",
+        "items": [
+          {
+            "question": "Hvor lang tid tar det før jeg ser resultater?",
+            "answer": "Det varierer. Google bruker ofte noen uker på å oppdage endringer, og plasseringen avhenger av hvor mange andre som konkurrerer om de samme søkene."
+          },
+          {
+            "question": "Kan du love meg førsteplassen på Google?",
+            "answer": "Nei, og du bør være skeptisk til dem som gjør det. Det jeg kan love, er at nettsiden er satt opp riktig, så du har et godt utgangspunkt."
+          },
+          {
+            "question": "Kan du forbedre SEO på nettsiden jeg har i dag?",
+            "answer": "Det kommer an på hvordan nettsiden er laget. Bestill en gratis nettsidesjekk, så ser jeg på hva som kan gjøres."
+          }
+        ]
+      }
     },
-
     "webcontent": {
-      "top_title": "Trenger du nettinnhold?",
-
-      "top_paragraph": "Levering av engasjerende og innflytelsesrikt webinnhold er min ekspertise. Jeg forstår at innholdet på nettstedet ditt spiller en avgjørende rolle i å tiltrekke og beholde besøkende. Med en lidenskap for effektiv kommunikasjon og en evne for kreativitet, tilbyr jeg profesjonelle tjenester innen webinnholdsskaping til bedrifter og enkeltpersoner som ønsker å skape et varig inntrykk på nettet.",
-
-      "middle_title": "Hvorfor velge meg som din nettinnhold-skaper...",
-
-      "bullitins": [
-        {
-          "title": "Engasjerende innhold",
-          "description": "Fanger målgruppens oppmerksomhet og gir en enestående brukeropplevelse.",
-          "icon": "🎯"
-        },
-        {
-          "title": "Skreddersydde løsninger",
-          "description": "Innhold tilpasset dine spesifikke forretningsbehov og mål.",
-          "icon": "🛠"
-        },
-        {
-          "title": "Brukervennlig design",
-          "description": "Visuelt tiltalende innhold som er enkelt å navigere for målgruppen.",
-          "icon": "🎨"
-        },
-        {
-          "title": "Punktlige leveranser",
-          "description": "Overholdelse av prosjektfrister sikrer at innholdet er klart når du trenger det.",
-          "icon": "⏳"
-        },
-        {
-          "title": "Responsivt innhold",
-          "description": "Fungerer sømløst på ulike enheter og skjermstørrelser.",
-          "icon": "📱"
-        },
-        {
-          "title": "Merkevarebyggende innhold",
-          "description": "Treffer målgruppen, oppfordrer til interaksjon og styrker merkevarelojalitet.",
-          "icon": "🚀"
-        }
-      ],
-      "bottom_paragraphs": [
-        "Med en lidenskap for effektiv kommunikasjon og en evne for kreativitet, tilbyr jeg profesjonelle tjenester innen webinnholdsskaping til bedrifter og enkeltpersoner som ønsker å skape et varig inntrykk på nettet. Min tilnærming til innholdsskaping er skreddersydd for dine unike behov og mål.",
-        "Enten du trenger engasjerende blogginnlegg, informative artikler, overbevisende produktbeskrivelser eller engasjerende innhold for sosiale medier, har jeg ferdighetene som kreves. Jeg gjennomfører grundig research for å sikre at innholdet ikke bare er velinformert, men også relevant for din målgruppe."
-      ]
+      "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra pakkene og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+      "hero": {
+        "kicker": "Nettinnhold",
+        "title": "Tekster og bilder som forklarer hva du gjør",
+        "subtitle": "Tekster og bilder er ikke inkludert i pakkene, men mange synes det er det vanskeligste. Jeg kan hjelpe deg med å skrive og sette opp innholdet, så nettsiden blir tydelig for kundene."
+      },
+      "problems": {
+        "title": "Når innholdet står i veien",
+        "intro": "Tre vanlige utfordringer.",
+        "items": [
+          {
+            "title": "Du vet ikke hva du skal skrive",
+            "problem": "Det er vanskelig å beskrive sin egen bedrift, og tekstene blir enten for korte eller for lange.",
+            "solution": "Jeg stiller deg spørsmål og skriver utkast som du godkjenner."
+          },
+          {
+            "title": "Tekstene er skrevet for deg, ikke for kunden",
+            "problem": "Fagord og lange avsnitt gjør det vanskelig for kunden å forstå hva du tilbyr.",
+            "solution": "Korte, tydelige tekster som svarer på det kundene lurer på."
+          },
+          {
+            "title": "Bildene gjør nettsiden treg",
+            "problem": "Store bilder rett fra mobilen gjør at sidene laster sakte.",
+            "solution": "Jeg beskjærer og komprimerer bildene, og skriver alternativ tekst til dem."
+          }
+        ]
+      },
+      "details": {
+        "title": "Dette kan jeg hjelpe med",
+        "paragraphs": [
+          "Du kjenner bedriften din best. Jeg hjelper deg med å få det ned på nettsiden på en måte som både kundene og Google forstår.",
+          "Tekster og bilder er et tillegg til pakkene. Hva det koster, avhenger av hvor mye innhold det er, så vi avtaler pris etter en gratis nettsidesjekk."
+        ],
+        "points": [
+          "Tekster om tjenestene dine",
+          "Om oss-tekst",
+          "Struktur på sidene",
+          "Redigering av tekster du har skrevet selv",
+          "Beskjæring og komprimering av bilder",
+          "Alternativ tekst til bildene"
+        ]
+      },
+      "packages": {
+        "title": "Pakkene",
+        "subtitle": "Tekster og bilder kommer i tillegg til pakkene. Velg pakken først, så finner vi ut hvor mye hjelp du trenger med innholdet.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Spørsmål om nettinnhold",
+        "items": [
+          {
+            "question": "Må jeg skrive alt selv?",
+            "answer": "Nei. Du kan skrive selv og få hjelp til å redigere, eller la meg skrive utkast som du godkjenner."
+          },
+          {
+            "question": "Hva koster hjelp med innhold?",
+            "answer": "Det avhenger av hvor mye innhold det er. Vi avtaler fast pris etter en gratis nettsidesjekk, før jeg starter."
+          },
+          {
+            "question": "Kan jeg endre tekstene selv senere?",
+            "answer": "Ja. Med Bedrift-pakken får du et CMS der du endrer tekst og bilder selv. Med Start gjør jeg små endringer for deg som en del av vedlikeholdet."
+          }
+        ]
+      }
     },
-
     "CMS": {
-      "top_title": "Få brukervennlig kontroll på innholdet på din nettside!",
-
-      "top_paragraph": "Ved å koble en database til nettsiden din kan du enkelt gjennom et brukervennlig grensesnitt endre på og legge til innhold til nettsiden din. Databasen er skalerbar og kan spesifiseres til akkurat dine behov.",
-
-      "middle_title": "Hvorfor velge meg til å lage et CMS for din nettside...",
-      "bullitins": [
-        {
-          "title": "Enkel administrasjon",
-          "description": "Oppdater innholdet selv, uten behov for teknisk kunnskap. Du bestemmer hva som vises.",
-          "icon": "⚙"
-        },
-        {
-          "title": "Skalerbar løsning",
-          "description": "Vokser i takt med bedriften din og tilpasses fremtidige behov.",
-          "icon": "📈"
-        },
-        {
-          "title": "Tilpasset dine krav",
-          "description": "Utformes etter spesifikke behov for optimal funksjonalitet.",
-          "icon": "🎛"
-        },
-        {
-          "title": "Datasikkerhet",
-          "description": "Trygg lagring og håndtering av sensitiv informasjon.",
-          "icon": "🔐"
-        },
-        {
-          "title": "Automatiske sikkerhetskopier",
-          "description": "Beskytter innholdet ditt mot tap og uforutsette hendelser.",
-          "icon": "💾"
-        },
-        {
-          "title": "Sømløs integrasjon",
-          "description": "Kompatibel med populære verktøy og tredjepartstjenester.",
-          "icon": "🔗"
-        }
-      ],
-      "bottom_paragraphs": [
-        "Å integrere et CMS på nettsiden er et strategisk steg for å videreutvikle din bedrift. I stedet for å måtte be andre oppdatere nettsiden din kan man styre dette helt selv, akkurat når man vil. Ønsker man å delegere bort innholdsoppdatering, kan man enkelt gjøre dette ved å ha flere brukertilganger til CMS-et.",
-        "Enten du trenger et CMS til å styre innhold som bilder, tekst, bloggposter, artikler, nettsidens farger eller til og med utseendet, har jeg ferdighetene som kreves for å lage dette. Jeg lager et robust CMS som kan brukes til alle dine behov."
-      ]
+      "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra pakkene og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+      "hero": {
+        "kicker": "Innholdshåndtering (CMS)",
+        "title": "Endre tekst og bilder selv, uten å kunne koding",
+        "subtitle": "Med et CMS oppdaterer du åpningstider, priser og bilder selv, når det passer deg. Det inngår i Bedrift-pakken."
+      },
+      "problems": {
+        "title": "Når nettsiden ikke kan endres",
+        "intro": "Tre vanlige problemer.",
+        "items": [
+          {
+            "title": "Du må be noen om hver endring",
+            "problem": "Selv en ny åpningstid krever at du kontakter den som laget nettsiden.",
+            "solution": "Du endrer innholdet selv i et enkelt redigeringsverktøy."
+          },
+          {
+            "title": "Nettsiden blir utdatert",
+            "problem": "Når endringer er tungvinte, blir de ikke gjort, og kundene ser gammel informasjon.",
+            "solution": "Det tar et par minutter å oppdatere en tekst eller bytte et bilde."
+          },
+          {
+            "title": "Du er redd for å ødelegge noe",
+            "problem": "I mange verktøy kan én feil endring ødelegge hele oppsettet.",
+            "solution": "Du endrer bare innholdet. Designet og teknikken ligger fast."
+          }
+        ]
+      },
+      "details": {
+        "title": "Slik fungerer det",
+        "paragraphs": [
+          "Jeg bruker Sanity som CMS. Du logger inn i nettleseren, endrer teksten eller bildet og trykker publiser. Endringen vises på nettsiden kort tid etter.",
+          "Du får opplæring i hvordan du bruker det når nettsiden er ferdig. Bavakt bruker for eksempel Sanity til å oppdatere bildegalleriet sitt selv."
+        ],
+        "points": [
+          "Endre tekster og bilder",
+          "Oppdatere åpningstider og priser",
+          "Legge ut bilder av jobber du har gjort",
+          "Logg inn fra nettleseren",
+          "Opplæring når nettsiden er ferdig",
+          "Inngår i Bedrift"
+        ]
+      },
+      "packages": {
+        "title": "CMS i pakkene",
+        "subtitle": "CMS inngår i Bedrift. Har du Start, gjør jeg små endringer for deg som en del av vedlikeholdet.",
+        "ids": [
+          "bedrift",
+          "vedlikehold"
+        ]
+      },
+      "faq": {
+        "title": "Spørsmål om CMS",
+        "items": [
+          {
+            "question": "Må jeg kunne noe teknisk?",
+            "answer": "Nei. Hvis du kan skrive en e-post og laste opp et bilde, kan du bruke CMS-et. Du får opplæring når nettsiden er ferdig."
+          },
+          {
+            "question": "Kan jeg ødelegge nettsiden?",
+            "answer": "Du endrer bare innholdet, ikke designet eller koden. Skulle noe bli feil, hjelper jeg deg med å rette det."
+          },
+          {
+            "question": "Kan jeg få CMS på en Start-nettside?",
+            "answer": "Start er laget for å være enkel, uten CMS. Trenger du å endre innholdet ofte, passer Bedrift bedre. Små endringer på Start gjør jeg for deg med vedlikeholdet."
+          }
+        ]
+      }
     },
-
     "sosialmedia_integration": {
-      "top_title": "Vis innhold fra dine sosiale medier på nettsiden din!",
-
-      "top_paragraph": "Ved å koble sammen dine sosiale medier med din nettside kan du enkelt vise fram innholdet på en ny og spennende måte.",
-
-      "middle_title": "Hvorfor velge meg til å koble sammen dine sosiale medier med nettsiden din...",
-
-      "bullitins": [
-        {
-          "title": "Plattformintegrasjon",
-          "description": "Kobles sømløst til Instagram, Facebook, Twitter og flere sosiale medier.",
-          "icon": "🔗"
-        },
-        {
-          "title": "Automatisk innholdsoppdatering",
-          "description": "Synkroniser innhold fra dine sosiale medier direkte til nettsiden.",
-          "icon": "🔄"
-        },
-        {
-          "title": "Tidsbesparende synkronisering",
-          "description": "Publiser innlegg på tvers av plattformer uten ekstra arbeid.",
-          "icon": "⏳"
-        },
-        {
-          "title": "Designtilpasset innhold",
-          "description": "Sosiale innlegg tilpasses nettsidens utseende for en helhetlig stil på alle enheter.",
-          "icon": "📱"
-        },
-        {
-          "title": "Ingen teknisk kunnskap nødvendig",
-          "description": "Vis og administrer innhold enkelt uten behov for noen tekniske kunnskaper.",
-          "icon": "🛠"
-        },
-        {
-          "title": "Økt synlighet",
-          "description": "Forbedrer eksponeringen av din sosiale medieprofil ved å dele innhold på flere plattformer samtidig.",
-          "icon": "👀"
-        }
-      ],
-      "bottom_paragraphs": [
-        "Å koble sammen dine sosiale medier med din nettside gjør at du kan vise fram innholdet ditt på en ny måte. Du kan velge om det skal være det siste innholdet, noe spesifikt, eller alt. På denne måten kan man selv styre innholdet på din egen nettside.",
-        "Enten du trenger en integrasjon til sosiale medier til å vise innhold som bilder, tekst, bloggposter, artikler, videoer, osv, har jeg ferdighetene som kreves for å fikse dette. Jeg lager en løsning DU blir stolt av å vise frem til verden."
-      ]
+      "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra pakkene og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+      "hero": {
+        "kicker": "Sosiale medier",
+        "title": "Få nettsiden og sosiale medier til å henge sammen",
+        "subtitle": "Mange bedrifter er mer aktive på Facebook og Instagram enn på nettsiden. Jeg kobler dem sammen, så kundene finner veien begge veier."
+      },
+      "problems": {
+        "title": "Når nettsiden og sosiale medier lever hver for seg",
+        "intro": "Tre vanlige problemer.",
+        "items": [
+          {
+            "title": "Kundene finner deg ikke på sosiale medier",
+            "problem": "Nettsiden har ingen lenker til profilene dine, eller lenkene er gamle.",
+            "solution": "Tydelige lenker til profilene dine på alle sidene."
+          },
+          {
+            "title": "Delte lenker ser kjedelige ut",
+            "problem": "Når noen deler nettsiden din på Facebook, vises den uten bilde eller med feil tekst.",
+            "solution": "Delingsbilder og tekster for hver side, så lenkene ser bra ut når de deles."
+          },
+          {
+            "title": "Det du legger ut, vises ikke på nettsiden",
+            "problem": "Bilder av ferdige jobber ligger bare på Facebook eller Instagram.",
+            "solution": "Innlegg eller video fra Facebook, Instagram eller YouTube vist direkte på nettsiden."
+          }
+        ]
+      },
+      "details": {
+        "title": "Dette kan jeg sette opp",
+        "paragraphs": [
+          "Det enkleste er ofte det viktigste: tydelige lenker til profilene dine og delingsbilder som ser bra ut når nettsiden deles.",
+          "Vil du vise innlegg eller video fra sosiale medier på nettsiden, avtaler vi det som et tillegg. Husk at innebygd innhold fra sosiale medier kan sette cookies hos de besøkende, og da trenger nettsiden et samtykkebanner."
+        ],
+        "points": [
+          "Lenker til profilene dine",
+          "Delingsbilder og tekster for hver side",
+          "Innebygde innlegg fra Facebook eller Instagram",
+          "Video fra YouTube"
+        ]
+      },
+      "packages": {
+        "title": "Pakkene",
+        "subtitle": "Integrasjon med sosiale medier kommer i tillegg til pakkene. Vi finner ut hva du trenger i en gratis nettsidesjekk.",
+        "ids": [
+          "start",
+          "bedrift"
+        ]
+      },
+      "faq": {
+        "title": "Spørsmål om sosiale medier",
+        "items": [
+          {
+            "question": "Kan nettsiden vise de siste innleggene mine automatisk?",
+            "answer": "Det kan la seg gjøre, men Facebook og Instagram begrenser hva andre nettsider får hente. Vi ser på hva som er mulig for bedriften din i en gratis nettsidesjekk."
+          },
+          {
+            "question": "Bruker nettsiden cookies hvis jeg viser innlegg fra sosiale medier?",
+            "answer": "Innebygd innhold fra Facebook, Instagram og YouTube kan sette cookies. Da må de besøkende samtykke først, og det tar vi hensyn til når vi setter opp nettsiden."
+          },
+          {
+            "question": "Må jeg være aktiv på sosiale medier?",
+            "answer": "Nei. Nettsiden fungerer fint uten. Er du aktiv på sosiale medier, er det likevel lurt å koble dem til nettsiden."
+          }
+        ]
+      }
     }
   },
-
+  "servicePages": {
+    "primaryCta": "Bestill gratis nettsidesjekk",
+    "secondaryCta": "Se pakker",
+    "solutionLabel": "Løsningen:",
+    "otherServicesTitle": "Andre tjenester"
+  },
   "menu_items": [
     { "text": "Hjem", "href": "/" },
     { "text": "Pakker", "href": "/packages" },
@@ -703,37 +725,43 @@
   ],
 
   "service_card_section": {
-    "title": "Tjenester og løsninger",
-    "subtitle": "Jeg tilbyr en rekke tjenester og løsninger for å hjelpe deg med å oppnå dine mål.",
+    "kicker": "Tjenester",
+    "title": "Dette kan jeg hjelpe deg med",
+    "subtitle": "Alt du trenger for en nettside som gir deg flere oppdrag: selve nettsiden, at kundene finner den, innholdet og verktøyene rundt. Det meste inngår i pakkene, og resten kan du legge til.",
     "cards": [
       {
-        "title": "Nettsider av høyeste kvalitet",
-        "text": "Med design som følger de siste trendene og den nyeste teknologien for en moderne nettside.",
         "service": "website",
+        "tag": "Inngår i Start og Bedrift",
+        "title": "Ny nettside",
+        "text": "En rask og mobilvennlig nettside med kontaktskjema, til fast pris og ferdig på 2–4 uker.",
         "buttonText": "Les mer"
       },
       {
-        "title": "Søkemotoroptimalisering",
-        "text": "Øk trafikken til din nettside med et bredt spekter av SEO (Søkemotoroptimalisering) tjenester.",
         "service": "SEO",
+        "tag": "Inngår i Start og Bedrift",
+        "title": "Søkemotor­optimalisering (SEO)",
+        "text": "Bli lettere å finne på Google når noen i nærheten søker etter det du tilbyr.",
         "buttonText": "Les mer"
       },
       {
-        "title": "Engasjerende nettinnhold",
-        "text": "Engasjerende opplevelser på nettet som kombinerer kraftfulle ord med iøynefallende visuelle elementer.",
         "service": "webcontent",
+        "tag": "Tillegg",
+        "title": "Nettinnhold: tekster og bilder",
+        "text": "Hjelp med tekstene og bildene på nettsiden, så de forklarer hva du gjør og får kundene til å ta kontakt.",
         "buttonText": "Les mer"
       },
       {
-        "title": "Content Management System (CMS)",
-        "text": "Integrer et innholdshåndteringssystem for at du selv skal kunne styre innholdet på din nettside.",
         "service": "CMS",
+        "tag": "Inngår i Bedrift",
+        "title": "Endre innholdet selv (CMS)",
+        "text": "Bytt tekst, bilder og åpningstider selv, uten å kunne noe om koding.",
         "buttonText": "Les mer"
       },
       {
-        "title": "Integrasjon med sosiale medier",
-        "text": "Koble sammen dine sosiale medier med din nettside for å vise fram innholdet ditt på en ny og spennende måte.",
         "service": "sosialmedia_integration",
+        "tag": "Tillegg",
+        "title": "Sosiale medier på nettsiden",
+        "text": "Lenker, delingsbilder og innlegg fra Facebook og Instagram, så nettsiden og sosiale medier henger sammen.",
         "buttonText": "Les mer"
       }
     ]
@@ -792,7 +820,7 @@
     },
     "lab": {
       "title": "Lab",
-      "description": "Her tester jeg nye teknikker og ideer. Dette er eksperimenter, ikke kundeprosjekter.",
+      "description": "Her tester jeg nye teknikker og ideer. Dette er eksperimenter og øvingsprosjekter, ikke kundeprosjekter.",
       "techLabel": "Laget med:",
       "projects": [
         {
@@ -800,8 +828,48 @@
           "description": "Den animerte stjernehimmelen i bakgrunnen på denne nettsiden. Stjernene ligger i lag som beveger seg i ulik fart når du scroller, med stjerneskudd, en stjernetåke og et stjernebilde formet som en pil som tar deg videre ned på siden.",
           "note": "Vises på større skjermer, og ikke hvis du har slått på redusert bevegelse.",
           "tech": "Three.js og React Three Fiber"
+        },
+        {
+          "name": "Gavehjelper",
+          "description": "En app som hjelper deg med å finne gaveideer til andre.",
+          "image": "/images/projects/GH-collage.png",
+          "href": "https://villokodehode.github.io/gift-helper-web/"
+        },
+        {
+          "name": "Flerstegs skjema",
+          "description": "Et bestillingsskjema i flere steg, som kan tilpasses til bestillinger på en nettside.",
+          "image": "/images/projects/MSF-collage.png",
+          "href": "https://villokodehode.github.io/multi-step-form/"
+        },
+        {
+          "name": "Pokédex",
+          "description": "En app som viser pokémoner med data hentet fra et åpent REST-API.",
+          "image": "/images/projects/POKEDEXV1-collage.png",
+          "href": "https://villokodehode.github.io/PokeAPI/"
+        },
+        {
+          "name": "Stein, saks, papir",
+          "description": "En utvidet versjon av stein, saks, papir, med lagring i en database.",
+          "tech": "MongoDB",
+          "image": "/images/projects/RPS-collage.png",
+          "href": "https://rps-omega-seven.vercel.app/"
+        },
+        {
+          "name": "Kjælevenner (eksempelside)",
+          "description": "En eksempelside med informasjon om husdyr. Bare på norsk.",
+          "image": "/images/projects/KV-collage.png",
+          "href": "https://voffoffer-k602v0ypn-villokodehode.vercel.app/"
+        },
+        {
+          "name": "Ola's Matlaging (eksempelside)",
+          "description": "En satirisk eksempelside om en oppdiktet kokk, med oppskrifter for folk som ikke kan lage mat. Innholdet styres fra Sanity. Bare på engelsk.",
+          "tech": "Sanity",
+          "image": "/images/projects/OM-collage.png",
+          "href": "https://olas-matlaging.vercel.app/"
         }
-      ]
+      ],
+      "linkLabel": "Åpne prosjektet",
+      "newTab": "åpnes i ny fane"
     },
     "employment": {
       "title": "Erfaring",
@@ -821,9 +889,18 @@
             "border": "border-[#7fe5d3]"
           },
           "skillsUsed": [
-            { "name": "Next.js", "href": "https://nextjs.org/" },
-            { "name": "Tailwind CSS", "href": "https://tailwindcss.com/" },
-            { "name": "Sanity", "href": "https://www.sanity.io/" }
+            {
+              "name": "Next.js",
+              "href": "https://nextjs.org/"
+            },
+            {
+              "name": "Tailwind CSS",
+              "href": "https://tailwindcss.com/"
+            },
+            {
+              "name": "Sanity",
+              "href": "https://www.sanity.io/"
+            }
           ]
         },
         {
@@ -852,15 +929,21 @@
               "name": "JavaScript",
               "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
             },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" }
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            }
           ]
         },
         {
           "name": "Villo Utvikling",
           "jobTitle": "Webutvikler",
           "jobDone": "Min frilansvirksomhet. Jeg lager alt fra enkle personlige nettsider til nettbutikker, hjemmesider, informasjonssider, osv. I tillegg leverer jeg nettinnhold og forbedrer SEO for økt trafikk.",
-          "imageUrl": "/images/logo/Villo_Utvikling_full-Logo-LM.png",
+          "imageUrl": "/images/logo/Villo_Utvikling_full-Logo.png",
           "href": "https://www.villoutvikling.com/",
           "progress": "nåværende",
           "colors": {
@@ -870,12 +953,30 @@
             "border": "border-[#858ee0]"
           },
           "skillsUsed": [
-            { "name": "Next.js", "href": "https://nextjs.org/" },
-            { "name": "Tailwind CSS", "href": "https://tailwindcss.com/" },
-            { "name": "Sanity", "href": "https://www.sanity.io/" },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" },
-            { "name": "Wix", "href": "https://wix.com/" }
+            {
+              "name": "Next.js",
+              "href": "https://nextjs.org/"
+            },
+            {
+              "name": "Tailwind CSS",
+              "href": "https://tailwindcss.com/"
+            },
+            {
+              "name": "Sanity",
+              "href": "https://www.sanity.io/"
+            },
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            },
+            {
+              "name": "Wix",
+              "href": "https://wix.com/"
+            }
           ]
         },
         {
@@ -904,8 +1005,14 @@
               "name": "JavaScript",
               "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
             },
-            { "name": "Figma", "href": "https://www.figma.com/" },
-            { "name": "React", "href": "https://reactjs.org/" }
+            {
+              "name": "Figma",
+              "href": "https://www.figma.com/"
+            },
+            {
+              "name": "React",
+              "href": "https://reactjs.org/"
+            }
           ]
         }
       ]
@@ -948,7 +1055,6 @@
       ]
     }
   },
-
   "caseStudies": {
     "backLink": "Tilbake til porteføljen",
     "clientLabel": "Kunde",
@@ -1057,7 +1163,6 @@
     ],
     "items": {
       "handverkere": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Håndverkere",
         "metadata": {
           "title": "Nettside for håndverkere i Vestfold og Telemark",
@@ -1113,7 +1218,6 @@
         }
       },
       "servicebedrifter": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Servicebedrifter",
         "metadata": {
           "title": "Nettside for servicebedrifter i Vestfold og Telemark",
@@ -1168,7 +1272,6 @@
         }
       },
       "tonsberg": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Tønsberg",
         "metadata": {
           "title": "Nettsider i Tønsberg: fast pris og lokal utvikler",
@@ -1218,7 +1321,6 @@
         }
       },
       "sandefjord": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Sandefjord",
         "metadata": {
           "title": "Nettsider i Sandefjord: lokal webutvikler i Stokke",
@@ -1268,7 +1370,6 @@
         }
       },
       "larvik": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Larvik",
         "metadata": {
           "title": "Nettsider i Larvik med fast pris",
@@ -1317,7 +1418,6 @@
         }
       },
       "skien": {
-        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
         "linkLabel": "Skien",
         "metadata": {
           "title": "Nettsider i Skien og Telemark",
@@ -1425,111 +1525,77 @@
     "addressLabel": "Adresse",
     "privacyLink": "Personvern"
   },
-  "companyInfo": {
-    "title": "Norsk webutvikler",
-    "paragraphOne": "Det er ingenting som gir meg større glede enn å se hvordan mine tjenester har en positiv innvirkning på kundens virksomhet. Målet mitt er å bygge sterke, langsiktige og verdifulle forhold med kundene mine. Dette oppnås ved å levere tjenester av høy kvalitet og åpen kommunikasjon gjennom arbeidsprosessen.",
-    "paragraphTwo": "Min visjon er å lage gode nettsider for små og mellomstore bedrifter, uten at det skal bli for dyrt, men allikevel å tilby god kvalitet med de nyeste webteknologiene, søkemotoroptimalisering og innhold."
-  },
-  "introInfo": {
-    "title": "Kort om meg",
-    "subtitle": "Joakim Villo",
-    "paragraph": "Jeg er en utdannet utvikler som for øyeblikket leder et programmerings- og webutviklings-kurs her i Norge. Jeg har to bachelorgrader i andre fagfelt, og tidligere jobb har hatt sammenheng med disse gradene. I 2022 byttet jeg til programmering og koding, som nå har blitt min sanne lidenskap i livet.",
-    "src": "/images/portraits/JoakimNy.webp",
-    "alt": "Joakim Villo"
-  },
-  "personal_projects": {
-    "title": "Mine personlige prosjekter",
-    "cta": "Sjekk ut",
-    "projects": [
-      {
-        "projectName": "Gavehjelper app",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/GH-collage.png",
-        "mobileSrc": "/images/projects/GH1.png",
-        "alt": "Gift helper",
-        "cardColor": "bg-[#e882db]",
-        "href": "https://villokodehode.github.io/gift-helper-web/",
-        "hrefCode": "https://github.com/VilloKodeHode/gift-helper-web",
-        "description": "En app for å hjelpe deg med å finne gaver til andre. Ingen kjente bugs, men gaveutvalget er ikke så stort enda. Kan endres etter behov og integreres inn i andre websider."
-      },
-      {
-        "projectName": "Flerstegs skjema",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/MSF-collage.png",
-        "mobileSrc": "/images/projects/Multi page form.png",
-        "alt": "Flersteg skjema",
-        "cardColor": "bg-[#f8828e]",
-        "href": "https://villokodehode.github.io/multi-step-form/",
-        "hrefCode": "https://github.com/VilloKodeHode/multi-step-form",
-        "description": "Flertrinns bestillingsskjema som kan tilpasses for å fungere som et bestillingsskjema for en nettside."
-      },
-      {
-        "projectName": "Pokedex v1 og v2",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/POKEDEXV1-collage.png",
-        "mobileSrc": "/images/projects/POKEDEXV1-1.png",
-        "alt": "Pokedex v1",
-        "cardColor": "bg-[#e7cf63]",
-        "href": "https://villokodehode.github.io/PokeAPI/",
-        "hrefCode": "https://github.com/VilloKodeHode/PokeAPI",
-        "description": "En REST API-app for å vise en rekke pokémoner. Bruker 3-lags henting for å hente all data. Nylig opprettet en forbedret versjon, men mangler litt styling (lenke innenfor samme app)."
-      },
-      {
-        "projectName": "Stein, saks, papir-spill",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/RPS-collage.png",
-        "mobileSrc": "/images/projects/RPS.png",
-        "alt": "Stein sakser papir app",
-        "cardColor": "bg-[#6792e2]",
-        "href": "https://villokodehode.github.io/Rock--Paper--Scissors--Lizard--Spock-game/#/",
-        "hrefCode": "https://github.com/VilloKodeHode/Rock--Paper--Scissors--Lizard--Spock-game",
-        "description": "Dette er et stein, saks, papir-spill med to utvidede versjoner. Spillet er fullstendig tilpassbart, slik at det kan tilpasses til ønsket spesifikasjon."
-      },
-      {
-        "projectName": "Rådgivningsgenerator",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/AG-collage.png",
-        "mobileSrc": "/images/projects/Advice generator.png",
-        "alt": "App for gode råd",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://villokodehode.github.io/advice-generator/",
-        "hrefCode": "https://github.com/VilloKodeHode/advice-generator",
-        "description": "Enkel app som henter råd fra en API. Prosjektet var raskt å lage. Bugs: Jeg oppdaget nylig at den ikke fungerer i Firefox (jeg har planer om å fikse dette)."
-      },
-      {
-        "projectName": "Mockup-side: Kjælevenner",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/KV-collage.png",
-        "mobileSrc": "/images/projects/KV-collage.png",
-        "alt": "Kjælevenner mockup side",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://voffoffer-k602v0ypn-villokodehode.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/voffoffer",
-        "description": "En webside med informasjon om husdyr. Prosjekter som dette er enkle og raske å sette opp. Foreløpig bare på norsk."
-      },
-      {
-        "projectName": "Mockup-side: Ola's Matlaging",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/OM-collage.png",
-        "mobileSrc": "/images/projects/OM-collage.png",
-        "alt": "Ola's Matlaging mockup side",
-        "cardColor": "bg-[#86e5c1]",
-        "href": "https://olas-matlaging.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/om-site",
-        "description": "En satire webside om en fiktiv kokk. Ekstremt enkle oppskrifter for personer som ikke vet hvordan man skal lage mat. Koblet til Sanity CMS for enkel innholdsoppdatering. Foreløpig bare på engelsk."
-      },
-      {
-        "projectName": "Stein, saks, papir-spill – Omega-versjon",
-        "textColor": "text-Villo-white",
-        "src": "/images/projects/RPS-collage.png",
-        "mobileSrc": "/images/projects/RPS.png",
-        "alt": "Stein sakser papir app v2.",
-        "cardColor": "bg-[#6792e2]",
-        "href": "https://rps-omega-seven.vercel.app/",
-        "hrefCode": "https://github.com/VilloKodeHode/rps-omega",
-        "description": "Spillet er blitt utvidet videre. I tillegg er koden blitt mye mer skalerbar, refaktorert og generelt forbedret. Er nå koblet til en database (MongoDB)."
-      }
-    ]
+  "about": {
+    "_todo": "TODO(Joakim): Les gjennom og bekreft fakta (bakgrunn, jobb og verktøy) før siden publiseres.",
+    "kicker": "Om Villo Utvikling",
+    "title": "Hei, jeg er Joakim",
+    "paragraphs": [
+      "Jeg driver Villo Utvikling fra Stokke i Vestfold, og lager nettsider for håndverkere, servicebedrifter og klubber i Vestfold og Telemark.",
+      "Når du jobber med meg, snakker du direkte med den som lager nettsiden. Du får en fast pris før vi starter, og du vet hele tiden hva som skjer."
+    ],
+    "image": "/images/portraits/JoakimNy.webp",
+    "imageAlt": "Joakim Villo",
+    "howIWork": {
+      "title": "Slik jobber jeg",
+      "items": [
+        {
+          "title": "Du snakker med utvikleren",
+          "text": "Du forklarer hva du trenger, og jeg er den som bygger det. Ingenting blir borte på veien mellom selger og utvikler."
+        },
+        {
+          "title": "Fast pris og tydelig plan",
+          "text": "Du får et tilbud med fast pris og en plan før vi starter, og vet hva som er inkludert."
+        },
+        {
+          "title": "Du ser nettsiden underveis",
+          "text": "Du får se nettsiden mens jeg bygger den, og kan komme med innspill før den publiseres."
+        },
+        {
+          "title": "Samtaler avtaler vi på forhånd",
+          "text": "Jeg driver Villo Utvikling ved siden av en fulltidsjobb. Derfor avtaler vi tidspunkt for samtaler på forhånd, og det meste av kommunikasjonen går på e-post."
+        }
+      ]
+    },
+    "background": {
+      "title": "Bakgrunn",
+      "paragraphs": [
+        "Jeg har to bachelorgrader i andre fagfelt, og jobbet med det før jeg byttet til programmering i 2022.",
+        "Siden har jeg vært prosjektleder for nettsiden Hawii.no i Kodeverket Bergen, og jobbet som faglig kursveileder hos Jobloop, der jeg nå er kursleder for kurs i programmering og webutvikling.",
+        "Ved siden av har jeg laget nettsider for bedrifter som Bavakt, Kristensen Vedlikehold Service og Trond Borg."
+      ],
+      "cta": "Se kundeprosjektene og erfaringen min"
+    },
+    "tools": {
+      "title": "Verktøy jeg bruker",
+      "intro": "Moderne verktøy som gjør nettsidene raske, sikre og enkle å oppdatere.",
+      "items": [
+        {
+          "name": "Next.js",
+          "logo": "/images/skills/nextjs-logo.png",
+          "text": "Gjør nettsidene raske og gode for Google."
+        },
+        {
+          "name": "React",
+          "logo": "/images/skills/react-logo.png",
+          "text": "Brukes til å bygge delene av nettsiden."
+        },
+        {
+          "name": "Tailwind CSS",
+          "logo": "/images/skills/tailwindcss-logo.png",
+          "text": "Brukes til designet, så nettsiden ser bra ut på alle skjermer."
+        },
+        {
+          "name": "Sanity",
+          "logo": "/images/skills/sanity-logo.png",
+          "text": "CMS-et der du endrer tekst og bilder selv."
+        },
+        {
+          "name": "Figma",
+          "logo": "/images/skills/figma-logo.png",
+          "text": "Designverktøy for skisser og utkast."
+        }
+      ]
+    }
   },
   "contactForm": {
     "title": "Bestill gratis nettsidesjekk",

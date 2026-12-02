@@ -58,41 +58,11 @@ export const ThemedP = ({
   );
 };
 
-export const CTOThemedP = ({ children, className }: ThemedTextProps) => {
-  return (
-    <p
-      className={`text-light-snow
-         dark:text-dark-ice ${className}`}>
-      {children}
-    </p>
-  );
-};
-
-export const ShrinkingThemedP = ({ children, className }: ThemedTextProps) => {
-  return (
-    <p
-      className={`text-light-obsidian md:text-base text-p0 leading-p0
-         dark:text-dark-ice ${className}`}>
-      {children}
-    </p>
-  );
-};
-
 export const ThemedPLarge = ({ children, className }: ThemedTextProps) => {
   return (
     <p
       className={`text-light-obsidian md:text-h5 md:leading-h5 text-p leading-p
          dark:text-dark-ice ${className}`}>
-      {children}
-    </p>
-  );
-};
-
-export const ThemedSmall = ({ children, className }: ThemedTextProps) => {
-  return (
-    <p
-      className={`text-light-obsidian  dark:text-dark-ice
-      text-p0 leading-p0 ${className}`}>
       {children}
     </p>
   );
@@ -107,20 +77,6 @@ export const ThemedH4 = ({
     <Tag
       className={`text-light-obsidian
      dark:text-dark-ice md:text-xl text-lg ${className}`}>
-      {children}
-    </Tag>
-  );
-};
-
-export const ThemedH5 = ({
-  children,
-  className,
-  as: Tag = "h5",
-}: ThemedTextProps) => {
-  return (
-    <Tag
-      className={`text-light-obsidian
-     dark:text-dark-ice md:text-lg text-md ${className}`}>
       {children}
     </Tag>
   );

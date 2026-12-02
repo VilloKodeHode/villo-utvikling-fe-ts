@@ -7,6 +7,7 @@ const productionHost = [
   { type: "host", value: "(?:www\\.)?villoutvikling\\.(?:no|com)" },
 ];
 const norwegianHost = [{ type: "host", value: "(?:www\\.)?villoutvikling\\.no" }];
+const englishHost = [{ type: "host", value: "(?:www\\.)?villoutvikling\\.com" }];
 
 // The .no site used English URLs before. Mirrors the pathnames and
 // serviceSlugs in i18n/routing.ts.
@@ -47,6 +48,13 @@ const nextConfig = {
         destination,
         permanent: true,
       })),
+      // The English social media page had an untidy URL before
+      {
+        source: "/services/sosialmedia_integration",
+        has: englishHost,
+        destination: "/services/social-media",
+        permanent: true,
+      },
     ];
   },
 };
