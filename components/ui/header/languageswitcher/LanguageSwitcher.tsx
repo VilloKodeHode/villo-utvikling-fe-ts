@@ -11,9 +11,9 @@ import {
   serviceFromSlug,
   serviceSlugs,
   siteUrls,
-  usePathname,
   type Locale,
 } from "@i18n/routing";
+import { useInternalPathname } from "@i18n/useInternalPathname";
 
 // Link to the same page in the other language. The languages live on
 // different domains and have translated URLs (and service slugs), so this
@@ -53,17 +53,8 @@ const otherLanguageHref = (
 export default function LanguageSwitcher({ className = "" }) {
   const t = useTranslations("ui");
   const params = useParams();
-  // The internal pathname, e.g. "/services/[service]" on /tjenester/seo.
-  // usePathname() can't resolve dynamic routes while pages are prerendered,
-  // so those are recognized from their params instead.
-  const currentPathname = usePathname();
-  const pathname = params.service
-    ? "/services/[service]"
-    : params.slug
-      ? "/portfolio/[slug]"
-      : params.landing
-        ? "/[landing]"
-        : currentPathname;
+  // The internal pathname, e.g. "/services/[service]" on /tjenester/seo
+  const pathname = useInternalPathname();
   const currentLocale = useLocale() as Locale;
 
   return (

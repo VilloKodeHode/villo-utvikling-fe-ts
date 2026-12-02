@@ -1,6 +1,7 @@
 "use client";
 
-import { Link, usePathname, type StaticPathname } from "@i18n/routing";
+import { Link, type StaticPathname } from "@i18n/routing";
+import { useInternalPathname } from "@i18n/useInternalPathname";
 
 interface NavItemProps {
   text: string;
@@ -18,7 +19,7 @@ const NavItem = ({
   textSize,
 }: NavItemProps) => {
   // The internal pathname, e.g. "/services/[service]" on /tjenester/seo
-  const pathname = usePathname();
+  const pathname = useInternalPathname();
   const isActive = href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (

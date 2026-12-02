@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Link, usePathname } from "@i18n/routing";
+import { Link } from "@i18n/routing";
+import { useInternalPathname } from "@i18n/useInternalPathname";
 import { CTAButton } from "@components/atoms/Buttons";
 
 // "Book a free website check" bar at the bottom on phones. It shows up once
@@ -10,7 +11,7 @@ import { CTAButton } from "@components/atoms/Buttons";
 // contact page itself.
 export function StickyCta() {
   const t = useTranslations("ui");
-  const pathname = usePathname();
+  const pathname = useInternalPathname();
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
