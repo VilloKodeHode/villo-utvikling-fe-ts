@@ -1,30 +1,14 @@
 "use client";
 
 import { Canvas } from "@react-three/fiber";
-import dynamic from "next/dynamic";
 import { Suspense } from "react";
-// import { Nebula } from "./components/Nebula";
-// import { ArrowDownConstellation } from "./components/ArrowDownConstellation";
-// import { Starfield } from "./components/StarField";
+import { Nebula } from "./components/Nebula";
+import { ArrowDownConstellation } from "./components/ArrowDownConstellation";
+import { Starfield } from "./components/StarField";
 
-const ArrowDownConstellation = dynamic(
-  () =>
-    import("./components/ArrowDownConstellation").then(
-      (mod) => mod.ArrowDownConstellation
-    ),
-  { ssr: false }
-);
-
-const Starfield = dynamic(
-  () => import("./components/StarField").then((mod) => mod.Starfield),
-  { ssr: false }
-);
-
-const Nebula = dynamic(
-  () => import("./components/Nebula").then((mod) => mod.Nebula),
-  { ssr: false }
-);
-
+// Loaded in the browser only, through DeferredCosmos (Dynamic3DExports).
+// Don't use next/dynamic inside the Canvas: React Three Fiber renders it
+// with its own renderer, which crashes on Next's client-only bailout.
 export const TheCosmos = () => {
   return (
     <div className="fixed top-0 left-0 -z-10 w-full h-full pointer-events-none animate-cosmos-appear">

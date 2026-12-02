@@ -17,7 +17,6 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "baseUrl": ".",
     "plugins": [
       {
         "name": "next"
@@ -25,28 +24,28 @@
     ],
     "paths": {
       "@components/*": [
-        "components/*"
+        "./components/*"
       ],
       "@lib/*": [
-        "lib/*"
+        "./lib/*"
       ],
       "@app-types/*": [
-        "types/*"
+        "./types/*"
       ],
       "@utils/*": [
-        "utils/*"
+        "./utils/*"
       ],
       "@hooks/*": [
-        "hooks/*"
+        "./hooks/*"
       ],
       "@contexts/*": [
-        "contexts/*"
+        "./contexts/*"
       ],
       "@data/*": [
-        "data/*"
+        "./data/*"
       ],
       "@i18n/*": [
-        "i18n/*"
+        "./i18n/*"
       ]
     },
     "target": "ES2017"

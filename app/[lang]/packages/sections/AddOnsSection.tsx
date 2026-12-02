@@ -1,5 +1,5 @@
 import { ThemedH2, ThemedPLarge } from "@components/atoms/ThemedText";
-import { ServiceCard } from "app/[lang]/services/sections/ServicePageContent";
+import { ServiceCard } from "../../services/sections/ServicePageContent";
 import type { DictionaryContent } from "@app-types/PageProps";
 
 // The existing service pages, offered as add-ons to the packages.
