@@ -139,15 +139,19 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           </div>
         </section>
 
-        <div className="grid gap-6 md:grid-cols-2">
-          <section className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
-            <ThemedH3
-              as="h2"
-              className="font-bold">
-              {content.problemTitle}
-            </ThemedH3>
-            <ThemedP>{item.problem}</ThemedP>
-          </section>
+        {/* The challenge, result and quote are left out until they are written */}
+        <div
+          className={`grid gap-6 ${item.problem ? "md:grid-cols-2" : ""}`}>
+          {item.problem && (
+            <section className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
+              <ThemedH3
+                as="h2"
+                className="font-bold">
+                {content.problemTitle}
+              </ThemedH3>
+              <ThemedP>{item.problem}</ThemedP>
+            </section>
+          )}
           <section className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
             <ThemedH3
               as="h2"
@@ -176,16 +180,18 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           </ul>
         </section>
 
-        <section className="grid gap-3">
-          <ThemedH3
-            as="h2"
-            className="font-bold">
-            {content.resultTitle}
-          </ThemedH3>
-          <ThemedPLarge className="max-w-3xl">{item.result}</ThemedPLarge>
-        </section>
+        {item.result && (
+          <section className="grid gap-3">
+            <ThemedH3
+              as="h2"
+              className="font-bold">
+              {content.resultTitle}
+            </ThemedH3>
+            <ThemedPLarge className="max-w-3xl">{item.result}</ThemedPLarge>
+          </section>
+        )}
 
-        {item.testimonial && (
+        {item.testimonial?.quote && (
           <section className="grid gap-4">
             <ThemedH3
               as="h2"

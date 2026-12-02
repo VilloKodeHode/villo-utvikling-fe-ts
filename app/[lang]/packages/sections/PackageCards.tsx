@@ -37,6 +37,15 @@ export const PackageCards = ({ packages }: { packages: DictionaryContent }) => {
                   <dd className="font-bold text-right">{item.priceMonthly}</dd>
                 </div>
               )}
+              {/* The alternative: a higher one-time price with no monthly plan */}
+              {item.priceOneTimeOnly && (
+                <div className="flex justify-between gap-4 text-sm">
+                  <dt>{packages.priceOneTimeOnlyLabel}</dt>
+                  <dd className="text-right whitespace-nowrap">
+                    {item.priceOneTimeOnly}
+                  </dd>
+                </div>
+              )}
               {item.deliveryTime && (
                 <div className="flex justify-between gap-4">
                   <dt>{packages.deliveryTimeLabel}</dt>

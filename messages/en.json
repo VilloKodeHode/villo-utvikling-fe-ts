@@ -2,7 +2,7 @@
   "metadata": {
     "home": {
       "title": "Villo Utvikling – websites for local businesses in Vestfold and Telemark",
-      "description": "Websites for tradespeople, service businesses and clubs in Vestfold and Telemark. Fixed price, ready in about two weeks. Book a free website check."
+      "description": "Websites for tradespeople, service businesses and clubs in Vestfold and Telemark. Fixed price, ready in 2–4 weeks. Book a free website check."
     },
     "about": {
       "title": "About Joakim Villo, web developer",
@@ -89,11 +89,11 @@
   "home": {
     "hero": {
       "kicker": "For tradespeople, service businesses and clubs",
-      "title": "Websites for local businesses in Vestfold and Telemark – ready in 2 weeks, fixed price",
+      "title": "Websites for local businesses in Vestfold and Telemark – ready in 2–4 weeks, fixed price",
       "subtitle": "I build fast, mobile-friendly websites that make it easy for customers to find you and get in touch. You talk directly to the developer, and I take care of hosting and updates afterwards.",
       "highlights": [
         "Fixed price, agreed before we start",
-        "Ready in about 2 weeks",
+        "Ready in 2–4 weeks",
         "Local developer in Stokke"
       ],
       "primaryCta": "Book a free website check",
@@ -130,11 +130,11 @@
     "caseStudy": {
       "label": "Case study",
       "title": "Bavakt AS: new website and service form for a pool service company",
-      "text": "Bavakt AS provides pool services. I built a new website and a service form where customers can send requests with photos attached.",
+      "text": "Bavakt AS provides pool services. I built a new website and a service form where customers can book a service.",
       "points": [
         "Website built with Next.js and Sanity as the CMS",
-        "Service form with photo uploads",
-        "TODO(Joakim): results for Bavakt, e.g. more or better requests"
+        "Service form where the customer describes what the request is about",
+        "Mobile-friendly"
       ],
       "cta": "Read the full case study",
       "slug": "bavakt",
@@ -153,8 +153,8 @@
           "text": "You get an offer with a fixed price and a clear plan. No surprises."
         },
         {
-          "title": "Ready in about 2 weeks",
-          "text": "I build the website, and you see it along the way and can give feedback."
+          "title": "Ready in 2–4 weeks",
+          "text": "I build the website once I have your text and images, and you see it along the way and can give feedback."
         },
         {
           "title": "Hosting and maintenance",
@@ -174,19 +174,23 @@
       "items": [
         {
           "question": "How much does a website cost?",
-          "answer": "You always get a fixed price before we start, so you know exactly what it costs. See the packages for what's included. TODO(Joakim): add the price level when the package prices are decided."
+          "answer": "Start costs NOK 7,900 and Business NOK 17,900, plus NOK 390 a month for hosting and maintenance. The price is fixed, so you know exactly what it costs before we start."
         },
         {
           "question": "How long does it take?",
-          "answer": "A website is normally ready in about two weeks. You get a clear timeline together with the offer."
+          "answer": "A website is normally ready 2–4 weeks after I get your text and images. You get a clear timeline together with the offer."
         },
         {
           "question": "Who owns the website?",
-          "answer": "TODO(Joakim): explain who owns the website, the domain and the content."
+          "answer": "You do. The domain is registered in your name, and the text, images and website are yours once it's paid for. If you stop the hosting and maintenance, you take everything with you."
+        },
+        {
+          "question": "Can I pay everything up front?",
+          "answer": "Yes. You then pay a higher one-time price, NOK 10,900 for Start and NOK 21,900 for Business, and no monthly price. I set up the website on an account in your name, and you take care of hosting and updates yourself. We agree on a price for changes after delivery each time."
         },
         {
           "question": "What does maintenance include?",
-          "answer": "The Maintenance package covers hosting, updates, small content changes and monitoring that your website is up. You pay a fixed monthly price."
+          "answer": "Maintenance costs NOK 390 a month and is included in Start and Business. It covers hosting, updates, monitoring that your website is up, and up to 30 minutes of small changes a month. I make the changes in batches, not necessarily the same day."
         },
         {
           "question": "Can I update the content myself?",
@@ -203,13 +207,13 @@
   "packages": {
     "priceOneTimeLabel": "One-time price",
     "priceMonthlyLabel": "Per month",
+    "priceOneTimeOnlyLabel": "No hosting plan, one-time price only",
     "deliveryTimeLabel": "Delivery time",
     "forWhoLabel": "Good for",
     "includedLabel": "Included",
     "items": [
       {
         "id": "start",
-        "_todo": "TODO(Joakim): confirm name, contents, delivery time and prices",
         "name": "Start",
         "description": "A simple, professional one-page website.",
         "forWho": "You want to be found online and make it easy for customers to get in touch.",
@@ -220,14 +224,14 @@
           "Basic SEO",
           "Google Business Profile setup"
         ],
-        "deliveryTime": "About 2 weeks",
-        "priceOneTime": "TODO(Joakim)",
-        "priceMonthly": "TODO(Joakim)",
+        "deliveryTime": "2–4 weeks",
+        "priceOneTime": "NOK 7,900",
+        "priceMonthly": "NOK 390",
+        "priceOneTimeOnly": "NOK 10,900",
         "cta": "Choose Start"
       },
       {
         "id": "bedrift",
-        "_todo": "TODO(Joakim): confirm name, contents, delivery time and prices",
         "name": "Business",
         "description": "A website with several pages and a request form.",
         "forWho": "Businesses that want to show several services and update the content themselves.",
@@ -235,28 +239,30 @@
           "Up to about 5 pages",
           "Request or booking form",
           "CMS, so you can edit the content yourself",
-          "SEO setup"
+          "SEO setup",
+          "Google Business Profile setup"
         ],
-        "deliveryTime": "About 2 weeks",
-        "priceOneTime": "TODO(Joakim)",
-        "priceMonthly": "TODO(Joakim)",
+        "deliveryTime": "2–4 weeks",
+        "priceOneTime": "NOK 17,900",
+        "priceMonthly": "NOK 390",
+        "priceOneTimeOnly": "NOK 21,900",
         "cta": "Choose Business"
       },
       {
         "id": "vedlikehold",
-        "_todo": "TODO(Joakim): confirm name, contents and price",
         "name": "Maintenance",
-        "description": "Hosting and maintenance, so your website always works.",
+        "description": "Hosting and maintenance, so your website always works. Included in the monthly price for Start and Business.",
         "forWho": "You'd rather not think about the technical side.",
         "included": [
           "Hosting",
           "Updates",
-          "Small content changes",
-          "Uptime monitoring"
+          "Uptime monitoring",
+          "Up to 30 minutes of small changes a month"
         ],
         "deliveryTime": "",
         "priceOneTime": "",
-        "priceMonthly": "TODO(Joakim)",
+        "priceMonthly": "NOK 390",
+        "priceOneTimeOnly": "",
         "cta": "Choose Maintenance"
       }
     ]
@@ -265,7 +271,6 @@
     "title": "Packages and prices",
     "description": "A fixed price, clear contents and no surprises. Choose the package that fits your business, or book a free website check if you're not sure.",
     "comparison": {
-      "_todo": "TODO(Joakim): confirm the contents of the table",
       "title": "Compare the packages",
       "caption": "What's included in the Start, Business and Maintenance packages",
       "featureColumn": "What you get",
@@ -310,7 +315,7 @@
           "feature": "Google Business Profile setup",
           "values": {
             "start": true,
-            "bedrift": "TODO(Joakim)",
+            "bedrift": true,
             "vedlikehold": false
           }
         },
@@ -325,17 +330,17 @@
         {
           "feature": "Hosting, updates and uptime monitoring",
           "values": {
-            "start": "TODO(Joakim)",
-            "bedrift": "TODO(Joakim)",
+            "start": true,
+            "bedrift": true,
             "vedlikehold": true
           }
         },
         {
           "feature": "Small content changes",
           "values": {
-            "start": "TODO(Joakim)",
-            "bedrift": "TODO(Joakim)",
-            "vedlikehold": true
+            "start": "Up to 30 min a month",
+            "bedrift": "Up to 30 min a month",
+            "vedlikehold": "Up to 30 min a month"
           }
         }
       ]
@@ -343,7 +348,14 @@
     "notIncluded": {
       "title": "What's not included",
       "items": [
-        "TODO(Joakim): list what's not included in the packages, e.g. domain, text and images, online store or logo"
+        "The domain, which is registered in your name and usually costs a few hundred kroner a year",
+        "Email on your own domain",
+        "Text and images, which you provide",
+        "Logo and visual identity",
+        "Online store and payments",
+        "The website in more than one language",
+        "Advertising",
+        "Moving a lot of content from an old website"
       ]
     },
     "addOns": {
@@ -956,7 +968,7 @@
     "testimonialTitle": "What the client says",
     "items": {
       "bavakt": {
-        "_todo": "TODO(Joakim): The plan says the service form has photo uploads, but the form on bavakt.no has no upload field (checked 1 December 2026). Confirm or remove the point here and on the home page (home.caseStudy.points). The challenge, result and quote are also missing.",
+        "_todo": "TODO(Joakim): The challenge, result and quote from Bavakt are missing. The sections are shown once the fields are filled in.",
         "metadata": {
           "title": "Bavakt AS: website and service form",
           "description": "How Villo Utvikling built a new website and a service request form for Bavakt AS, a pool service company in Sandefjord, Norway."
@@ -970,20 +982,19 @@
         "delivered": "Website and service form",
         "tech": "Next.js and Sanity",
         "url": "https://www.bavakt.no/",
-        "problem": "TODO(Joakim): What was Bavakt's challenge before the new website? E.g. whether they had no website, an outdated one, or got requests that lacked important information.",
+        "problem": "",
         "solution": "A website that shows the services clearly, and a service form that asks for what Bavakt needs to answer a request.",
         "built": [
           "Website with services, about us, a gallery, contact details and opening hours",
           "Service form where the customer picks what the request is about and describes the problem",
-          "TODO(Joakim): Photo uploads in the service form (not on bavakt.no yet)",
           "A hidden form field that helps against spam",
           "Sanity as the CMS, so Bavakt can update content such as the photo gallery themselves",
           "Mobile-friendly"
         ],
-        "result": "TODO(Joakim): Results for Bavakt, e.g. more or better requests.",
+        "result": "",
         "testimonial": {
-          "quote": "TODO(Joakim): Quote from Bavakt.",
-          "person": "TODO(Joakim): Name",
+          "quote": "",
+          "person": "",
           "personTitle": "Bavakt AS"
         },
         "screenshots": [
@@ -1312,7 +1323,7 @@
         "linkLabel": "Skien",
         "metadata": {
           "title": "Websites in Skien and Telemark",
-          "description": "Web developer for businesses in Skien and the rest of Telemark. Fast websites at a fixed price, built for mobile and ready in about 2 weeks."
+          "description": "Web developer for businesses in Skien and the rest of Telemark. Fast websites at a fixed price, built for mobile and ready in 2–4 weeks."
         },
         "hero": {
           "kicker": "For businesses in Skien and the rest of Telemark",
@@ -1331,7 +1342,7 @@
             {
               "title": "It takes a long time",
               "problem": "Big website projects can drag on for months.",
-              "solution": "A typical website is ready in about 2 weeks, and you see it along the way."
+              "solution": "A typical website is ready in 2–4 weeks, and you see it along the way."
             },
             {
               "title": "You don't know what you need",
@@ -1360,7 +1371,7 @@
     }
   },
   "privacy": {
-    "_todo": "TODO(Joakim): Review before publishing. This text is not legal advice. Consider whether to mention that Vercel, Resend and Google are US companies, and how the transfer is safeguarded.",
+    "_todo": "TODO(Joakim): Review before publishing. This text is not legal advice.",
     "title": "Privacy",
     "intro": "This page explains what information the website collects, what it is used for and what your rights are.",
     "updated": "Last updated 2 December 2026",
@@ -1373,7 +1384,7 @@
           "When you send the form, I receive your name, business, email address and message, and your phone number and website if you fill them in. The information is only used to reply to your request and, if relevant, to make you an offer.",
           "The form is sent as an email through the Resend service to my email account at Google (Gmail). You also get a confirmation email at the address you enter.",
           "The legal basis is that you ask to be contacted (GDPR Article 6(1)(b)).",
-          "TODO(Joakim): How long you keep requests, e.g. \"Requests that don't lead to a project are deleted after 12 months.\""
+          "Requests that don't lead to a project are deleted after 12 months. If you become a client, I keep them for as long as we work together."
         ]
       },
       {
@@ -1393,6 +1404,12 @@
         "title": "Hosting",
         "paragraphs": [
           "The website is hosted by Vercel. As with any website, the server processes technical information, such as your IP address, when a page loads."
+        ]
+      },
+      {
+        "title": "Transfers to the US",
+        "paragraphs": [
+          "Vercel, Resend and Google are US companies, so your information may be transferred to the US. The transfer is safeguarded by the EU–US Data Privacy Framework and the EU standard contractual clauses."
         ]
       },
       {

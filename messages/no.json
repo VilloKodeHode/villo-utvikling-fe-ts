@@ -2,7 +2,7 @@
   "metadata": {
     "home": {
       "title": "Villo Utvikling – nettsider for lokale bedrifter i Vestfold og Telemark",
-      "description": "Nettsider for håndverkere, servicebedrifter og klubber i Vestfold og Telemark. Fast pris, ferdig på rundt to uker. Bestill en gratis nettsidesjekk."
+      "description": "Nettsider for håndverkere, servicebedrifter og klubber i Vestfold og Telemark. Fast pris, ferdig på 2–4 uker. Bestill en gratis nettsidesjekk."
     },
     "about": {
       "title": "Om Joakim Villo, webutvikler",
@@ -89,11 +89,11 @@
   "home": {
     "hero": {
       "kicker": "For håndverkere, servicebedrifter og klubber",
-      "title": "Nettsider for lokale bedrifter i Vestfold og Telemark – ferdig på 2 uker, fast pris",
+      "title": "Nettsider for lokale bedrifter i Vestfold og Telemark – ferdig på 2–4 uker, fast pris",
       "subtitle": "Jeg lager raske, mobilvennlige nettsider som gjør det enkelt for kundene å finne deg og ta kontakt. Du snakker direkte med utvikleren, og jeg tar meg av drift og oppdateringer etterpå.",
       "highlights": [
         "Fast pris, avtalt før vi starter",
-        "Ferdig på rundt 2 uker",
+        "Ferdig på 2–4 uker",
         "Lokal utvikler i Stokke"
       ],
       "primaryCta": "Bestill gratis nettsidesjekk",
@@ -130,11 +130,11 @@
     "caseStudy": {
       "label": "Kundecase",
       "title": "Bavakt AS: ny nettside og serviceskjema for bassengservice",
-      "text": "Bavakt AS driver bassengservice. Jeg laget en ny nettside og et serviceskjema der kundene kan sende inn forespørsler med bilder vedlagt.",
+      "text": "Bavakt AS driver bassengservice. Jeg laget en ny nettside og et serviceskjema der kundene kan bestille service.",
       "points": [
         "Nettside laget med Next.js og Sanity som CMS",
-        "Serviceskjema med opplasting av bilder",
-        "TODO(Joakim): resultat for Bavakt, f.eks. flere eller bedre forespørsler"
+        "Serviceskjema der kunden beskriver hva henvendelsen gjelder",
+        "Tilpasset mobil"
       ],
       "cta": "Les hele caset",
       "slug": "bavakt",
@@ -153,8 +153,8 @@
           "text": "Du får et tilbud med fast pris og en tydelig plan. Ingen overraskelser."
         },
         {
-          "title": "Ferdig på rundt 2 uker",
-          "text": "Jeg bygger nettsiden, og du ser den underveis og kan komme med innspill."
+          "title": "Ferdig på 2–4 uker",
+          "text": "Jeg bygger nettsiden når jeg har fått tekst og bilder, og du ser den underveis og kan komme med innspill."
         },
         {
           "title": "Drift og vedlikehold",
@@ -174,19 +174,23 @@
       "items": [
         {
           "question": "Hva koster en nettside?",
-          "answer": "Du får alltid en fast pris før vi starter, så du vet nøyaktig hva det koster. Se pakkene for hva som er inkludert. TODO(Joakim): legg inn prisnivå når pakkeprisene er bestemt."
+          "answer": "Start koster 7 900 kr og Bedrift 17 900 kr, pluss 390 kr i måneden for drift og vedlikehold. Prisen er fast, så du vet nøyaktig hva det koster før vi starter."
         },
         {
           "question": "Hvor lang tid tar det?",
-          "answer": "En nettside er normalt ferdig på rundt to uker. Du får en tydelig tidsplan sammen med tilbudet."
+          "answer": "En nettside er normalt ferdig 2–4 uker etter at jeg har fått tekst og bilder fra deg. Du får en tydelig tidsplan sammen med tilbudet."
         },
         {
           "question": "Hvem eier nettsiden?",
-          "answer": "TODO(Joakim): forklar hvem som eier nettsiden, domenet og innholdet."
+          "answer": "Du. Domenet registreres i ditt navn, og tekstene, bildene og nettsiden er dine når den er betalt. Slutter du med drift og vedlikehold, får du med deg alt."
+        },
+        {
+          "question": "Kan jeg betale alt på én gang?",
+          "answer": "Ja. Da betaler du en høyere engangspris, 10 900 kr for Start og 21 900 kr for Bedrift, og ingen månedspris. Jeg setter opp nettsiden på en konto i ditt navn, og du står selv for hosting og oppdateringer. Endringer etter levering avtaler vi pris på hver gang."
         },
         {
           "question": "Hva inngår i vedlikehold?",
-          "answer": "Vedlikehold-pakken dekker hosting, oppdateringer, små endringer i innholdet og overvåking av at nettsiden er oppe. Du betaler en fast pris per måned."
+          "answer": "Vedlikehold koster 390 kr i måneden og inngår i Start og Bedrift. Det dekker hosting, oppdateringer, overvåking av at nettsiden er oppe, og opptil 30 minutter med små endringer i måneden. Endringene gjør jeg samlet, ikke nødvendigvis samme dag."
         },
         {
           "question": "Kan jeg oppdatere innholdet selv?",
@@ -203,13 +207,13 @@
   "packages": {
     "priceOneTimeLabel": "Engangspris",
     "priceMonthlyLabel": "Per måned",
+    "priceOneTimeOnlyLabel": "Uten drift, kun engangspris",
     "deliveryTimeLabel": "Leveringstid",
     "forWhoLabel": "Passer for",
     "includedLabel": "Inkludert",
     "items": [
       {
         "id": "start",
-        "_todo": "TODO(Joakim): bekreft navn, innhold, leveringstid og priser",
         "name": "Start",
         "description": "En enkel og profesjonell nettside på én side.",
         "forWho": "Deg som vil bli funnet på nett og gjøre det enkelt for kunder å ta kontakt.",
@@ -220,14 +224,14 @@
           "Grunnleggende SEO",
           "Oppsett av Google-bedriftsprofil"
         ],
-        "deliveryTime": "Rundt 2 uker",
-        "priceOneTime": "TODO(Joakim)",
-        "priceMonthly": "TODO(Joakim)",
+        "deliveryTime": "2–4 uker",
+        "priceOneTime": "7 900 kr",
+        "priceMonthly": "390 kr",
+        "priceOneTimeOnly": "10 900 kr",
         "cta": "Velg Start"
       },
       {
         "id": "bedrift",
-        "_todo": "TODO(Joakim): bekreft navn, innhold, leveringstid og priser",
         "name": "Bedrift",
         "description": "En nettside med flere sider og skjema for forespørsler.",
         "forWho": "Bedrifter som vil vise frem flere tjenester og oppdatere innholdet selv.",
@@ -235,28 +239,30 @@
           "Opptil rundt 5 sider",
           "Skjema for forespørsler eller booking",
           "CMS, så du kan endre innholdet selv",
-          "SEO-oppsett"
+          "SEO-oppsett",
+          "Oppsett av Google-bedriftsprofil"
         ],
-        "deliveryTime": "Rundt 2 uker",
-        "priceOneTime": "TODO(Joakim)",
-        "priceMonthly": "TODO(Joakim)",
+        "deliveryTime": "2–4 uker",
+        "priceOneTime": "17 900 kr",
+        "priceMonthly": "390 kr",
+        "priceOneTimeOnly": "21 900 kr",
         "cta": "Velg Bedrift"
       },
       {
         "id": "vedlikehold",
-        "_todo": "TODO(Joakim): bekreft navn, innhold og pris",
         "name": "Vedlikehold",
-        "description": "Drift og vedlikehold, så nettsiden alltid fungerer.",
+        "description": "Drift og vedlikehold, så nettsiden alltid fungerer. Inngår i månedsprisen for Start og Bedrift.",
         "forWho": "Deg som vil slippe å tenke på teknikken.",
         "included": [
           "Hosting",
           "Oppdateringer",
-          "Små endringer i innholdet",
-          "Overvåking av oppetid"
+          "Overvåking av oppetid",
+          "Opptil 30 minutter med små endringer i måneden"
         ],
         "deliveryTime": "",
         "priceOneTime": "",
-        "priceMonthly": "TODO(Joakim)",
+        "priceMonthly": "390 kr",
+        "priceOneTimeOnly": "",
         "cta": "Velg Vedlikehold"
       }
     ]
@@ -265,7 +271,6 @@
     "title": "Pakker og priser",
     "description": "Fast pris, tydelig innhold og ingen overraskelser. Velg pakken som passer bedriften din, eller bestill en gratis nettsidesjekk hvis du er usikker.",
     "comparison": {
-      "_todo": "TODO(Joakim): bekreft innholdet i tabellen",
       "title": "Sammenlign pakkene",
       "caption": "Hva som er inkludert i pakkene Start, Bedrift og Vedlikehold",
       "featureColumn": "Hva du får",
@@ -310,7 +315,7 @@
           "feature": "Oppsett av Google-bedriftsprofil",
           "values": {
             "start": true,
-            "bedrift": "TODO(Joakim)",
+            "bedrift": true,
             "vedlikehold": false
           }
         },
@@ -325,17 +330,17 @@
         {
           "feature": "Hosting, oppdateringer og overvåking av oppetid",
           "values": {
-            "start": "TODO(Joakim)",
-            "bedrift": "TODO(Joakim)",
+            "start": true,
+            "bedrift": true,
             "vedlikehold": true
           }
         },
         {
           "feature": "Små endringer i innholdet",
           "values": {
-            "start": "TODO(Joakim)",
-            "bedrift": "TODO(Joakim)",
-            "vedlikehold": true
+            "start": "Opptil 30 min i måneden",
+            "bedrift": "Opptil 30 min i måneden",
+            "vedlikehold": "Opptil 30 min i måneden"
           }
         }
       ]
@@ -343,7 +348,14 @@
     "notIncluded": {
       "title": "Dette er ikke inkludert",
       "items": [
-        "TODO(Joakim): list opp hva som ikke er inkludert i pakkene, f.eks. domene, tekster og bilder, nettbutikk eller logo"
+        "Domenet, som registreres i ditt navn og vanligvis koster noen hundre kroner i året",
+        "E-post på eget domene",
+        "Tekster og bilder, som du leverer",
+        "Logo og grafisk profil",
+        "Nettbutikk og betaling",
+        "Nettsiden på flere språk",
+        "Annonsering",
+        "Flytting av mye innhold fra en gammel nettside"
       ]
     },
     "addOns": {
@@ -954,7 +966,7 @@
     "testimonialTitle": "Hva kunden sier",
     "items": {
       "bavakt": {
-        "_todo": "TODO(Joakim): Planen sier at serviceskjemaet har bildeopplasting, men skjemaet på bavakt.no har ikke noe opplastingsfelt (sjekket 1. desember 2026). Bekreft eller fjern punktet her og på forsiden (home.caseStudy.points). Utfordring, resultat og sitat mangler også.",
+        "_todo": "TODO(Joakim): Utfordring, resultat og sitat fra Bavakt mangler. Seksjonene vises først når feltene er fylt ut.",
         "metadata": {
           "title": "Bavakt AS: nettside og serviceskjema",
           "description": "Slik laget Villo Utvikling ny nettside og et serviceskjema for Bavakt AS, som driver bassengservice i Sandefjord."
@@ -968,20 +980,19 @@
         "delivered": "Nettside og serviceskjema",
         "tech": "Next.js og Sanity",
         "url": "https://www.bavakt.no/",
-        "problem": "TODO(Joakim): Hva var utfordringen til Bavakt før den nye nettsiden? F.eks. om de manglet nettside, hadde en utdatert side, eller fikk forespørsler som manglet viktig informasjon.",
+        "problem": "",
         "solution": "En nettside som viser tjenestene tydelig, og et serviceskjema som spør om det Bavakt trenger for å svare på en henvendelse.",
         "built": [
           "Nettside med tjenester, om oss, galleri, kontaktinformasjon og åpningstider",
           "Serviceskjema der kunden velger hva henvendelsen gjelder og beskriver problemet",
-          "TODO(Joakim): Opplasting av bilder i serviceskjemaet (ikke på bavakt.no ennå)",
           "Skjult felt i skjemaet som hjelper mot spam",
           "Sanity som CMS, så Bavakt kan oppdatere innhold som bildegalleriet selv",
           "Tilpasset mobil"
         ],
-        "result": "TODO(Joakim): Resultat for Bavakt, f.eks. flere eller bedre forespørsler.",
+        "result": "",
         "testimonial": {
-          "quote": "TODO(Joakim): Sitat fra Bavakt.",
-          "person": "TODO(Joakim): Navn",
+          "quote": "",
+          "person": "",
           "personTitle": "Bavakt AS"
         },
         "screenshots": [
@@ -1310,7 +1321,7 @@
         "linkLabel": "Skien",
         "metadata": {
           "title": "Nettsider i Skien og Telemark",
-          "description": "Webutvikler for bedrifter i Skien og resten av Telemark. Raske nettsider med fast pris, laget for mobil og ferdig på rundt 2 uker."
+          "description": "Webutvikler for bedrifter i Skien og resten av Telemark. Raske nettsider med fast pris, laget for mobil og ferdig på 2–4 uker."
         },
         "hero": {
           "kicker": "For bedrifter i Skien og resten av Telemark",
@@ -1329,7 +1340,7 @@
             {
               "title": "Det tar lang tid",
               "problem": "Store nettsideprosjekter kan dra ut i måneder.",
-              "solution": "En vanlig nettside er ferdig på rundt 2 uker, og du ser den underveis."
+              "solution": "En vanlig nettside er ferdig på 2–4 uker, og du ser den underveis."
             },
             {
               "title": "Du vet ikke hva du trenger",
@@ -1358,7 +1369,7 @@
     }
   },
   "privacy": {
-    "_todo": "TODO(Joakim): Les gjennom før publisering. Teksten er ikke juridisk rådgivning. Vurder om du vil nevne at Vercel, Resend og Google er amerikanske selskaper, og hvordan overføringen er sikret.",
+    "_todo": "TODO(Joakim): Les gjennom før publisering. Teksten er ikke juridisk rådgivning.",
     "title": "Personvern",
     "intro": "Her står det hvilke opplysninger nettsiden samler inn, hva de brukes til, og hvilke rettigheter du har.",
     "updated": "Sist oppdatert 2. desember 2026",
@@ -1371,7 +1382,7 @@
           "Når du sender skjemaet, får jeg navnet ditt, bedriften, e-postadressen og meldingen din, og telefonnummer og nettside hvis du fyller dem ut. Opplysningene brukes bare til å svare på henvendelsen og eventuelt lage et tilbud.",
           "Skjemaet sendes som e-post gjennom tjenesten Resend til e-postkontoen min hos Google (Gmail). Du får også en bekreftelse på e-post til adressen du oppgir.",
           "Grunnlaget for behandlingen er at du selv ber om å bli kontaktet (personvernforordningen artikkel 6 nr. 1 bokstav b).",
-          "TODO(Joakim): Hvor lenge du tar vare på henvendelsene, f.eks. «Henvendelser som ikke fører til et oppdrag, sletter jeg etter 12 måneder.»"
+          "Henvendelser som ikke fører til et oppdrag, sletter jeg etter 12 måneder. Blir du kunde, tar jeg vare på dem så lenge vi samarbeider."
         ]
       },
       {
@@ -1391,6 +1402,12 @@
         "title": "Drift av nettsiden",
         "paragraphs": [
           "Nettsiden driftes hos Vercel. Som for alle nettsider behandler serveren tekniske opplysninger, som IP-adresse, når en side lastes."
+        ]
+      },
+      {
+        "title": "Overføring til USA",
+        "paragraphs": [
+          "Vercel, Resend og Google er amerikanske selskaper, så opplysningene kan bli overført til USA. Overføringen er sikret gjennom EU–US Data Privacy Framework og EUs standardavtaler (standard contractual clauses)."
         ]
       },
       {

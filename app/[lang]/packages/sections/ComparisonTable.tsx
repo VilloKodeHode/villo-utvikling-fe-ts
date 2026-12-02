@@ -50,6 +50,10 @@ export const ComparisonTable = ({
     { feature: packages.deliveryTimeLabel, values: valuesFor("deliveryTime") },
     { feature: packages.priceOneTimeLabel, values: valuesFor("priceOneTime") },
     { feature: packages.priceMonthlyLabel, values: valuesFor("priceMonthly") },
+    {
+      feature: packages.priceOneTimeOnlyLabel,
+      values: valuesFor("priceOneTimeOnly"),
+    },
   ];
 
   return (
