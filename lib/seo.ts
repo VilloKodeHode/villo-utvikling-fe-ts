@@ -42,6 +42,7 @@ const staticPages: Pathname[] = [
   "/portfolio",
   "/about",
   "/contact",
+  "/privacy",
 ];
 
 export const sitePages: LocalizedPaths[] = [

@@ -45,6 +45,10 @@
     "contact": {
       "title": "Book a free website check",
       "description": "Book a free website check. I'll look at your business website and give you concrete suggestions for improvements. For businesses in Vestfold and Telemark, Norway."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "description": "What information Villo Utvikling collects on this website, what it is used for and what your rights are."
     }
   },
   "business": {
@@ -1355,10 +1359,56 @@
       }
     }
   },
+  "privacy": {
+    "_todo": "TODO(Joakim): Review before publishing. This text is not legal advice. Consider whether to mention that Vercel, Resend and Google are US companies, and how the transfer is safeguarded.",
+    "title": "Privacy",
+    "intro": "This page explains what information the website collects, what it is used for and what your rights are.",
+    "updated": "Last updated 2 December 2026",
+    "controllerTitle": "Who is responsible",
+    "controllerText": "Villo Utvikling, run by Joakim Villo, is responsible for the information collected on this website. You can reach me at",
+    "sections": [
+      {
+        "title": "The contact form",
+        "paragraphs": [
+          "When you send the form, I receive your name, business, email address and message, and your phone number and website if you fill them in. The information is only used to reply to your request and, if relevant, to make you an offer.",
+          "The form is sent as an email through the Resend service to my email account at Google (Gmail). You also get a confirmation email at the address you enter.",
+          "The legal basis is that you ask to be contacted (GDPR Article 6(1)(b)).",
+          "TODO(Joakim): How long you keep requests, e.g. \"Requests that don't lead to a project are deleted after 12 months.\""
+        ]
+      },
+      {
+        "title": "Visitor statistics",
+        "paragraphs": [
+          "I use Vercel Web Analytics to see how many people visit the website, which pages they view, and how many book a website check or choose a package. It doesn't use cookies, doesn't store anything in your browser and doesn't show who you are.",
+          "Vercel Speed Insights measures how fast the pages load, also without cookies."
+        ]
+      },
+      {
+        "title": "Cookies and browser storage",
+        "paragraphs": [
+          "This website doesn't use cookies. If you switch between the light and dark theme, your choice is saved in your browser (localStorage) so it's remembered next time. It isn't sent anywhere, and you can delete it by clearing your browser data for the website."
+        ]
+      },
+      {
+        "title": "Hosting",
+        "paragraphs": [
+          "The website is hosted by Vercel. As with any website, the server processes technical information, such as your IP address, when a page loads."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "paragraphs": [
+          "You can ask to see, correct or delete the information I have about you. Send me an email and I'll reply as soon as I can.",
+          "If you believe your information is being handled in breach of the rules, you can complain to the Norwegian Data Protection Authority (Datatilsynet)."
+        ]
+      }
+    ]
+  },
   "footer": {
     "emailLabel": "Email",
     "phoneLabel": "Phone",
-    "addressLabel": "Address"
+    "addressLabel": "Address",
+    "privacyLink": "Privacy"
   },
   "companyInfo": {
     "title": "Norwegian web developer",
@@ -1466,14 +1516,6 @@
       }
     ]
   },
-  "cookie": {
-    "title": "Cookies",
-    "why": "This website uses cookies to improve your experience.",
-    "disclaimer": "We do not store information that can identify you as a person. Cookies are stored for 1 year.",
-    "accept": "Accept",
-    "decline": "Decline",
-    "toggleLabel": "Cookie information"
-  },
   "contactForm": {
     "title": "Book a free website check",
     "description": "Tell me a little about your business and the website you have today. I'll look at it and give you concrete suggestions for what could be better. It's free, with no obligation.",
@@ -1502,6 +1544,8 @@
     "messageLabel": "What do you need help with?",
     "messagePlaceholder": "E.g. a new website, more enquiries from customers or better visibility on Google.",
     "honeypotLabel": "Leave this field empty",
+    "privacyNote": "The information you send is only used to reply to your request. Read more in the",
+    "privacyLink": "privacy policy",
     "submitButton": "Book a free website check",
     "sendingButton": "Sending...",
     "errorMessage": "Something went wrong, and your message was not sent. Please try again, or email me directly at",

@@ -30,6 +30,8 @@ export function StickyCta() {
       }`}>
       <Link
         href="/contact"
+        data-track="CTA click"
+        data-track-location="sticky_mobile"
         className="block rounded-full">
         <CTAButton className="w-full">{t("stickyCta")}</CTAButton>
       </Link>

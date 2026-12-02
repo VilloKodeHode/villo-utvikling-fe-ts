@@ -20,6 +20,8 @@ export const HeroSection = ({ content }: ComponentProps) => {
         <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
           <Link
             href="/contact"
+            data-track="CTA click"
+            data-track-location="hero"
             className="rounded-full">
             <CTAButton>{content?.primaryCta}</CTAButton>
           </Link>

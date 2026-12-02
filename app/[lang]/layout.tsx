@@ -3,7 +3,6 @@ import { Figtree, Noto_Color_Emoji } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import "../globals.css";
-import CookiePopup from "@components/ui/cookies/CookiePopup";
 import { AppUserProvider } from "@contexts/UserContext";
 import { NavBar } from "@components/ui/navigation/navbar/NavBar";
 import { Header } from "@components/ui/header/Header";
@@ -11,6 +10,7 @@ import Footer from "@components/ui/footer/Footer";
 import { FloatingUtilsBar } from "@components/ui/header/floatingUtilBar/FloatingUtilBar";
 import { ScrollToTopButton } from "@components/atoms/ScrollToTopButton";
 import { StickyCta } from "@components/ui/stickycta/StickyCta";
+import { ClickTracker } from "@components/analytics/ClickTracker";
 import type { PageProps, RootProps } from "@app-types/PageProps";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -101,11 +101,11 @@ export default async function RootLayout({ children, params }: RootProps) {
               lang={lang as any}
             />
             <StickyCta />
-            <CookiePopup content={dictionary.cookie} />
             <ScrollToTopButton />
           </AppUserProvider>
           <SpeedInsights />
           <Analytics />
+          <ClickTracker />
         </NextIntlClientProvider>
       </body>
     </html>

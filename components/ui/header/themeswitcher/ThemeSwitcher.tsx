@@ -3,7 +3,6 @@
 import { useTheme } from "next-themes";
 import { useState, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
-import { getCookie, setCookie } from "cookies-next";
 
 const subscribe = () => () => {};
 
@@ -19,23 +18,11 @@ export const ThemeSwitch = () => {
     () => false
   );
 
+  // next-themes saves the choice in localStorage ("theme"), so it is kept
+  // on the next visit. Nothing is saved until the visitor clicks the button.
   const toggleTheme = () => {
     setRunAnimation(true);
-    if (resolvedTheme === "light") {
-      setTheme("dark");
-      if (getCookie("acceptedCookies")) {
-        setCookie("theme", "dark", {
-          maxAge: 365 * 24 * 60 * 60, // Cookie expiration in seconds (1 year)expiration in seconds (30 days)
-        });
-      }
-    } else {
-      setTheme("light");
-      if (getCookie("acceptedCookies")) {
-        setCookie("theme", "light", {
-          maxAge: 365 * 24 * 60 * 60, // Cookie expiration in seconds (1 year) expiration in seconds (30 days)
-        });
-      }
-    }
+    setTheme(resolvedTheme === "light" ? "dark" : "light");
   };
 
   if (!hasMounted) {

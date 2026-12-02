@@ -95,7 +95,14 @@ export default function Footer({
           className={`flex items-center text-center
             text-light-ash dark:text-white
           `}>
-          <p className="text-h4">{`© ${year} ${business.name}`}</p>
+          <div className="grid gap-2">
+            <p className="text-h4">{`© ${year} ${business.name}`}</p>
+            <Link
+              href="/privacy"
+              className={`text-light-charcoal dark:text-dark-frost ${linkStyle}`}>
+              {content.privacyLink}
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

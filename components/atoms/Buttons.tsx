@@ -41,17 +41,6 @@ export function SendCTA({
   );
 }
 
-export function CookieButton({ children, onClick, className }: ButtonProps) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`glass-morphism-button button-style ${className}`}>
-      <>{children}</>
-    </button>
-  );
-}
-
 // Link styles. These are spans, because they are always placed inside
 // a link, and a button inside a link is invalid HTML.
 

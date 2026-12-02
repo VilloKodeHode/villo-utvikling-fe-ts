@@ -70,6 +70,8 @@ export const PackageCards = ({ packages }: { packages: DictionaryContent }) => {
 
             <Link
               href={{ pathname: "/contact", query: { pakke: item.id } }}
+              data-track="Package selected"
+              data-track-package={item.id}
               className="mt-auto rounded-full w-fit">
               <CTAButton>{item.cta}</CTAButton>
             </Link>

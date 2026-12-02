@@ -64,6 +64,8 @@ export default async function ContactPage({ params }: PageProps) {
             {content.emailAlternative}{" "}
             <a
               href={`mailto:${email}`}
+              data-track="Email click"
+              data-track-location="contact_page"
               className="font-bold underline underline-offset-4 hover:no-underline text-light-violet dark:text-dark-lavender">
               {email}
             </a>

@@ -11,6 +11,8 @@ export const FinalCtaSection = ({ content }: ComponentProps) => {
         <ThemedPLarge className="max-w-2xl">{content?.text}</ThemedPLarge>
         <Link
           href="/contact"
+          data-track="CTA click"
+          data-track-location="final_cta"
           className="rounded-full">
           <CTAButton>{content?.cta}</CTAButton>
         </Link>

@@ -51,6 +51,9 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: "no",
 
+  // Each domain has one language, so no language cookie is needed
+  localeCookie: false,
+
   // Norwegian URLs on .no and English URLs on .com. The keys are the folder
   // names in app/[lang], and are what <Link href> uses. The old English URLs
   // on .no are redirected in next.config.mjs.
@@ -66,6 +69,7 @@ export const routing = defineRouting({
     "/portfolio": { no: "/portefolje", en: "/portfolio" },
     "/portfolio/[slug]": { no: "/portefolje/[slug]", en: "/portfolio/[slug]" },
     "/contact": { no: "/kontakt", en: "/contact" },
+    "/privacy": { no: "/personvern", en: "/privacy" },
     // The slug is translated, see landingSlugs
     "/[landing]": "/[landing]",
   },

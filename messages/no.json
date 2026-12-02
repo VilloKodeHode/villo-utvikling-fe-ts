@@ -45,6 +45,10 @@
     "contact": {
       "title": "Bestill gratis nettsidesjekk",
       "description": "Bestill en gratis nettsidesjekk. Jeg ser på nettsiden til bedriften din og gir konkrete forslag til forbedringer. For bedrifter i Vestfold og Telemark."
+    },
+    "privacy": {
+      "title": "Personvern",
+      "description": "Hvilke opplysninger Villo Utvikling samler inn på nettsiden, hva de brukes til, og hvilke rettigheter du har."
     }
   },
   "business": {
@@ -1353,10 +1357,56 @@
       }
     }
   },
+  "privacy": {
+    "_todo": "TODO(Joakim): Les gjennom før publisering. Teksten er ikke juridisk rådgivning. Vurder om du vil nevne at Vercel, Resend og Google er amerikanske selskaper, og hvordan overføringen er sikret.",
+    "title": "Personvern",
+    "intro": "Her står det hvilke opplysninger nettsiden samler inn, hva de brukes til, og hvilke rettigheter du har.",
+    "updated": "Sist oppdatert 2. desember 2026",
+    "controllerTitle": "Hvem er ansvarlig",
+    "controllerText": "Villo Utvikling ved Joakim Villo er ansvarlig for opplysningene som samles inn på nettsiden. Du når meg på",
+    "sections": [
+      {
+        "title": "Kontaktskjemaet",
+        "paragraphs": [
+          "Når du sender skjemaet, får jeg navnet ditt, bedriften, e-postadressen og meldingen din, og telefonnummer og nettside hvis du fyller dem ut. Opplysningene brukes bare til å svare på henvendelsen og eventuelt lage et tilbud.",
+          "Skjemaet sendes som e-post gjennom tjenesten Resend til e-postkontoen min hos Google (Gmail). Du får også en bekreftelse på e-post til adressen du oppgir.",
+          "Grunnlaget for behandlingen er at du selv ber om å bli kontaktet (personvernforordningen artikkel 6 nr. 1 bokstav b).",
+          "TODO(Joakim): Hvor lenge du tar vare på henvendelsene, f.eks. «Henvendelser som ikke fører til et oppdrag, sletter jeg etter 12 måneder.»"
+        ]
+      },
+      {
+        "title": "Besøksstatistikk",
+        "paragraphs": [
+          "Jeg bruker Vercel Web Analytics for å se hvor mange som besøker nettsiden, hvilke sider de ser på, og hvor mange som bestiller nettsidesjekk eller velger en pakke. Statistikken bruker ikke cookies, lagrer ingenting i nettleseren din og viser ikke hvem du er.",
+          "Vercel Speed Insights måler hvor raskt sidene laster, også uten cookies."
+        ]
+      },
+      {
+        "title": "Cookies og lagring i nettleseren",
+        "paragraphs": [
+          "Nettsiden bruker ikke cookies. Hvis du bytter mellom lyst og mørkt tema, lagres valget i nettleseren din (localStorage), så det huskes neste gang. Det sendes ikke noe sted, og du kan slette det ved å tømme nettleserdataene for nettsiden."
+        ]
+      },
+      {
+        "title": "Drift av nettsiden",
+        "paragraphs": [
+          "Nettsiden driftes hos Vercel. Som for alle nettsider behandler serveren tekniske opplysninger, som IP-adresse, når en side lastes."
+        ]
+      },
+      {
+        "title": "Rettighetene dine",
+        "paragraphs": [
+          "Du kan be om innsyn i, retting av eller sletting av opplysningene jeg har om deg. Send meg en e-post, så svarer jeg så snart jeg kan.",
+          "Mener du at opplysningene dine behandles i strid med regelverket, kan du klage til Datatilsynet."
+        ]
+      }
+    ]
+  },
   "footer": {
     "emailLabel": "E-post",
     "phoneLabel": "Telefon",
-    "addressLabel": "Adresse"
+    "addressLabel": "Adresse",
+    "privacyLink": "Personvern"
   },
   "companyInfo": {
     "title": "Norsk webutvikler",
@@ -1464,14 +1514,6 @@
       }
     ]
   },
-  "cookie": {
-    "title": "Cookies",
-    "why": "Denne nettsiden bruker cookies for å forbedre brukeropplevelsen din.",
-    "disclaimer": "Vi lagrer ikke informasjon som kan identifisere deg som person. Cookies blir lagret i 1 år.",
-    "accept": "Godta",
-    "decline": "Avslå",
-    "toggleLabel": "Informasjon om cookies"
-  },
   "contactForm": {
     "title": "Bestill gratis nettsidesjekk",
     "description": "Fortell meg litt om bedriften din og nettsiden du har i dag. Jeg ser på den og gir deg konkrete forslag til hva som kan bli bedre. Det er gratis og helt uforpliktende.",
@@ -1500,6 +1542,8 @@
     "messageLabel": "Hva trenger du hjelp med?",
     "messagePlaceholder": "F.eks. ny nettside, flere henvendelser fra kunder eller bedre synlighet på Google.",
     "honeypotLabel": "Ikke fyll ut dette feltet",
+    "privacyNote": "Opplysningene du sender, brukes bare til å svare på henvendelsen. Les mer i",
+    "privacyLink": "personvernerklæringen",
     "submitButton": "Bestill gratis nettsidesjekk",
     "sendingButton": "Sender...",
     "errorMessage": "Noe gikk galt, og meldingen ble ikke sendt. Prøv igjen, eller send meg en e-post direkte til",

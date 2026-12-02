@@ -84,8 +84,6 @@
   --animate-rotate-right-logo: rotateRight ease-in-out 15s alternate infinite;
   --animate-tools-slide-in: toolsSlideIn 0.5s ease-in-out forwards;
   --animate-tools-slide-out: toolsSlideOut 0.5s ease-in-out forwards;
-  --animate-cookies-slide-out: cookiesSlideOut 0.5s ease-in-out forwards;
-  --animate-cookies-slide-in: cookiesSlideIn 0.5s ease-in-out forwards;
   --animate-theme-switch-slide-in: themeInAnimation 0.5s ease-in-out forwards;
   --animate-theme-switch-slide-out: themeOutAnimation 0.5s ease-in-out forwards;
   --animate-slide-in-from-top: slideDown 0.5s ease-in-out;
@@ -98,7 +96,6 @@
     forwards;
   --animate-return-cog-spin: rotateLeft 0.5s ease-out forwards;
   --animate-out-cog-spin: rotateRight 0.5s ease-out forwards;
-  --animate-cookie-shake: cookieShake 2s ease-in-out infinite forwards;
   --animate-blur-in-out: blurInOut 0.3s ease-in-out forwards;
   --animate-blur-in-out-heavy: blurInOutHeavy 0.3s ease-in-out forwards;
   --animate-color-change: color-change-5x 16s linear infinite alternate both;
@@ -290,22 +287,6 @@
       display: hidden;
     }
   }
-  @keyframes cookiesSlideOut {
-    0% {
-      translate: 100% 0%;
-    }
-    100% {
-      translate: 0% 0%;
-    }
-  }
-  @keyframes cookiesSlideIn {
-    0% {
-      translate: 0% 0%;
-    }
-    100% {
-      translate: 100% 0%;
-    }
-  }
   @keyframes scroll {
     0% {
       transform: translateX(0);
@@ -379,36 +360,6 @@
     }
     100% {
       transform: rotate(360deg);
-    }
-  }
-
-  @keyframes cookieShake {
-    0% {
-      transform: rotate(0deg) scale(1);
-    }
-    20% {
-      transform: rotate(10deg) scale(1.1);
-    }
-    30% {
-      transform: rotate(-20deg) scale(1.1);
-    }
-    40% {
-      transform: rotate(20deg) scale(1.1);
-    }
-    50% {
-      transform: rotate(-30deg) scale(1.1);
-    }
-    60% {
-      transform: rotate(20deg) scale(1.1);
-    }
-    70% {
-      transform: rotate(-20deg) scale(1.1);
-    }
-    80% {
-      transform: rotate(-10deg) scale(1.1);
-    }
-    100% {
-      transform: rotate(0deg) scale(1);
     }
   }
 

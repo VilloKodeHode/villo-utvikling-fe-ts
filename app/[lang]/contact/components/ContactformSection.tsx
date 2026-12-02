@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useLocale } from "next-intl";
+import { track } from "@vercel/analytics";
+import { Link } from "@i18n/routing";
 import Image from "next/image";
 import { InputWithLabel, fieldStyle, labelStyle } from "./InputWithLabel";
 import { ThemedH3, ThemedP } from "@components/atoms/ThemedText";
@@ -71,6 +73,10 @@ export const ContactformSection = ({
         body: JSON.stringify({ ...formData, package: selectedPackage, lang }),
       });
       setStatus(response.ok ? "success" : "error");
+      if (response.ok) {
+        // Conversion event. Only the package, nothing the visitor typed.
+        track("Form submitted", { package: selectedPackage || "none" });
+      }
     } catch {
       setStatus("error");
     }
@@ -190,7 +196,7 @@ export const ContactformSection = ({
             name="package"
             value={selectedPackage}
             onChange={(e) => setPackageChoice(e.target.value)}
-            className={`${fieldStyle} h-[42px]`}>
+            className={`${fieldStyle} h-10.5`}>
             <option value="">{content.packageNotSure}</option>
             {packages.map((item) => (
               <option
@@ -244,6 +250,16 @@ export const ContactformSection = ({
             </ThemedP>
           )}
         </div>
+
+        <p className="text-sm sm:col-span-2 text-light-charcoal dark:text-dark-glacier">
+          {content.privacyNote}{" "}
+          <Link
+            href="/privacy"
+            className="underline underline-offset-4 hover:no-underline">
+            {content.privacyLink}
+          </Link>
+          .
+        </p>
 
         <SendCTA
           type="submit"
