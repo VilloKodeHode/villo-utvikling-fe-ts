@@ -40,19 +40,8 @@ export const TextAndImageSection = ({ content }: ComponentProps) => {
   );
 };
 
-// The intro sections hold each page's H1 (the largest content on screen),
-// so they render without an entrance animation to keep first paint fast.
-export const IntroSection = ({ content }: ComponentProps) => {
-  return (
-    <section className="grid items-center max-w-6xl justify-center w-full min-h-[calc(100dvh-160px)]">
-      <div className="h-full flex flex-col gap-2 md:gap-4">
-        <ThemedH1>{content?.title}</ThemedH1>
-        <ThemedPLarge>{content?.description}</ThemedPLarge>
-      </div>
-    </section>
-  );
-};
-
+// The intro section holds the page's H1 (the largest content on screen),
+// so it renders without an entrance animation to keep first paint fast.
 export const AltIntroSection = ({ content }: ComponentProps) => {
   return (
     <section className="grid items-center max-w-6xl justify-center w-full min-h-[calc(100dvh-160px)]">

@@ -1,19 +1,59 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useLocale } from "next-intl";
 import Image from "next/image";
-import { InputWithLabel } from "./InputWithLabel";
-import { ThemedH2, ThemedP, ThemedPLarge } from "@components/atoms/ThemedText";
+import { InputWithLabel, fieldStyle, labelStyle } from "./InputWithLabel";
+import { ThemedH3, ThemedP } from "@components/atoms/ThemedText";
 import CallToActionButton, { SendCTA } from "@components/atoms/Buttons";
 
 type Status = "idle" | "sending" | "success" | "error";
 
-const emptyForm = { name: "", email: "", message: "" };
+type PackageOption = { id: string; name: string };
 
-export const ContactformSection = ({ content, email }) => {
+// "fax" is the honeypot: hidden from people, but spam bots fill it in
+const emptyForm = {
+  name: "",
+  business: "",
+  email: "",
+  phone: "",
+  website: "",
+  message: "",
+  fax: "",
+};
+
+// The package buttons link here with ?pakke=<id>, e.g. /kontakt?pakke=start.
+// The server renders without it (the page is static), and the browser
+// fills it in right after load.
+const subscribeToNothing = () => () => {};
+const packageInUrl = () =>
+  new URLSearchParams(window.location.search).get("pakke") ?? "";
+const noPackageOnServer = () => "";
+
+export const ContactformSection = ({
+  content,
+  email,
+  packages,
+}: {
+  content: Record<string, any>;
+  email: string;
+  packages: PackageOption[];
+}) => {
+  const lang = useLocale();
   const [status, setStatus] = useState<Status>("idle");
   const [formData, setFormData] = useState(emptyForm);
   const thankYouHeading = useRef<HTMLHeadingElement>(null);
+
+  // The visitor's own choice wins. Until they pick one, use ?pakke=<id>.
+  const [packageChoice, setPackageChoice] = useState<string | null>(null);
+  const urlPackage = useSyncExternalStore(
+    subscribeToNothing,
+    packageInUrl,
+    noPackageOnServer
+  );
+  const selectedPackage =
+    packageChoice ??
+    (packages.some((item) => item.id === urlPackage) ? urlPackage : "");
 
   // Move focus to the confirmation, since the form it replaces is gone
   useEffect(() => {
@@ -28,7 +68,7 @@ export const ContactformSection = ({ content, email }) => {
       const response = await fetch("/api/sendEmail", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, package: selectedPackage, lang }),
       });
       setStatus(response.ok ? "success" : "error");
     } catch {
@@ -39,105 +79,183 @@ export const ContactformSection = ({ content, email }) => {
   const resetForm = () => {
     setStatus("idle");
     setFormData(emptyForm);
+    setPackageChoice(null);
   };
 
-  return (
-    <section
-      data-scroll-target
-      className="px-4 grid max-w-4xl mx-auto sm:px-6 lg:px-8 min-h-[calc(100vh-144px)] place-items-center">
-      {status !== "success" ? (
-        <div className="w-full">
-          <ThemedH2 className="mb-4 text-center">{content.heading}</ThemedH2>
-          <ThemedPLarge className="mb-6 text-center">
-            {content.formDescription}
-          </ThemedPLarge>
-
-          <form
-            className="w-full max-w-lg mx-auto"
-            onSubmit={handleSubmit}>
-            <InputWithLabel
-              name="name"
-              type="text"
-              autoComplete="name"
-              placeholder={content.namePlaceholder}
-              formData={formData}
-              setFormData={setFormData}>
-              {content.nameLabel}
-            </InputWithLabel>
-
-            <InputWithLabel
-              name="email"
-              type="email"
-              autoComplete="email"
-              placeholder={content.emailPlaceholder}
-              formData={formData}
-              setFormData={setFormData}>
-              {content.emailLabel}
-            </InputWithLabel>
-
-            <InputWithLabel
-              name="message"
-              type="textarea"
-              placeholder={content.messagePlaceholder}
-              formData={formData}
-              setFormData={setFormData}>
-              {content.messageLabel}
-            </InputWithLabel>
-
-            <div
-              aria-live="polite"
-              className="mb-4">
-              {status === "error" && (
-                <ThemedP className="p-3 rounded-lg border border-red-700 dark:border-red-400">
-                  {content.errorMessage}{" "}
-                  <a
-                    className="underline font-bold"
-                    href={`mailto:${email}`}>
-                    {email}
-                  </a>
-                </ThemedP>
-              )}
-            </div>
-
-            <SendCTA
-              type="submit"
-              disabled={status === "sending"}>
-              <ThemedP>
-                {status === "sending"
-                  ? content.sendingButton
-                  : content.submitButton}
-              </ThemedP>
-            </SendCTA>
-          </form>
+  if (status === "success") {
+    return (
+      <section
+        aria-live="polite"
+        className="grid gap-6 p-6 text-center rounded-lg sm:p-10 justify-items-center glass-morphism-panel">
+        <h2
+          ref={thankYouHeading}
+          tabIndex={-1}
+          className="font-bold text-balance text-light-obsidian dark:text-dark-ice sm:text-h3 sm:leading-h3 text-h4 leading-h4 focus:outline-none">
+          {content.thankYouHeading}
+        </h2>
+        <div className="grid gap-2">
+          <ThemedP>{content.thankYouLine1}</ThemedP>
+          <ThemedP>{content.thankYouLine2}</ThemedP>
         </div>
-      ) : (
+        <Image
+          className="animate-pulse"
+          src="/images/logo/logo-lightmode.svg"
+          alt=""
+          width={120}
+          height={120}
+        />
+        <CallToActionButton onClick={resetForm}>
+          {content.confirmButton}
+        </CallToActionButton>
+      </section>
+    );
+  }
+
+  return (
+    <section className="grid gap-6 p-6 rounded-lg sm:p-8 glass-morphism-panel">
+      <div className="grid gap-2">
+        <ThemedH3
+          as="h2"
+          className="font-bold">
+          {content.heading}
+        </ThemedH3>
+        <ThemedP>{content.formDescription}</ThemedP>
+      </div>
+
+      <form
+        className="grid gap-5 sm:grid-cols-2"
+        onSubmit={handleSubmit}>
+        <InputWithLabel
+          name="name"
+          type="text"
+          autoComplete="name"
+          placeholder={content.namePlaceholder}
+          formData={formData}
+          setFormData={setFormData}>
+          {content.nameLabel}
+        </InputWithLabel>
+
+        <InputWithLabel
+          name="business"
+          type="text"
+          autoComplete="organization"
+          placeholder={content.businessPlaceholder}
+          formData={formData}
+          setFormData={setFormData}>
+          {content.businessLabel}
+        </InputWithLabel>
+
+        <InputWithLabel
+          name="email"
+          type="email"
+          autoComplete="email"
+          placeholder={content.emailPlaceholder}
+          formData={formData}
+          setFormData={setFormData}>
+          {content.emailLabel}
+        </InputWithLabel>
+
+        <InputWithLabel
+          name="phone"
+          type="tel"
+          autoComplete="tel"
+          placeholder={content.phonePlaceholder}
+          optionalLabel={content.optional}
+          formData={formData}
+          setFormData={setFormData}>
+          {content.phoneLabel}
+        </InputWithLabel>
+
+        {/* type="text", because type="url" rejects addresses without https:// */}
+        <InputWithLabel
+          name="website"
+          type="text"
+          inputMode="url"
+          autoComplete="url"
+          placeholder={content.websitePlaceholder}
+          optionalLabel={content.optional}
+          formData={formData}
+          setFormData={setFormData}>
+          {content.websiteLabel}
+        </InputWithLabel>
+
+        <div>
+          <label
+            htmlFor="package"
+            className={labelStyle}>
+            {content.packageLabel}
+          </label>
+          <select
+            id="package"
+            name="package"
+            value={selectedPackage}
+            onChange={(e) => setPackageChoice(e.target.value)}
+            className={`${fieldStyle} h-[42px]`}>
+            <option value="">{content.packageNotSure}</option>
+            {packages.map((item) => (
+              <option
+                key={item.id}
+                value={item.id}>
+                {item.name}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <InputWithLabel
+          name="message"
+          type="textarea"
+          placeholder={content.messagePlaceholder}
+          formData={formData}
+          setFormData={setFormData}
+          className="sm:col-span-2">
+          {content.messageLabel}
+        </InputWithLabel>
+
+        {/* Honeypot. Hidden from view and from screen readers. */}
+        <div
+          aria-hidden="true"
+          className="absolute overflow-hidden -left-[9999px] w-px h-px">
+          <label htmlFor="fax">{content.honeypotLabel}</label>
+          <input
+            id="fax"
+            name="fax"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={formData.fax}
+            onChange={(e) =>
+              setFormData((prev) => ({ ...prev, fax: e.target.value }))
+            }
+          />
+        </div>
+
         <div
           aria-live="polite"
-          className="flex items-center justify-center w-full">
-          <div className="relative flex flex-col items-center justify-center gap-8 p-8 rounded-3xl bg-light-mist dark:bg-dark-onyx shadow-xl max-w-xl">
-            <h2
-              ref={thankYouHeading}
-              tabIndex={-1}
-              className="text-light-obsidian dark:text-dark-ice sm:text-h2 text-h4 leading-h4 sm:leading-h2 text-center focus:outline-none">
-              {content.thankYouHeading}
-            </h2>
-            <div className="text-center">
-              <ThemedP>{content.thankYouLine1}</ThemedP>
-              <ThemedP>{content.thankYouLine2}</ThemedP>
-            </div>
-            <Image
-              className="animate-pulse"
-              src="/images/logo/logo-lightmode.svg"
-              alt=""
-              width={200}
-              height={200}
-            />
-            <CallToActionButton onClick={resetForm}>
-              {content.confirmButton}
-            </CallToActionButton>
-          </div>
+          className="sm:col-span-2">
+          {status === "error" && (
+            <ThemedP className="p-3 border border-red-700 rounded-lg dark:border-red-400">
+              {content.errorMessage}{" "}
+              <a
+                className="font-bold underline"
+                href={`mailto:${email}`}>
+                {email}
+              </a>
+            </ThemedP>
+          )}
         </div>
-      )}
+
+        <SendCTA
+          type="submit"
+          disabled={status === "sending"}
+          className="sm:col-span-2 justify-self-start">
+          <ThemedP>
+            {status === "sending"
+              ? content.sendingButton
+              : content.submitButton}
+          </ThemedP>
+        </SendCTA>
+      </form>
     </section>
   );
 };

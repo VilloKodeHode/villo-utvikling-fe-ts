@@ -10,6 +10,7 @@ import { Header } from "@components/ui/header/Header";
 import Footer from "@components/ui/footer/Footer";
 import { FloatingUtilsBar } from "@components/ui/header/floatingUtilBar/FloatingUtilBar";
 import { ScrollToTopButton } from "@components/atoms/ScrollToTopButton";
+import { StickyCta } from "@components/ui/stickycta/StickyCta";
 import type { PageProps, RootProps } from "@app-types/PageProps";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -97,6 +98,7 @@ export default async function RootLayout({ children, params }: RootProps) {
               content={dictionary.footer}
               business={dictionary.business}
             />
+            <StickyCta />
             <CookiePopup content={dictionary.cookie} />
             <ScrollToTopButton />
           </AppUserProvider>

@@ -28,7 +28,7 @@ export function ScrollToTopButton() {
       aria-label={t("scrollToTop")}
       title={t("scrollToTop")}
       inert={!isVisible}
-      className={`fixed z-50 bottom-4 right-4 grid place-items-center w-12 h-12 rounded-full shadow-lg cursor-pointer transition duration-300 glass-morphism-button hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender ${
+      className={`fixed z-50 bottom-24 md:bottom-4 right-4 grid place-items-center w-12 h-12 rounded-full shadow-lg cursor-pointer transition duration-300 glass-morphism-button hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender ${
         isVisible ? "opacity-100" : "opacity-0"
       }`}>
       <svg

@@ -43,8 +43,8 @@
       "description": "Kundecase, nettsider jeg har laget for bedrifter, tilbakemeldinger fra kundene og erfaringen bak Villo Utvikling."
     },
     "contact": {
-      "title": "Kontakt",
-      "description": "Ta kontakt med Villo Utvikling om ny nettside, SEO eller nettinnhold."
+      "title": "Bestill gratis nettsidesjekk",
+      "description": "Bestill en gratis nettsidesjekk. Jeg ser på nettsiden til bedriften din og gir konkrete forslag til forbedringer. For bedrifter i Vestfold og Telemark."
     }
   },
   "business": {
@@ -77,6 +77,7 @@
     "homeLink": "Villo Utvikling – gå til forsiden",
     "scrollToTop": "Til toppen av siden",
     "contactPage": "Gå til kontaktskjemaet",
+    "stickyCta": "Bestill gratis nettsidesjekk",
     "github": "Joakim Villo på GitHub (åpnes i ny fane)",
     "linkedin": "Joakim Villo på LinkedIn (åpnes i ny fane)",
     "facebook": "Joakim Villo på Facebook (åpnes i ny fane)"
@@ -1136,22 +1137,51 @@
     "toggleLabel": "Informasjon om cookies"
   },
   "contactForm": {
-    "title": "Kontaktskjema",
-    "description": "Jeg vil gjerne høre fra deg! Enten det er et raskt spørsmål, en idé til samarbeid eller et helt prosjekt — du har kommet til riktig sted.",
-    "heading": "Send meg en melding",
-    "formDescription": "Fortell meg hva du trenger. Er det et nytt prosjekt på gang? Trenger du utviklingshjelp eller bare råd? La oss ta en prat.",
+    "title": "Bestill gratis nettsidesjekk",
+    "description": "Fortell meg litt om bedriften din og nettsiden du har i dag. Jeg ser på den og gir deg konkrete forslag til hva som kan bli bedre. Det er gratis og helt uforpliktende.",
+    "stepsTitle": "Slik foregår det",
+    "steps": [
+      "Du fyller ut skjemaet med litt om bedriften din og hva du trenger.",
+      "Jeg ser på nettsiden du har i dag, eller hva du trenger, og svarer deg på e-post.",
+      "Vi avtaler en kort prat på et tidspunkt som passer for oss begge, og du får konkrete forslag."
+    ],
+    "emailAlternative": "Vil du heller sende en e-post? Skriv til",
+    "heading": "Fortell meg om bedriften din",
+    "formDescription": "Felt merket «valgfritt» kan du hoppe over.",
+    "optional": "valgfritt",
     "nameLabel": "Navn",
-    "namePlaceholder": "Skriv inn fullt navn",
+    "namePlaceholder": "Fornavn og etternavn",
+    "businessLabel": "Bedrift eller klubb",
+    "businessPlaceholder": "Navnet på bedriften eller klubben",
     "emailLabel": "E-postadresse",
     "emailPlaceholder": "Skriv inn e-post så jeg kan svare",
-    "messageLabel": "Melding",
-    "messagePlaceholder": "Skriv meldingen din her...",
-    "submitButton": "Send melding",
+    "phoneLabel": "Telefon",
+    "phonePlaceholder": "Telefonnummer",
+    "websiteLabel": "Nettsiden du har i dag",
+    "websitePlaceholder": "F.eks. bedriften.no",
+    "packageLabel": "Hvilken pakke er du interessert i?",
+    "packageNotSure": "Vet ikke ennå",
+    "messageLabel": "Hva trenger du hjelp med?",
+    "messagePlaceholder": "F.eks. ny nettside, flere henvendelser fra kunder eller bedre synlighet på Google.",
+    "honeypotLabel": "Ikke fyll ut dette feltet",
+    "submitButton": "Bestill gratis nettsidesjekk",
     "sendingButton": "Sender...",
     "errorMessage": "Noe gikk galt, og meldingen ble ikke sendt. Prøv igjen, eller send meg en e-post direkte til",
-    "thankYouHeading": "Takk for at du tok kontakt!",
-    "thankYouLine1": "Meldingen din er sendt og svever nå gjennom de digitale vindene.",
-    "thankYouLine2": "Jeg svarer deg så snart jeg kan. La oss lage noe fantastisk sammen.",
-    "confirmButton": "Flotters!"
+    "thankYouHeading": "Takk, nå har jeg fått henvendelsen din!",
+    "thankYouLine1": "Du får en bekreftelse på e-post om litt.",
+    "thankYouLine2": "Jeg ser på det du har sendt, og svarer deg på e-post for å avtale en kort prat.",
+    "confirmButton": "Flotters!",
+    "autoReply": {
+      "subject": "Villo Utvikling: takk for henvendelsen",
+      "greeting": "Hei {name},",
+      "paragraphs": [
+        "Takk for at du bestilte en gratis nettsidesjekk. Jeg har fått henvendelsen din.",
+        "Jeg ser på nettsiden din, eller det du trenger, og svarer deg på e-post. Der avtaler vi en kort prat på et tidspunkt som passer for oss begge.",
+        "Vil du legge til noe? Svar på denne e-posten."
+      ],
+      "signOff": "Hilsen",
+      "signature": "Joakim Villo, Villo Utvikling",
+      "notice": "Dette er en automatisk bekreftelse fra kontaktskjemaet på villoutvikling.no."
+    }
   }
 }

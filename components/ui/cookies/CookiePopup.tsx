@@ -46,7 +46,7 @@ const CookiePopup = ({ content }: ComponentProps) => {
           : beenUsed && !showPopup
           ? "animate-cookies-slide-out"
           : ""
-      } fixed bottom-0 -left-[320px] z-50 flex items-center justify-center group h-fit w-fit`}
+      } fixed bottom-20 md:bottom-0 -left-[320px] z-50 flex items-center justify-center group h-fit w-fit`}
     >
       <div
         className={`min-h-[131px] max-w-[300px] transition-all duration-300  px-6 py-4 m-2 glass-morphism rounded-lg backdrop-blur-sm`}
