@@ -25,7 +25,8 @@ export const PackagesPreviewSection = ({
         <ThemedH2 className="font-bold text-balance">{content.title}</ThemedH2>
         <ThemedPLarge>{content.subtitle}</ThemedPLarge>
       </div>
-      <ul className="grid gap-6 md:grid-cols-3">
+      {/* Equal columns for any number of packages (landing pages show 2 or 3) */}
+      <ul className="grid gap-6 md:grid-flow-col md:auto-cols-fr">
         {packages.items.map((item) => (
           <li
             key={item.id}

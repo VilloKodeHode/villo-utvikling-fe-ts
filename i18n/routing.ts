@@ -24,6 +24,24 @@ export const serviceSlugs: Record<string, { no: string; en: string }> = {
 // The content is in "caseStudies.items" in the JSON files, under the same slug.
 export const caseStudySlugs = ["bavakt"];
 
+// Local landing pages for industries and places, at the top level,
+// e.g. /nettside-for-handverkere. The keys match "landingPages.items"
+// in the JSON files.
+export const landingSlugs: Record<string, { no: string; en: string }> = {
+  handverkere: {
+    no: "nettside-for-handverkere",
+    en: "websites-for-tradespeople",
+  },
+  servicebedrifter: {
+    no: "nettside-for-servicebedrifter",
+    en: "websites-for-service-businesses",
+  },
+  tonsberg: { no: "nettsider-tonsberg", en: "websites-tonsberg" },
+  sandefjord: { no: "nettsider-sandefjord", en: "websites-sandefjord" },
+  larvik: { no: "nettsider-larvik", en: "websites-larvik" },
+  skien: { no: "nettsider-skien", en: "websites-skien" },
+};
+
 export const routing = defineRouting({
   // Optional: Hide the default locale prefix (e.g. /om-oss instead of /no/om-oss)
   localePrefix: "as-needed",
@@ -48,6 +66,8 @@ export const routing = defineRouting({
     "/portfolio": { no: "/portefolje", en: "/portfolio" },
     "/portfolio/[slug]": { no: "/portefolje/[slug]", en: "/portfolio/[slug]" },
     "/contact": { no: "/kontakt", en: "/contact" },
+    // The slug is translated, see landingSlugs
+    "/[landing]": "/[landing]",
   },
 
   // Domain-based routing for production.
@@ -115,3 +135,12 @@ export const servicePath = (service: string, locale: Locale) =>
 // "seo" (Norwegian slug) -> "SEO" (the key in the JSON files)
 export const serviceFromSlug = (slug: string, locale: Locale) =>
   Object.keys(serviceSlugs).find((key) => serviceSlugs[key][locale] === slug);
+
+export const landingPath = (landing: string, locale: Locale) =>
+  localizedPath("/[landing]", locale, {
+    landing: landingSlugs[landing][locale],
+  });
+
+// "nettsider-skien" -> "skien" (the key in the JSON files)
+export const landingFromSlug = (slug: string, locale: Locale) =>
+  Object.keys(landingSlugs).find((key) => landingSlugs[key][locale] === slug);

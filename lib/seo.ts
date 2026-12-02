@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import {
   caseStudySlugs,
+  landingPath,
+  landingSlugs,
   localizedPath,
   serviceSlugs,
   servicePath,
@@ -27,6 +29,11 @@ export const caseStudyPaths = (slug: string): LocalizedPaths => ({
   en: localizedPath("/portfolio/[slug]", "en", { slug }),
 });
 
+export const landingPaths = (landing: string): LocalizedPaths => ({
+  no: landingPath(landing, "no"),
+  en: landingPath(landing, "en"),
+});
+
 // Every indexable page. Add new routes here so they get into the sitemap.
 const staticPages: Pathname[] = [
   "/",
@@ -41,6 +48,7 @@ export const sitePages: LocalizedPaths[] = [
   ...staticPages.map(localizedPaths),
   ...Object.keys(serviceSlugs).map(servicePaths),
   ...caseStudySlugs.map(caseStudyPaths),
+  ...Object.keys(landingSlugs).map(landingPaths),
 ];
 
 // Full URL. The home page is the bare domain, without a trailing slash.

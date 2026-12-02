@@ -1,5 +1,6 @@
 import { ThemedP } from "@components/atoms/ThemedText";
 import type { DictionaryContent } from "@app-types/PageProps";
+import { Link, landingSlugs, type Locale } from "@i18n/routing";
 import {
   ContactLogoLink,
   FacebookLogoLink,
@@ -10,9 +11,13 @@ import {
 export default function Footer({
   content,
   business,
+  landingPages,
+  lang,
 }: {
   content: DictionaryContent;
   business: DictionaryContent;
+  landingPages: DictionaryContent;
+  lang: Locale;
 }) {
   const year = new Date().getFullYear();
   const linkStyle =
@@ -58,6 +63,34 @@ export default function Footer({
             </ThemedP>
           </address>
         </div>
+        {/* Links to the local landing pages for industries and places */}
+        <nav
+          aria-label={landingPages.footerNavLabel}
+          className="flex gap-12">
+          {landingPages.groups.map((group) => (
+            <div
+              key={group.title}
+              className="grid content-start gap-2">
+              <p className="font-bold text-light-obsidian dark:text-dark-ice">
+                {group.title}
+              </p>
+              <ul className="grid gap-2">
+                {group.items.map((key: string) => (
+                  <li key={key}>
+                    <Link
+                      href={{
+                        pathname: "/[landing]",
+                        params: { landing: landingSlugs[key][lang] },
+                      }}
+                      className={`text-light-charcoal dark:text-dark-frost ${linkStyle}`}>
+                      {landingPages.items[key].linkLabel}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
         <div
           className={`flex items-center text-center
             text-light-ash dark:text-white

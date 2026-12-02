@@ -4,6 +4,8 @@ import Image from "next/image";
 import { useParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import {
+  landingFromSlug,
+  landingSlugs,
   localizedPath,
   routing,
   serviceFromSlug,
@@ -30,6 +32,10 @@ const otherLanguageHref = (
   if (typeof params.slug === "string") {
     pathParams.slug = params.slug;
   }
+  if (typeof params.landing === "string") {
+    const landing = landingFromSlug(params.landing, from);
+    pathParams.landing = landing ? landingSlugs[landing][to] : params.landing;
+  }
   const path = localizedPath(pathname, to, pathParams);
 
   // Locally, both languages run on the same host with a /no or /en prefix
@@ -55,7 +61,9 @@ export default function LanguageSwitcher({ className = "" }) {
     ? "/services/[service]"
     : params.slug
       ? "/portfolio/[slug]"
-      : currentPathname;
+      : params.landing
+        ? "/[landing]"
+        : currentPathname;
   const currentLocale = useLocale() as Locale;
 
   return (

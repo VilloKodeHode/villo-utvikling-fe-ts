@@ -1019,6 +1019,342 @@
       }
     }
   },
+  "landingPages": {
+    "solutionLabel": "The fix:",
+    "primaryCta": "Book a free website check",
+    "secondaryCta": "See packages",
+    "footerNavLabel": "Websites for industries and places",
+    "groups": [
+      {
+        "title": "Industries",
+        "items": [
+          "handverkere",
+          "servicebedrifter"
+        ]
+      },
+      {
+        "title": "Places",
+        "items": [
+          "tonsberg",
+          "sandefjord",
+          "larvik",
+          "skien"
+        ]
+      }
+    ],
+    "items": {
+      "handverkere": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Tradespeople",
+        "metadata": {
+          "title": "Websites for tradespeople in Vestfold and Telemark",
+          "description": "Websites for plumbers, electricians, carpenters and other tradespeople. Fast on mobile, with a request form and a fixed price. Local developer in Stokke, Norway."
+        },
+        "hero": {
+          "kicker": "For plumbers, electricians, carpenters and other tradespeople",
+          "title": "Websites for tradespeople: easy to find, easy to book",
+          "subtitle": "Your customers search for help on their phone, often when something has gone wrong. I build websites where they quickly see what you do, where you work and how to ask for a quote."
+        },
+        "problems": {
+          "title": "What customers need from a tradesperson online",
+          "intro": "Three things that are often missing, and how I fix them.",
+          "items": [
+            {
+              "title": "Hard to see what you offer",
+              "problem": "If all it says is \"We do everything in construction\", customers can't tell whether you'll take their job.",
+              "solution": "Each service gets its own clear description, so customers see that you do exactly what they need."
+            },
+            {
+              "title": "No photos of previous jobs",
+              "problem": "Customers want to see that you do good work before they let you into their home.",
+              "solution": "You get a page with photos of jobs you've done, which you can update yourself."
+            },
+            {
+              "title": "Asking for a quote is a hassle",
+              "problem": "If customers have to call during working hours while you're on a job, calls are easily missed.",
+              "solution": "A simple form where customers describe the job, so you can reply when it suits you."
+            }
+          ]
+        },
+        "details": {
+          "title": "What your website should have",
+          "paragraphs": [
+            "A good website for tradespeople doesn't need to be big. What matters most is that customers quickly see what you do, where you work and how to get in touch."
+          ],
+          "points": [
+            "Your services, each with a short description",
+            "The areas you work in",
+            "Photos of previous jobs",
+            "A form to ask for a quote",
+            "A phone number customers can tap on their phone",
+            "A Google Business Profile, so you show up on the map"
+          ]
+        },
+        "packages": {
+          "title": "Packages that suit tradespeople",
+          "subtitle": "The Business package gives you a page for each service, a request form and the option to add photos of your jobs yourself. With Maintenance, I take care of running the website.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "servicebedrifter": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Service businesses",
+        "metadata": {
+          "title": "Websites for service businesses in Vestfold and Telemark",
+          "description": "Websites for service businesses, with a form where customers can book service. Built for mobile, fixed price and a local developer in Stokke, Norway."
+        },
+        "hero": {
+          "kicker": "For businesses that take bookings for service and maintenance",
+          "title": "Websites for service businesses, with a form for service requests",
+          "subtitle": "When customers can book service on your website, you don't have to note down phone calls and chase details. I build websites with a form that asks for what you need to reply."
+        },
+        "problems": {
+          "title": "When bookings come in by phone and text message",
+          "intro": "Three common challenges for service businesses, and how I solve them.",
+          "items": [
+            {
+              "title": "Bookings are missing key information",
+              "problem": "You have to call back to ask for the address, the type of equipment or what's wrong.",
+              "solution": "The form asks for what you need, so you have everything before you reply."
+            },
+            {
+              "title": "Customers don't know what you offer",
+              "problem": "Without a clear overview of your services, customers call to ask, or go to a competitor.",
+              "solution": "Your services are shown clearly, with what's included and how to book."
+            },
+            {
+              "title": "Requests get lost",
+              "problem": "Messages spread across phone, text and email are easy to forget on a busy day.",
+              "solution": "Bookings from the form arrive together by email, so you have them in one place."
+            }
+          ]
+        },
+        "details": {
+          "title": "What your website should have",
+          "paragraphs": [
+            "A service form saves time for both you and your customers. I set it up with you, so it asks for exactly what you need."
+          ],
+          "points": [
+            "An overview of your services and what they include",
+            "A form for booking service, with the fields you need",
+            "The area you cover",
+            "Clear contact details on every page",
+            "Answers to common questions, so you don't answer the same thing every day"
+          ]
+        },
+        "packages": {
+          "title": "Packages that suit service businesses",
+          "subtitle": "The Business package includes a form for requests or bookings and a CMS, so you can edit the content yourself. With Maintenance, I take care of running the website.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "tonsberg": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Tønsberg",
+        "metadata": {
+          "title": "Websites in Tønsberg: fixed price and a local developer",
+          "description": "Does your business in Tønsberg need a new website? I build fast, mobile-friendly websites at a fixed price, from Stokke, close to Tønsberg."
+        },
+        "hero": {
+          "kicker": "Websites for businesses in Tønsberg",
+          "title": "A new website for your business in Tønsberg",
+          "subtitle": "I'm a web developer in Stokke, close to Tønsberg, building websites for local businesses. You get a fixed price, a website that works on mobile and one person to deal with."
+        },
+        "problems": {
+          "title": "Get chosen when customers search locally",
+          "intro": "When someone searches for a service in Tønsberg, the local results get the enquiries.",
+          "items": [
+            {
+              "title": "You don't show up when customers search",
+              "problem": "If someone searches for your service in Tønsberg and you don't appear, a competitor gets the enquiry.",
+              "solution": "The website is set up with page titles, descriptions and content that tell Google what you do and where."
+            },
+            {
+              "title": "Your Google profile and website don't match",
+              "problem": "Opening hours, phone numbers and addresses that don't match make customers unsure.",
+              "solution": "I help you set up your Google Business Profile, so the information is the same everywhere."
+            },
+            {
+              "title": "The website is slow on mobile",
+              "problem": "Many local searches happen on a phone. If the page loads slowly, customers move on.",
+              "solution": "You get a fast website built for mobile first."
+            }
+          ]
+        },
+        "details": {
+          "title": "How you get found in Tønsberg",
+          "paragraphs": [
+            "When someone searches for a service in Tønsberg, Google shows both a map with business profiles and regular search results. A good website and an up-to-date business profile help you get seen in both places."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Packages with a fixed price",
+          "subtitle": "All packages have a fixed price, agreed before we start. Pick the one that suits your business.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "sandefjord": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Sandefjord",
+        "metadata": {
+          "title": "Websites in Sandefjord: local web developer in Stokke",
+          "description": "Web developer in Stokke, part of Sandefjord municipality. I build fast websites at a fixed price for businesses in Sandefjord, including Bavakt AS."
+        },
+        "hero": {
+          "kicker": "Websites for businesses in Sandefjord",
+          "title": "A local web developer for businesses in Sandefjord",
+          "subtitle": "I'm based in Stokke, which is part of Sandefjord municipality, and build websites for local businesses. One of them is Bavakt AS, a pool service company in Sandefjord."
+        },
+        "problems": {
+          "title": "What local customers look for",
+          "intro": "Three things that make customers choose you, and how your website can help.",
+          "items": [
+            {
+              "title": "That you're nearby",
+              "problem": "Customers in Sandefjord like to use someone local, but the website doesn't make it clear where you work.",
+              "solution": "The area you cover is clear on your website and in your Google Business Profile."
+            },
+            {
+              "title": "That other customers are happy",
+              "problem": "Without examples and feedback, it's hard to know whether you can be trusted.",
+              "solution": "Your website gets room for previous jobs and feedback from your customers."
+            },
+            {
+              "title": "That it's easy to get in touch",
+              "problem": "Contact details hidden at the bottom of a subpage make customers give up.",
+              "solution": "Phone, email and a form are easy to find on every page."
+            }
+          ]
+        },
+        "details": {
+          "title": "An example from Sandefjord",
+          "paragraphs": [
+            "Bavakt AS services and maintains swimming pools. I built a new website and a service form where customers can book service. Read more about the project in the case study further down."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Pick the package that fits",
+          "subtitle": "Start suits you if you need a simple one-page website, Business if you want to show several services, and Maintenance if you want me to take care of running it.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "larvik": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Larvik",
+        "metadata": {
+          "title": "Websites in Larvik with a fixed price",
+          "description": "A new website for your business in Larvik? I build fast, mobile-friendly websites at a fixed price, and can take care of hosting and updates afterwards."
+        },
+        "hero": {
+          "kicker": "Websites for businesses in Larvik",
+          "title": "A website for your business in Larvik, without the technical hassle",
+          "subtitle": "You should be running your business, not thinking about hosting, updates and security. I build the website and can take care of running it afterwards, so you have one person to contact when something needs changing."
+        },
+        "problems": {
+          "title": "When the website becomes a headache",
+          "intro": "Three common problems with older websites, and how I solve them.",
+          "items": [
+            {
+              "title": "The website is out of date",
+              "problem": "Old offers, wrong opening hours and photos from years ago make a poor first impression.",
+              "solution": "With the Business package you can edit the content yourself, or let me make small changes for you."
+            },
+            {
+              "title": "No one is responsible for updates",
+              "problem": "Outdated software can make a website slow or insecure.",
+              "solution": "With Maintenance, I keep the website up to date."
+            },
+            {
+              "title": "You don't notice when the site is down",
+              "problem": "If the website is down, you lose enquiries without knowing it.",
+              "solution": "Uptime is monitored, so problems are found and fixed."
+            }
+          ]
+        },
+        "details": {
+          "title": "One person to deal with",
+          "paragraphs": [
+            "From the free website check until the website is finished, you talk directly to me. The same goes afterwards, when something needs to be changed or updated."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Packages for a website that keeps working",
+          "subtitle": "With Business you get a website you can edit yourself. With Maintenance, I take care of hosting, updates and small changes.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "skien": {
+        "_todo": "TODO(Joakim): Review this text before the page goes live. It is based on the plan and the rest of the website, not on facts you have confirmed.",
+        "linkLabel": "Skien",
+        "metadata": {
+          "title": "Websites in Skien and Telemark",
+          "description": "Web developer for businesses in Skien and the rest of Telemark. Fast websites at a fixed price, built for mobile and ready in about 2 weeks."
+        },
+        "hero": {
+          "kicker": "For businesses in Skien and the rest of Telemark",
+          "title": "Websites for businesses in Skien and Telemark",
+          "subtitle": "I'm based in Stokke in Vestfold, and build websites for businesses in both Vestfold and Telemark. You get a fixed price, a website built for mobile and one person to deal with."
+        },
+        "problems": {
+          "title": "A website that's ready quickly",
+          "intro": "Three things that often hold back a new website, and how I make it simple.",
+          "items": [
+            {
+              "title": "It seems expensive and unclear",
+              "problem": "Without a fixed price, it's hard to know what the website will end up costing.",
+              "solution": "You get a quote with a fixed price before we start."
+            },
+            {
+              "title": "It takes a long time",
+              "problem": "Big website projects can drag on for months.",
+              "solution": "A typical website is ready in about 2 weeks, and you see it along the way."
+            },
+            {
+              "title": "You don't know what you need",
+              "problem": "It's hard to know which pages and features your website should have.",
+              "solution": "In the free website check, I look at what you have today and give you concrete suggestions."
+            }
+          ]
+        },
+        "details": {
+          "title": "Working together across Vestfold and Telemark",
+          "paragraphs": [
+            "Most of the work happens by email and phone, so it makes little difference whether your business is in Vestfold or Telemark."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Packages with a fixed price",
+          "subtitle": "You know what the website costs before we start, wherever in Telemark your business is.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      }
+    }
+  },
   "footer": {
     "emailLabel": "Email",
     "phoneLabel": "Phone",

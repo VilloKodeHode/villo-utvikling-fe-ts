@@ -97,6 +97,8 @@ export default async function RootLayout({ children, params }: RootProps) {
             <Footer
               content={dictionary.footer}
               business={dictionary.business}
+              landingPages={dictionary.landingPages}
+              lang={lang as any}
             />
             <StickyCta />
             <CookiePopup content={dictionary.cookie} />

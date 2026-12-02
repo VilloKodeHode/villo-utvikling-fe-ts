@@ -1017,6 +1017,342 @@
       }
     }
   },
+  "landingPages": {
+    "solutionLabel": "Løsningen:",
+    "primaryCta": "Bestill gratis nettsidesjekk",
+    "secondaryCta": "Se pakker",
+    "footerNavLabel": "Nettsider for bransjer og steder",
+    "groups": [
+      {
+        "title": "Bransjer",
+        "items": [
+          "handverkere",
+          "servicebedrifter"
+        ]
+      },
+      {
+        "title": "Steder",
+        "items": [
+          "tonsberg",
+          "sandefjord",
+          "larvik",
+          "skien"
+        ]
+      }
+    ],
+    "items": {
+      "handverkere": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Håndverkere",
+        "metadata": {
+          "title": "Nettside for håndverkere i Vestfold og Telemark",
+          "description": "Nettside for rørleggere, elektrikere, snekkere og andre håndverkere. Rask på mobil, med skjema for forespørsler og fast pris. Lokal utvikler i Stokke."
+        },
+        "hero": {
+          "kicker": "For rørleggere, elektrikere, snekkere og andre håndverkere",
+          "title": "Nettside for håndverkere: enkel å finne, enkel å bestille",
+          "subtitle": "Kundene dine søker etter hjelp på mobilen, ofte når noe har gått galt. Jeg lager nettsider der de raskt ser hva du gjør, hvor du jobber, og hvordan de ber om tilbud."
+        },
+        "problems": {
+          "title": "Det kundene trenger fra en håndverker på nett",
+          "intro": "Tre ting som ofte mangler, og hvordan jeg løser dem.",
+          "items": [
+            {
+              "title": "Vanskelig å se hva du tilbyr",
+              "problem": "Står det bare «Vi gjør alt innen bygg», vet ikke kunden om du tar jobben de har.",
+              "solution": "Hver tjeneste får sin egen tydelige beskrivelse, så kunden ser at du gjør akkurat det de trenger."
+            },
+            {
+              "title": "Ingen bilder av tidligere jobber",
+              "problem": "Kunder vil se at du gjør godt arbeid før de slipper deg inn i huset.",
+              "solution": "Du får en side med bilder av jobber du har gjort, som du kan oppdatere selv."
+            },
+            {
+              "title": "Tungvint å be om tilbud",
+              "problem": "Må kunden ringe i arbeidstiden mens du står på en jobb, blir det fort tapte samtaler.",
+              "solution": "Et enkelt skjema der kunden beskriver jobben, så kan du svare når det passer deg."
+            }
+          ]
+        },
+        "details": {
+          "title": "Dette bør nettsiden din ha",
+          "paragraphs": [
+            "En god nettside for håndverkere trenger ikke være stor. Det viktigste er at kunden raskt ser hva du gjør, hvor du jobber, og hvordan de tar kontakt."
+          ],
+          "points": [
+            "Tjenestene dine, hver med en kort beskrivelse",
+            "Hvilke områder du jobber i",
+            "Bilder av tidligere jobber",
+            "Skjema for å be om tilbud",
+            "Telefonnummer som kan trykkes på mobilen",
+            "Google-bedriftsprofil, så du vises i kartet"
+          ]
+        },
+        "packages": {
+          "title": "Pakker som passer for håndverkere",
+          "subtitle": "Bedrift-pakken gir deg sider for hver tjeneste, et skjema for forespørsler og muligheten til å legge ut bilder av jobbene selv. Med Vedlikehold tar jeg meg av driften.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "servicebedrifter": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Servicebedrifter",
+        "metadata": {
+          "title": "Nettside for servicebedrifter i Vestfold og Telemark",
+          "description": "Nettside for servicebedrifter, med skjema der kundene kan bestille service. Laget for mobil, fast pris og lokal utvikler i Stokke."
+        },
+        "hero": {
+          "kicker": "For bedrifter som tar imot bestillinger på service og vedlikehold",
+          "title": "Nettside for servicebedrifter, med skjema for servicebestillinger",
+          "subtitle": "Når kundene kan bestille service på nettsiden, slipper du å notere ned telefonsamtaler og jage etter opplysninger. Jeg lager nettsider med et skjema som spør om det du trenger for å svare."
+        },
+        "problems": {
+          "title": "Når bestillingene kommer på telefon og SMS",
+          "intro": "Tre vanlige utfordringer for servicebedrifter, og hvordan jeg løser dem.",
+          "items": [
+            {
+              "title": "Bestillinger mangler viktig informasjon",
+              "problem": "Du må ringe tilbake for å spørre om adresse, type utstyr eller hva som er galt.",
+              "solution": "Skjemaet spør om det du trenger, så du har alt før du svarer."
+            },
+            {
+              "title": "Kundene vet ikke hva du tilbyr",
+              "problem": "Uten en tydelig oversikt over tjenestene ringer kundene for å spørre, eller går til en konkurrent.",
+              "solution": "Tjenestene dine vises tydelig, med hva som er inkludert og hvordan man bestiller."
+            },
+            {
+              "title": "Henvendelser blir borte",
+              "problem": "Meldinger spredt på telefon, SMS og e-post er lette å glemme i en travel hverdag.",
+              "solution": "Bestillinger fra skjemaet kommer samlet på e-post, så du har dem på ett sted."
+            }
+          ]
+        },
+        "details": {
+          "title": "Dette bør nettsiden din ha",
+          "paragraphs": [
+            "Et serviceskjema sparer tid for både deg og kunden. Jeg setter det opp sammen med deg, så det spør om akkurat det dere trenger."
+          ],
+          "points": [
+            "Oversikt over tjenestene og hva de inneholder",
+            "Skjema for å bestille service, med feltene du trenger",
+            "Området du dekker",
+            "Tydelig kontaktinfo på alle sider",
+            "Svar på vanlige spørsmål, så du slipper å svare på det samme hver dag"
+          ]
+        },
+        "packages": {
+          "title": "Pakker som passer for servicebedrifter",
+          "subtitle": "Bedrift-pakken har skjema for forespørsler eller booking og CMS, så du kan endre innholdet selv. Med Vedlikehold tar jeg meg av driften.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "tonsberg": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Tønsberg",
+        "metadata": {
+          "title": "Nettsider i Tønsberg: fast pris og lokal utvikler",
+          "description": "Trenger bedriften din i Tønsberg en ny nettside? Jeg lager raske, mobilvennlige nettsider med fast pris, fra Stokke like ved Tønsberg."
+        },
+        "hero": {
+          "kicker": "Nettsider for bedrifter i Tønsberg",
+          "title": "Ny nettside for bedriften din i Tønsberg",
+          "subtitle": "Jeg er webutvikler i Stokke, like ved Tønsberg, og lager nettsider for lokale bedrifter. Du får fast pris, en nettside som fungerer på mobil, og én person å forholde deg til."
+        },
+        "problems": {
+          "title": "Bli valgt når kundene søker lokalt",
+          "intro": "Når noen søker etter en tjeneste i Tønsberg, er det de lokale treffene som får henvendelsene.",
+          "items": [
+            {
+              "title": "Du vises ikke når kundene søker",
+              "problem": "Søker noen etter tjenesten din i Tønsberg, og du ikke dukker opp, får en konkurrent henvendelsen.",
+              "solution": "Nettsiden settes opp med sidetitler, beskrivelser og innhold som forteller Google hva du gjør og hvor."
+            },
+            {
+              "title": "Google-profilen og nettsiden spriker",
+              "problem": "Åpningstider, telefonnummer og adresse som ikke stemmer overens, gjør kundene usikre.",
+              "solution": "Jeg hjelper deg med å sette opp Google-bedriftsprofilen, så informasjonen er lik overalt."
+            },
+            {
+              "title": "Nettsiden er treg på mobil",
+              "problem": "Mange lokale søk skjer på telefonen. Laster siden sakte, går kunden videre.",
+              "solution": "Du får en rask nettside som er laget for mobil først."
+            }
+          ]
+        },
+        "details": {
+          "title": "Slik blir du funnet i Tønsberg",
+          "paragraphs": [
+            "Når noen søker etter en tjeneste i Tønsberg, viser Google både et kart med bedriftsprofiler og vanlige søkeresultater. En god nettside og en oppdatert bedriftsprofil hjelper deg å bli synlig begge steder."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Pakker med fast pris",
+          "subtitle": "Alle pakkene har fast pris, avtalt før vi starter. Velg den som passer bedriften din.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "sandefjord": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Sandefjord",
+        "metadata": {
+          "title": "Nettsider i Sandefjord: lokal webutvikler i Stokke",
+          "description": "Webutvikler i Stokke i Sandefjord kommune. Jeg lager raske nettsider med fast pris for bedrifter i Sandefjord, blant annet for Bavakt AS."
+        },
+        "hero": {
+          "kicker": "Nettsider for bedrifter i Sandefjord",
+          "title": "En lokal webutvikler for bedrifter i Sandefjord",
+          "subtitle": "Jeg holder til i Stokke, som er en del av Sandefjord kommune, og lager nettsider for lokale bedrifter. En av dem er Bavakt AS, som driver bassengservice i Sandefjord."
+        },
+        "problems": {
+          "title": "Det lokale kunder ser etter",
+          "intro": "Tre ting som gjør at kundene velger deg, og hvordan nettsiden kan hjelpe.",
+          "items": [
+            {
+              "title": "At du holder til i nærheten",
+              "problem": "Kunder i Sandefjord vil gjerne bruke noen lokale, men nettsiden sier ikke tydelig hvor du jobber.",
+              "solution": "Området du dekker står tydelig på nettsiden og i Google-bedriftsprofilen."
+            },
+            {
+              "title": "At andre kunder er fornøyde",
+              "problem": "Uten eksempler og tilbakemeldinger er det vanskelig å vite om du er til å stole på.",
+              "solution": "Nettsiden får plass til tidligere jobber og tilbakemeldinger fra kundene dine."
+            },
+            {
+              "title": "At det er lett å ta kontakt",
+              "problem": "Kontaktinfo gjemt nederst på en underside gjør at kunden gir opp.",
+              "solution": "Telefon, e-post og skjema er lett å finne på alle sider."
+            }
+          ]
+        },
+        "details": {
+          "title": "Et eksempel fra Sandefjord",
+          "paragraphs": [
+            "Bavakt AS gjør service og vedlikehold på svømmebasseng. Jeg laget en ny nettside og et serviceskjema der kundene kan bestille service. Les mer om prosjektet i kundecaset lenger ned."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Velg pakken som passer",
+          "subtitle": "Start passer hvis du trenger en enkel nettside på én side, Bedrift hvis du vil vise frem flere tjenester, og Vedlikehold hvis du vil at jeg skal ta meg av driften.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "larvik": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Larvik",
+        "metadata": {
+          "title": "Nettsider i Larvik med fast pris",
+          "description": "Ny nettside for bedriften din i Larvik? Jeg lager raske, mobilvennlige nettsider med fast pris, og kan ta meg av drift og oppdateringer etterpå."
+        },
+        "hero": {
+          "kicker": "Nettsider for bedrifter i Larvik",
+          "title": "Nettside for bedriften din i Larvik, uten teknisk styr",
+          "subtitle": "Du skal drive bedriften din, ikke tenke på hosting, oppdateringer og sikkerhet. Jeg lager nettsiden og kan ta meg av driften etterpå, så du har én person å kontakte når noe skal endres."
+        },
+        "problems": {
+          "title": "Når nettsiden blir en hodepine",
+          "intro": "Tre vanlige problemer med eldre nettsider, og hvordan jeg løser dem.",
+          "items": [
+            {
+              "title": "Nettsiden er utdatert",
+              "problem": "Gamle tilbud, feil åpningstider og bilder fra flere år tilbake gir et dårlig førsteinntrykk.",
+              "solution": "Med Bedrift-pakken kan du endre innholdet selv, eller la meg gjøre små endringer for deg."
+            },
+            {
+              "title": "Ingen har ansvar for oppdateringer",
+              "problem": "Utdatert programvare kan gjøre nettsiden treg eller usikker.",
+              "solution": "Med Vedlikehold holder jeg nettsiden oppdatert."
+            },
+            {
+              "title": "Du merker ikke når siden er nede",
+              "problem": "Er nettsiden nede, mister du henvendelser uten å vite det.",
+              "solution": "Oppetiden overvåkes, så feil blir oppdaget og rettet."
+            }
+          ]
+        },
+        "details": {
+          "title": "Én person å forholde seg til",
+          "paragraphs": [
+            "Fra den gratis nettsidesjekken til nettsiden er ferdig, snakker du direkte med meg. Det samme gjelder etterpå, når noe skal endres eller oppdateres."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Pakker for en nettside som fortsetter å fungere",
+          "subtitle": "Med Bedrift får du en nettside du kan endre selv. Med Vedlikehold tar jeg meg av hosting, oppdateringer og små endringer.",
+          "ids": [
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      },
+      "skien": {
+        "_todo": "TODO(Joakim): Les gjennom teksten før siden publiseres. Den er skrevet ut fra planen og resten av nettsiden, ikke ut fra fakta du har bekreftet.",
+        "linkLabel": "Skien",
+        "metadata": {
+          "title": "Nettsider i Skien og Telemark",
+          "description": "Webutvikler for bedrifter i Skien og resten av Telemark. Raske nettsider med fast pris, laget for mobil og ferdig på rundt 2 uker."
+        },
+        "hero": {
+          "kicker": "For bedrifter i Skien og resten av Telemark",
+          "title": "Nettsider for bedrifter i Skien og Telemark",
+          "subtitle": "Jeg holder til i Stokke i Vestfold, og lager nettsider for bedrifter i både Vestfold og Telemark. Du får fast pris, en nettside laget for mobil og én person å forholde deg til."
+        },
+        "problems": {
+          "title": "En nettside som er klar på kort tid",
+          "intro": "Tre ting som ofte holder igjen en ny nettside, og hvordan jeg gjør det enkelt.",
+          "items": [
+            {
+              "title": "Det virker dyrt og uoversiktlig",
+              "problem": "Uten fast pris er det vanskelig å vite hva nettsiden ender opp med å koste.",
+              "solution": "Du får et tilbud med fast pris før vi starter."
+            },
+            {
+              "title": "Det tar lang tid",
+              "problem": "Store nettsideprosjekter kan dra ut i måneder.",
+              "solution": "En vanlig nettside er ferdig på rundt 2 uker, og du ser den underveis."
+            },
+            {
+              "title": "Du vet ikke hva du trenger",
+              "problem": "Det er vanskelig å vite hvilke sider og funksjoner nettsiden bør ha.",
+              "solution": "I den gratis nettsidesjekken ser jeg på det du har i dag og gir deg konkrete forslag."
+            }
+          ]
+        },
+        "details": {
+          "title": "Samarbeid i hele Vestfold og Telemark",
+          "paragraphs": [
+            "Det meste av samarbeidet skjer på e-post og telefon, så det spiller liten rolle om bedriften din ligger i Vestfold eller Telemark."
+          ],
+          "points": []
+        },
+        "packages": {
+          "title": "Pakker med fast pris",
+          "subtitle": "Du vet hva nettsiden koster før vi starter, uansett hvor i Telemark bedriften ligger.",
+          "ids": [
+            "start",
+            "bedrift",
+            "vedlikehold"
+          ]
+        }
+      }
+    }
+  },
   "footer": {
     "emailLabel": "E-post",
     "phoneLabel": "Telefon",
