@@ -6,6 +6,8 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { CrossIcon, HamburgerIcon } from "@components/atoms/SvgIcons";
 import type { StaticPathname } from "@i18n/routing";
+import LanguageSwitcher from "@components/ui/header/languageswitcher/LanguageSwitcher";
+import { ThemeSwitch } from "@components/ui/header/themeswitcher/ThemeSwitcher";
 
 export default function HamburgerBar({
   menuItems,
@@ -36,10 +38,10 @@ export default function HamburgerBar({
   }, []);
 
   return (
-    <div className="z-100 flex absolute pr-2 sm:pr-4 lg:pr-8 top-0 right-0 items-center h-full rounded-bl-full md:hidden">
+    <div className="flex items-center md:hidden">
       <button
         type="button"
-        className="block ml-8 duration-200 cursor-pointer hover:scale-110 text-light-violet dark:text-dark-lavender"
+        className="grid w-11 h-11 -mr-2 rounded-full cursor-pointer place-items-center text-light-violet dark:text-dark-lavender hover:bg-light-mist dark:hover:bg-dark-onyx"
         onClick={handleMenuToggle}
         aria-label={t("openMenu")}
         aria-expanded={isOpen}
@@ -57,26 +59,28 @@ export default function HamburgerBar({
         }`}>
         <nav
           aria-label={t("mainNavigation")}
-          className="relative z-100 flex justify-center h-screen bg-light-cloud/98 dark:bg-dark-onyx/98">
+          className="relative z-100 flex flex-col items-center justify-center gap-12 h-dvh bg-light-snow dark:bg-dark-midnight">
           <button
             type="button"
-            className="absolute cursor-pointer top-3 right-3 w-14 h-14 flex items-center justify-center transition rounded-md"
+            className="absolute cursor-pointer top-2 right-2 w-12 h-12 grid place-items-center rounded-full hover:bg-light-mist dark:hover:bg-dark-onyx"
             onClick={handleMenuToggle}
             aria-label={t("closeMenu")}>
             <CrossIcon />
           </button>
-          <div className="flex items-center justify-center w-full h-2/3">
-            <ul className="flex flex-col items-center justify-center w-full gap-8 p-2 pt-4">
-              {menuItems.map((menu) => (
-                <NavItem
-                  onClick={() => setIsOpen(false)}
-                  textSize="text-h4"
-                  key={menu.href}
-                  text={menu.text}
-                  href={menu.href}
-                />
-              ))}
-            </ul>
+          <ul className="flex flex-col items-center gap-6">
+            {menuItems.map((menu) => (
+              <NavItem
+                onClick={() => setIsOpen(false)}
+                textSize="text-h4"
+                key={menu.href}
+                text={menu.text}
+                href={menu.href}
+              />
+            ))}
+          </ul>
+          <div className="flex items-center gap-8">
+            <LanguageSwitcher />
+            <ThemeSwitch />
           </div>
         </nav>
       </div>

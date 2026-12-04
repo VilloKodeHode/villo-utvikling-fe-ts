@@ -14,7 +14,7 @@ export const PackageCards = ({ packages }: { packages: DictionaryContent }) => {
           <li
             key={item.id}
             id={item.id}
-            className="flex flex-col gap-5 p-6 rounded-lg sm:p-8 glass-morphism-panel scroll-mt-8">
+            className="flex flex-col gap-5 p-6 rounded-2xl sm:p-8 glass-morphism-panel scroll-mt-8">
             <div className="grid gap-2">
               <ThemedH3
                 as="h2"

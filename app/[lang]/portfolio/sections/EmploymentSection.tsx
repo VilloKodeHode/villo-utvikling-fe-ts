@@ -11,7 +11,7 @@ export const EmploymentSection = ({ content }: ComponentProps) => {
         {content?.companies.map((company) => (
           <li
             key={company.name + company.jobTitle}
-            className="flex flex-col gap-4 p-6 rounded-lg glass-morphism-panel">
+            className="flex flex-col gap-4 p-6 rounded-2xl glass-morphism-panel">
             {/* The company's name is right below, so the logo is decorative */}
             <div className="grid h-24 p-4 rounded-lg place-items-center bg-light-snow/70 dark:bg-dark-ice/90">
               <Image

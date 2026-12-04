@@ -27,32 +27,52 @@ export const PackagesPreviewSection = ({
       </div>
       {/* Equal columns for any number of packages (landing pages show 2 or 3) */}
       <ul className="grid gap-6 md:grid-flow-col md:auto-cols-fr">
-        {packages.items.map((item) => (
-          <li
-            key={item.id}
-            className="flex flex-col gap-3 p-6 rounded-lg glass-morphism-panel">
-            <ThemedH4
-              as="h3"
-              className="font-bold">
-              {item.name}
-            </ThemedH4>
-            <ThemedP>{item.description}</ThemedP>
-            <dl className="grid gap-1 pt-3 mt-auto border-t border-light-dusk dark:border-dark-shadow text-light-obsidian dark:text-dark-ice">
-              {item.priceOneTime && (
-                <div className="flex justify-between gap-4">
-                  <dt>{packages.priceOneTimeLabel}</dt>
-                  <dd className="font-bold text-right">{item.priceOneTime}</dd>
-                </div>
-              )}
-              {item.priceMonthly && (
-                <div className="flex justify-between gap-4">
-                  <dt>{packages.priceMonthlyLabel}</dt>
-                  <dd className="font-bold text-right">{item.priceMonthly}</dd>
-                </div>
-              )}
-            </dl>
-          </li>
-        ))}
+        {packages.items.map((item) => {
+          // The main price is shown large: the one-time price, or the
+          // monthly price for packages that only have that
+          const prices = [
+            [packages.priceOneTimeLabel, item.priceOneTime],
+            [packages.priceMonthlyLabel, item.priceMonthly],
+          ].filter(([, price]) => price);
+
+          return (
+            <li
+              key={item.id}
+              className="flex flex-col gap-3 p-6 rounded-2xl sm:p-7 glass-morphism-panel">
+              <ThemedH4
+                as="h3"
+                className="font-bold">
+                {item.name}
+              </ThemedH4>
+              <ThemedP className="text-light-charcoal dark:text-dark-glacier">
+                {item.description}
+              </ThemedP>
+              <dl className="grid gap-2 pt-4 mt-auto border-t border-light-cloud dark:border-dark-slate text-light-obsidian dark:text-dark-ice">
+                {prices.map(([label, price], index) =>
+                  index === 0 ? (
+                    <div key={label}>
+                      <dt className="text-sm text-light-charcoal dark:text-dark-glacier">
+                        {label}
+                      </dt>
+                      <dd className="font-bold text-h5 leading-h5 sm:text-h4 sm:leading-h4">
+                        {price}
+                      </dd>
+                    </div>
+                  ) : (
+                    <div
+                      key={label}
+                      className="flex justify-between gap-4 text-sm">
+                      <dt className="text-light-charcoal dark:text-dark-glacier">
+                        {label}
+                      </dt>
+                      <dd className="font-semibold text-right">{price}</dd>
+                    </div>
+                  )
+                )}
+              </dl>
+            </li>
+          );
+        })}
       </ul>
       <Link
         href={content.href}

@@ -1,81 +1,30 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useState, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 
-const subscribe = () => () => {};
-
+// Both icons are always rendered, and CSS (the dark: variant) shows the right
+// one. That way the button is there from the first paint, without waiting for
+// JavaScript to know the theme. next-themes saves the choice in localStorage
+// ("theme"), but only after the visitor clicks.
 export const ThemeSwitch = () => {
   const t = useTranslations("ui");
   const { setTheme, resolvedTheme } = useTheme();
-  const [runAnimation, setRunAnimation] = useState<boolean>(false);
-  // false on the server and during hydration, true after. The theme is only
-  // known in the browser, so the button renders after hydration.
-  const hasMounted = useSyncExternalStore(
-    subscribe,
-    () => true,
-    () => false
-  );
-
-  // next-themes saves the choice in localStorage ("theme"), so it is kept
-  // on the next visit. Nothing is saved until the visitor clicks the button.
-  const toggleTheme = () => {
-    setRunAnimation(true);
-    setTheme(resolvedTheme === "light" ? "dark" : "light");
-  };
-
-  if (!hasMounted) {
-    return null;
-  }
 
   return (
-    // <ThemeSwitchButton onClick={toggleTheme} />
     <button
       aria-label={t("toggleTheme")}
       title={t("toggleTheme")}
       type="button"
-      className="relative cursor-pointer hover:scale-105 transition-all active:scale-90 w-6 h-6 grid-flow-col"
-      onClick={toggleTheme}>
-      <LightModeIcon
-        className={` 
-          ${
-            runAnimation === false
-              ? resolvedTheme === "light"
-                ? "animate-theme-switch-slide-in"
-                : "hidden"
-              : ""
-          }
-           ${
-             runAnimation
-               ? resolvedTheme === "light"
-                 ? "animate-theme-switch-slide-in"
-                 : "animate-theme-switch-slide-out"
-               : ""
-           }
-          pointer-events-none w-8 h-auto absolute top-0`}
-      />
-      <DarkModeIcon
-        className={` 
-          ${
-            runAnimation === false
-              ? resolvedTheme === "dark"
-                ? "animate-theme-switch-slide-in"
-                : "hidden"
-              : ""
-          } ${
-            runAnimation
-              ? resolvedTheme === "dark"
-                ? "animate-theme-switch-slide-in"
-                : "animate-theme-switch-slide-out"
-              : ""
-          } pointer-events-none w-8 h-auto absolute top-0`}
-      />
+      className="grid w-10 h-10 transition-colors rounded-full cursor-pointer place-items-center hover:bg-light-mist dark:hover:bg-dark-onyx"
+      onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}>
+      <LightModeIcon className="col-start-1 row-start-1 w-5! h-5! transition duration-300 dark:scale-0 dark:-rotate-90 dark:opacity-0" />
+      <DarkModeIcon className="col-start-1 row-start-1 w-5! h-5! transition duration-300 scale-0 rotate-90 opacity-0 dark:scale-100 dark:rotate-0 dark:opacity-100" />
     </button>
   );
 };
 
-export const DarkModeIcon = ({ className }) => {
+export const DarkModeIcon = ({ className }: { className?: string }) => {
   return (
     <svg
       className={`w-full h-full ${className}`}
@@ -96,7 +45,7 @@ export const DarkModeIcon = ({ className }) => {
   );
 };
 
-export const LightModeIcon = ({ className }) => {
+export const LightModeIcon = ({ className }: { className?: string }) => {
   return (
     <svg
       className={`w-full h-full ${className}`}

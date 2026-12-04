@@ -1,4 +1,3 @@
-import { Link } from "@i18n/routing";
 import { useTranslations } from "next-intl";
 
 export const GithubLogoLink = () => {
@@ -13,7 +12,7 @@ export const GithubLogoLink = () => {
       className={`transition-all z-40`}>
       <svg
         aria-hidden="true"
-        className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
+        className={`w-6 h-6 fill-light-charcoal dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="201"
         viewBox="0 0 200 201"
@@ -37,7 +36,7 @@ export const LinkedInLogoLink = () => {
       className={`transition-all z-40`}>
       <svg
         aria-hidden="true"
-        className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
+        className={`w-6 h-6 fill-light-charcoal dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="200"
         viewBox="0 0 200 200"
@@ -61,7 +60,7 @@ export const FacebookLogoLink = () => {
       className={`transition-all z-40`}>
       <svg
         aria-hidden="true"
-        className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
+        className={`w-6 h-6 fill-light-charcoal dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
         width="200"
         height="200"
         viewBox="0 0 200 200"
@@ -70,28 +69,5 @@ export const FacebookLogoLink = () => {
         <path d="M189 0H11C8.08262 0 5.28473 1.15893 3.22183 3.22183C1.15893 5.28473 0 8.08262 0 11V189C0 191.917 1.15893 194.715 3.22183 196.778C5.28473 198.841 8.08262 200 11 200H106.8V122.5H80.8V92.5H106.8V70C106.261 64.7176 106.885 59.3813 108.627 54.3654C110.369 49.3495 113.188 44.7755 116.885 40.9641C120.582 37.1528 125.068 34.1964 130.028 32.3024C134.989 30.4083 140.304 29.6225 145.6 30C153.383 29.9463 161.163 30.3469 168.9 31.2V58.2H153C140.4 58.2 138 64.2 138 72.9V92.2H168L164.1 122.2H138V200H189C190.445 200 191.875 199.715 193.21 199.163C194.544 198.61 195.757 197.8 196.778 196.778C197.8 195.757 198.61 194.544 199.163 193.21C199.715 191.875 200 190.445 200 189V11C200 9.55546 199.715 8.12506 199.163 6.79048C198.61 5.4559 197.8 4.24327 196.778 3.22183C195.757 2.20038 194.544 1.39013 193.21 0.837326C191.875 0.284524 190.445 0 189 0Z" />
       </svg>
     </a>
-  );
-};
-
-export const ContactLogoLink = () => {
-  const t = useTranslations("ui");
-  return (
-    <Link
-      aria-label={t("contactPage")}
-      title={t("contactPage")}
-      className="w-fit"
-      href="/contact">
-      <svg
-        aria-hidden="true"
-        className={`w-7 h-7 fill-dark-onyx dark:fill-dark-glacier hover:fill-light-violet dark:hover:fill-dark-lavender mx-auto duration-200 ease-linear hover:scale-105 flex transition-all`}
-        width="267"
-        height="200"
-        viewBox="0 0 267 200"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg">
-        <path d="M253.65 0.0877447C252.513 -0.0292482 251.367 -0.0292482 250.229 0.0877447H16.6042C15.1069 0.110777 13.6195 0.334914 12.182 0.754118L132.749 120.618L253.65 0.0877447Z" />
-        <path d="M265.999 11.666L144.514 132.446C141.387 135.549 137.158 137.291 132.749 137.291C128.34 137.291 124.111 135.549 120.984 132.446L0.584063 12.5823C0.213929 13.9404 0.0176778 15.3398 0 16.7471V183.341C0 187.759 1.75814 191.996 4.88766 195.121C8.01717 198.245 12.2617 200 16.6875 200H250.312C254.738 200 258.983 198.245 262.112 195.121C265.242 191.996 267 187.759 267 183.341V16.7471C266.934 15.0117 266.596 13.2973 265.999 11.666ZM28.1184 183.341H16.5206V171.429L77.1797 111.372L88.9444 123.117L28.1184 183.341ZM250.146 183.341H238.464L177.638 123.117L189.403 111.372L250.062 171.429L250.146 183.341Z" />
-      </svg>
-    </Link>
   );
 };

@@ -13,7 +13,7 @@ export const TestemonialsSection = ({ content }: ComponentProps) => {
         {content?.testimonials.map((testimonial) => (
           <li
             key={testimonial.id}
-            className="p-6 rounded-lg sm:p-8 glass-morphism-panel">
+            className="p-6 rounded-2xl sm:p-8 glass-morphism-panel">
             <figure className="flex flex-col justify-between h-full gap-6">
               <blockquote>
                 <ThemedP className="text-lg italic">

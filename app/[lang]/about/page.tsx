@@ -62,8 +62,10 @@ export default async function AboutPage({ params }: PageProps) {
           alt={content.imageAlt}
           width={800}
           height={1000}
-          priority
-          sizes="(min-width: 768px) 40vw, 100vw"
+          // The largest element on the page, so it loads first
+          loading="eager"
+          fetchPriority="high"
+          sizes="(min-width: 768px) 440px, min(100vw, 448px)"
           className="object-cover object-[50%_20%] w-full max-w-md mx-auto rounded-lg aspect-4/5 md:max-w-none"
         />
       </section>
@@ -76,7 +78,7 @@ export default async function AboutPage({ params }: PageProps) {
           {content.howIWork.items.map((item) => (
             <li
               key={item.title}
-              className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
+              className="grid content-start gap-3 p-6 rounded-2xl glass-morphism-panel">
               <ThemedH4
                 as="h3"
                 className="font-bold">
@@ -109,7 +111,7 @@ export default async function AboutPage({ params }: PageProps) {
           {content.tools.items.map((tool) => (
             <li
               key={tool.name}
-              className="grid content-start gap-3 p-4 rounded-lg sm:p-6 glass-morphism-panel">
+              className="grid content-start gap-3 p-4 rounded-2xl sm:p-6 glass-morphism-panel">
               {/* The tool's name is right below, so the logo is decorative */}
               <div className="grid h-16 rounded-lg place-items-center bg-light-snow/70 dark:bg-dark-ice/90">
                 <Image

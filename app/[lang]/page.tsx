@@ -38,13 +38,19 @@ export default async function Home({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdHtml(faqJsonLd(home.faq.items)) }}
       />
-      <HeroSection content={home.hero} />
+      <HeroSection
+        content={home.hero}
+        showcase={dictionary.caseStudies.items.bavakt.screenshots}
+      />
       <ProblemSection content={home.problems} />
       <PackagesPreviewSection
         content={home.packagesPreview}
         packages={dictionary.packages}
       />
-      <CaseStudyTeaserSection content={home.caseStudy} />
+      <CaseStudyTeaserSection
+        content={home.caseStudy}
+        screenshot={dictionary.caseStudies.items.bavakt.screenshots[2]}
+      />
       <ProcessSection content={home.process} />
       <TestemonialsSection
         content={{ sectionTitle: home.testimonials.title, testimonials }}

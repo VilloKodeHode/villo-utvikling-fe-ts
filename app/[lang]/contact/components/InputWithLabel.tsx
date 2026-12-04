@@ -3,10 +3,10 @@
 import React from "react";
 
 export const fieldStyle =
-  "w-full px-4 py-2 focus:outline-3 outline-offset-[-2.5px] border rounded-lg bg-light-mist text-light-charcoal border-light-charcoal focus:outline-light-violet dark:bg-dark-onyx dark:text-dark-frost dark:border-dark-frost dark:focus:outline-dark-lavender";
+  "w-full px-4 py-2.5 border rounded-xl transition-colors bg-light-paper text-light-obsidian border-light-charcoal/60 placeholder:text-light-charcoal/70 hover:border-light-violet focus:outline-2 focus:outline-offset-0 focus:outline-light-violet focus:border-light-violet dark:bg-dark-midnight dark:text-dark-ice dark:border-dark-twilight/60 dark:placeholder:text-dark-twilight dark:hover:border-dark-lavender dark:focus:outline-dark-lavender dark:focus:border-dark-lavender";
 
 export const labelStyle =
-  "block font-bold mb-2 text-light-charcoal dark:text-dark-frost";
+  "block font-semibold mb-2 text-light-obsidian dark:text-dark-ice";
 
 // Fields are required, unless optionalLabel is given. Then the label
 // shows it, e.g. "Telefon (valgfritt)".

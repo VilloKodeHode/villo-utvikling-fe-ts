@@ -75,12 +75,11 @@
     "openMenu": "Åpne meny",
     "closeMenu": "Lukk meny",
     "toggleTheme": "Bytt mellom lyst og mørkt tema",
-    "settings": "Vis innstillinger",
+    "headerCta": "Gratis nettsidesjekk",
     "chooseLanguage": "Velg språk",
     "languages": { "no": "Norsk", "en": "English" },
     "homeLink": "Villo Utvikling – gå til forsiden",
     "scrollToTop": "Til toppen av siden",
-    "contactPage": "Gå til kontaktskjemaet",
     "stickyCta": "Bestill gratis nettsidesjekk",
     "github": "Joakim Villo på GitHub (åpnes i ny fane)",
     "linkedin": "Joakim Villo på LinkedIn (åpnes i ny fane)",
@@ -781,7 +780,7 @@
           "imageUrl": "/images/companies/bavakt-logo_black-4.svg",
           "href": "https://www.bavakt.no/",
           "completed": false,
-          "projectInfo": "Siste fase av prosjektet",
+          "projectInfo": "Fullført",
           "caseStudy": "bavakt"
         },
         {
@@ -1522,6 +1521,8 @@
     ]
   },
   "footer": {
+    "tagline": "Nettsider for lokale bedrifter i Vestfold og Telemark.",
+    "contactTitle": "Kontakt",
     "emailLabel": "E-post",
     "phoneLabel": "Telefon",
     "addressLabel": "Adresse",

@@ -74,14 +74,20 @@ export default async function LandingPage({ params }: LandingPageProps) {
 
   return (
     <>
-      <HeroSection content={hero} />
+      <HeroSection
+        content={hero}
+        showcase={dictionary.caseStudies.items.bavakt.screenshots}
+      />
       <ProblemSection content={problems} />
       <DetailsSection content={item.details} />
       <PackagesPreviewSection
         content={packagesIntro}
         packages={packages}
       />
-      <CaseStudyTeaserSection content={dictionary.home.caseStudy} />
+      <CaseStudyTeaserSection
+        content={dictionary.home.caseStudy}
+        screenshot={dictionary.caseStudies.items.bavakt.screenshots[2]}
+      />
       <FinalCtaSection content={dictionary.home.finalCta} />
     </>
   );

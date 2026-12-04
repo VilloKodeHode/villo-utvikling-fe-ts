@@ -70,7 +70,7 @@ export const ComparisonTable = ({
         role="region"
         aria-label={content.scrollLabel}
         tabIndex={0}
-        className="overflow-x-auto rounded-lg glass-morphism-panel focus-visible:outline-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender">
+        className="overflow-x-auto rounded-2xl glass-morphism-panel focus-visible:outline-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender">
         <table className="w-full min-w-[560px] border-collapse text-left text-light-obsidian dark:text-dark-ice">
           <caption className="sr-only">{content.caption}</caption>
           <thead>
@@ -116,7 +116,7 @@ export const ComparisonTable = ({
         </table>
       </div>
 
-      <div className="grid gap-2 p-6 rounded-lg glass-morphism-panel">
+      <div className="grid gap-2 p-6 rounded-2xl glass-morphism-panel">
         <ThemedH4
           as="h3"
           className="font-bold">

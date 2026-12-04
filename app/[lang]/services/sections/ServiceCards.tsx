@@ -27,7 +27,7 @@ export const ServiceCards = ({
               pathname: "/services/[service]",
               params: { service: serviceSlugs[card.service][locale] },
             }}
-            className="flex flex-col h-full gap-3 p-6 transition-colors rounded-lg group glass-morphism-panel hover:border-light-violet dark:hover:border-dark-lavender">
+            className="flex flex-col h-full gap-3 p-6 transition-colors rounded-2xl group glass-morphism-panel hover:border-light-violet dark:hover:border-dark-lavender">
             {card.tag && (
               <p className="text-sm font-bold text-light-violet dark:text-dark-lavender">
                 {card.tag}

@@ -79,7 +79,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
             </h1>
             <ThemedPLarge className="max-w-3xl">{item.intro}</ThemedPLarge>
           </div>
-          <dl className="grid grid-cols-2 gap-4 p-6 rounded-lg glass-morphism-panel lg:grid-cols-5">
+          <dl className="grid grid-cols-2 gap-4 p-6 rounded-2xl glass-morphism-panel lg:grid-cols-5">
             {facts.map(([label, value]) => (
               <div key={label}>
                 <dt className="text-sm text-light-charcoal dark:text-dark-glacier">
@@ -143,7 +143,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         <div
           className={`grid gap-6 ${item.problem ? "md:grid-cols-2" : ""}`}>
           {item.problem && (
-            <section className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
+            <section className="grid content-start gap-3 p-6 rounded-2xl glass-morphism-panel">
               <ThemedH3
                 as="h2"
                 className="font-bold">
@@ -152,7 +152,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               <ThemedP>{item.problem}</ThemedP>
             </section>
           )}
-          <section className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
+          <section className="grid content-start gap-3 p-6 rounded-2xl glass-morphism-panel">
             <ThemedH3
               as="h2"
               className="font-bold">
@@ -200,7 +200,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               {content.testimonialTitle}
             </ThemedH3>
             {item.testimonial.quote ? (
-              <figure className="grid gap-4 p-6 rounded-lg sm:p-10 glass-morphism-panel">
+              <figure className="grid gap-4 p-6 rounded-2xl sm:p-10 glass-morphism-panel">
                 <blockquote>
                   <ThemedPLarge className="italic">
                     {item.testimonial.quote}
@@ -212,7 +212,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 </figcaption>
               </figure>
             ) : (
-              <ThemedP className="p-6 italic rounded-lg sm:p-10 glass-morphism-panel">
+              <ThemedP className="p-6 italic rounded-2xl sm:p-10 glass-morphism-panel">
                 {content.testimonialComingSoon}
               </ThemedP>
             )}

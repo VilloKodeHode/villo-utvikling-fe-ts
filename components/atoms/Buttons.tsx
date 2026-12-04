@@ -32,7 +32,7 @@ export function SendCTA({
       type={type}
       onClick={onClick}
       disabled={disabled}
-      className={`button-style-alternative glass-morphism group gap-1 py-3 disabled:opacity-60 disabled:cursor-wait ${className}`}>
+      className={`button-style glass-morphism-button-inverse group disabled:opacity-60 disabled:cursor-wait ${className}`}>
       <>
         {children}
         <SendIcon />
@@ -44,46 +44,40 @@ export function SendCTA({
 // Link styles. These are spans, because they are always placed inside
 // a link, and a button inside a link is invalid HTML.
 
-export function ReadMoreButton({ children, className }: ButtonProps) {
+// A text link with an underline, e.g. "Les mer"
+export function ReadMoreButton({ children, className = "" }: ButtonProps) {
   return (
     <span
-      className={`relative cursor-pointer flex w-fit h-fit justify-center items-center group font-bold uppercase transition-colors duration-200 ease-linear ${className} text-light-ash hover:text-light-violet group-hover:text-light-violet dark:text-dark-frost dark:hover:text-dark-lavender dark:group-hover:text-dark-lavender
-       text-p leading-p`}>
+      className={`inline-flex items-center gap-1 w-fit font-semibold underline decoration-2 underline-offset-[6px] transition-colors duration-200 text-light-obsidian decoration-light-fog hover:text-light-violet hover:decoration-light-violet group-hover:text-light-violet group-hover:decoration-light-violet dark:text-dark-ice dark:decoration-dark-shadow dark:hover:text-dark-lavender dark:hover:decoration-dark-lavender dark:group-hover:text-dark-lavender dark:group-hover:decoration-dark-lavender ${className}`}>
       {children}
-      <span
-        className={`absolute w-full h-[1px] py-[1px] bottom-0
-bg-light-ash group-hover:bg-light-violet
-dark:bg-dark-frost dark:group-hover:bg-dark-lavender
-          `}
-      />
     </span>
   );
 }
 
-export function ArrowCTA({ children, className }: ButtonProps) {
+// Secondary button with an arrow
+export function ArrowCTA({ children, className = "" }: ButtonProps) {
   return (
-    <span
-      className={`relative pr-12 group xl:w-fit origin-center glass-morphism-button button-style ${className}`}>
+    <span className={`group button-style glass-morphism-button ${className}`}>
       {children}
       <ArrowRightIcon />
     </span>
   );
 }
 
-export function ExternalCTA({ children, className }: ButtonProps) {
+// Secondary button for links that open another site
+export function ExternalCTA({ children, className = "" }: ButtonProps) {
   return (
-    <span
-      className={`relative pr-12 group xl:w-fit origin-center glass-morphism-button button-style ${className}`}>
+    <span className={`group button-style glass-morphism-button ${className}`}>
       {children}
       <ExternalLinkIcon />
     </span>
   );
 }
 
-export const CTAButton = ({ children, className }: ButtonProps) => {
+// Primary button
+export const CTAButton = ({ children, className = "" }: ButtonProps) => {
   return (
-    <span
-      className={`group xl:w-fit ${className} glass-morphism-button-inverse button-style`}>
+    <span className={`group button-style glass-morphism-button-inverse ${className}`}>
       {children}
     </span>
   );

@@ -81,7 +81,10 @@ export default async function ServicePage({ params }: DynamicPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdHtml(faqJsonLd(item.faq.items)) }}
       />
-      <HeroSection content={hero} />
+      <HeroSection
+        content={hero}
+        showcase={dictionary.caseStudies.items.bavakt.screenshots}
+      />
       <ProblemSection content={problems} />
       <DetailsSection content={item.details} />
       <PackagesPreviewSection

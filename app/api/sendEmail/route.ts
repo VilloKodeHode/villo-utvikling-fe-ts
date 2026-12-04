@@ -10,7 +10,10 @@ const resend = process.env.RESEND_API_KEY
   : null;
 
 const from = "Villo Utvikling <contact@villoutvikling.com>";
+// The public business address (shown on the site, used as reply-to)
 const ownerEmail = no.business.email;
+// Where new requests are delivered: the private inbox, if set
+const inboxEmail = process.env.FORWARD_TO_EMAIL || ownerEmail;
 
 // Visitor input goes into an HTML email, so it must be escaped
 const escapeHtml = (text: string) =>
@@ -119,7 +122,7 @@ export async function POST(req: Request) {
     // Resend returns { error } instead of throwing when sending fails
     const { data, error } = await resend.emails.send({
       from,
-      to: ownerEmail,
+      to: inboxEmail,
       subject: `Website check: ${oneLine(business)} (${oneLine(name)})`,
       replyTo: email.trim(),
       text: `${fields.map(([label, value]) => `${label}: ${value}`).join("\n")}\n\nMessage:\n${message.trim()}`,

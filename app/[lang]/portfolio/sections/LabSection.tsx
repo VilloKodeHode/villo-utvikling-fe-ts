@@ -15,7 +15,7 @@ export const LabSection = ({ content }: ComponentProps) => {
         {content?.projects.map((project) => (
           <li
             key={project.name}
-            className="flex flex-col gap-3 p-6 rounded-lg glass-morphism-panel">
+            className="flex flex-col gap-3 p-6 rounded-2xl glass-morphism-panel">
             {/* The project's name is right below, so the screenshot is decorative */}
             {project.image && (
               <Image

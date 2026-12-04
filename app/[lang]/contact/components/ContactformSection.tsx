@@ -92,7 +92,7 @@ export const ContactformSection = ({
     return (
       <section
         aria-live="polite"
-        className="grid gap-6 p-6 text-center rounded-lg sm:p-10 justify-items-center glass-morphism-panel">
+        className="grid gap-6 p-6 text-center rounded-2xl sm:p-10 justify-items-center glass-morphism-panel">
         <h2
           ref={thankYouHeading}
           tabIndex={-1}
@@ -118,7 +118,7 @@ export const ContactformSection = ({
   }
 
   return (
-    <section className="grid gap-6 p-6 rounded-lg sm:p-8 glass-morphism-panel">
+    <section className="grid gap-6 p-6 rounded-2xl sm:p-8 glass-morphism-panel">
       <div className="grid gap-2">
         <ThemedH3
           as="h2"
@@ -265,11 +265,7 @@ export const ContactformSection = ({
           type="submit"
           disabled={status === "sending"}
           className="sm:col-span-2 justify-self-start">
-          <ThemedP>
-            {status === "sending"
-              ? content.sendingButton
-              : content.submitButton}
-          </ThemedP>
+          {status === "sending" ? content.sendingButton : content.submitButton}
         </SendCTA>
       </form>
     </section>

@@ -5,9 +5,7 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import { AppUserProvider } from "@contexts/UserContext";
 import { NavBar } from "@components/ui/navigation/navbar/NavBar";
-import { Header } from "@components/ui/header/Header";
 import Footer from "@components/ui/footer/Footer";
-import { FloatingUtilsBar } from "@components/ui/header/floatingUtilBar/FloatingUtilBar";
 import { ScrollToTopButton } from "@components/atoms/ScrollToTopButton";
 import { StickyCta } from "@components/ui/stickycta/StickyCta";
 import { ClickTracker } from "@components/analytics/ClickTracker";
@@ -79,8 +77,6 @@ export default async function RootLayout({ children, params }: RootProps) {
               className="fixed inset-0 -z-10 pointer-events-none md:hidden star-background [--star:var(--color-light-dusk)] dark:[--star:var(--color-dark-frost)]"
             />
             <DeferredCosmos />
-            <Header />
-            <FloatingUtilsBar />
             <NavBar content={dictionary.menu_items} />
 
             <main

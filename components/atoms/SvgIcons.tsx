@@ -2,10 +2,7 @@ export const ArrowRightIcon = () => {
   return (
     <svg
       aria-hidden="true"
-      className={`
-            fill-light-ash group-hover:fill-light-snow
-            dark:fill-dark-frost
-        group-hover:rotate-[360deg] absolute inline-block w-5 h-5 m-auto ml-1 transition-all duration-200 right-4 opacity-90 group-hover:ml-2 group-hover:w-7 group-hover:h-7`}
+      className="w-4 h-4 shrink-0 fill-current transition-transform duration-200 group-hover:translate-x-1"
       width="265"
       height="200"
       viewBox="0 0 265 200"
@@ -19,9 +16,7 @@ export const ExternalLinkIcon = () => {
   return (
     <svg
       aria-hidden="true"
-      className={`
-        fill-light-ash group-hover:fill-light-snow dark:fill-dark-frost absolute inline-block w-5 h-5 m-auto ml-1 
-        transition-all duration-200 right-4 opacity-90 group-hover:w-6 group-hover:h-6 group-hover:-translate-y-1 group-hover:translate-x-1`}
+      className="w-4 h-4 shrink-0 fill-current transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
       width="200"
       height="200"
       viewBox="0 0 200 200"
@@ -36,8 +31,7 @@ export const SendIcon = () => {
   return (
     <svg
       aria-hidden="true"
-      className="inline-block w-5 h-5 m-auto ml-1 transition-all duration-200 opacity-70 group-hover:rotate-[405deg] group-hover:opacity-100 group-hover:ml-2 group-hover:w-5 group-hover:h-5 group-hover:animate-pulse stroke-light-ash
-            dark:stroke-dark-frost"
+      className="w-4 h-4 shrink-0 stroke-current transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
       width="218"
       height="218"
       viewBox="0 0 218 218"
@@ -53,42 +47,11 @@ export const SendIcon = () => {
   );
 };
 
-export const SettingIcon = () => {
-  return (
-    <svg
-      aria-hidden="true"
-      className={`transition-all stroke-3 cursor-pointer h-[32px] md:h-[46px] flex w-fit stroke-light-obsidian fill-light-charcoal/80 hover:fill-light-charcoal/100 dark:stroke-dark-ice dark:fill-dark-glacier/70 dark:hover:fill-dark-glacier/100 duration-300`}
-      width="200"
-      height="200"
-      viewBox="0 0 200 200"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg">
-      <g clipPath="url(#clip0_961_87)">
-        <path d="M80.3457 100C80.3457 88.9733 89.1457 80 99.9857 80C110.826 80 119.626 88.9733 119.626 100C119.626 111.027 110.826 120 99.9857 120C89.1457 120 80.3457 111.027 80.3457 100Z" />
-        <path
-          fillRule="evenodd"
-          clipRule="evenodd"
-          d="M74.24 0H125.707L127.893 11.16V11.2L131.493 29C136.6 31.2933 141.36 34.1467 145.733 37.36L163.667 31.2533L174.28 27.9067L179.84 37.6L194.333 62.32L200 72.2267L191.56 79.7333L178.107 91.3867C178.533 94.0133 178.92 96.96 178.92 100C178.92 103.04 178.52 106 178.12 108.613L191.613 120.32L200 127.773L194.293 137.747L179.84 162.4L174.28 172.133L163.52 168.693L145.733 162.64C141.288 165.91 136.516 168.712 131.493 171L127.893 188.8V188.84L125.733 200H74.2667L72.0933 188.813L68.4933 171C63.471 168.712 58.6989 165.91 54.2533 162.64L36.3467 168.733L25.6933 172.133L20.16 162.4L5.65333 137.667L0 127.773L8.42667 120.267L21.8667 108.6C21.3679 105.76 21.1004 102.884 21.0667 100C21.0667 96.9733 21.4667 94 21.88 91.4L8.36 79.6667L0 72.24L5.68 62.2667L20.1467 37.6L25.68 27.8933L36.4533 31.3067L54.24 37.36C58.6856 34.0896 63.4577 31.288 68.48 29L72.08 11.1733L74.24 0ZM100 66.6667C81.92 66.6667 67.2667 81.6 67.2667 100C67.2667 118.4 81.9333 133.333 99.9867 133.333C118.04 133.333 132.707 118.4 132.707 100C132.707 81.6 118.04 66.6667 100 66.6667Z"
-        />
-      </g>
-      <defs>
-        <clipPath id="clip0_961_87">
-          <rect
-            width="200"
-            height="200"
-            fill="white"
-          />
-        </clipPath>
-      </defs>
-    </svg>
-  );
-};
-
 export const CrossIcon = () => {
   return (
     <svg
       aria-hidden="true"
-      className={`fill-light-violet dark:fill-dark-lavender hover:opacity-70 transition duration-500 w-10 h-10`}
+      className={`fill-light-violet dark:fill-dark-lavender w-7 h-7`}
       width="200"
       height="200"
       viewBox="0 0 200 200"
@@ -103,7 +66,7 @@ export const HamburgerIcon = () => {
   return (
     <svg
       aria-hidden="true"
-      className="h-10 w-10 stroke-light-violet dark:stroke-dark-lavender"
+      className="h-7 w-7 stroke-light-violet dark:stroke-dark-lavender"
       width="283"
       height="220"
       viewBox="0 0 283 220"

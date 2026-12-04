@@ -21,7 +21,7 @@ export const ProblemSection = ({ content }: ComponentProps) => {
         {content?.items.map((item) => (
           <li
             key={item.title}
-            className="grid content-start gap-3 p-6 rounded-lg glass-morphism-panel">
+            className="grid content-start gap-3 p-6 rounded-2xl glass-morphism-panel">
             <ThemedH4
               as="h3"
               className="font-bold">

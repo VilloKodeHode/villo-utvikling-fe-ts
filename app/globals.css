@@ -25,6 +25,7 @@
   --color-dark-frost: oklch(93% 0.04 290);
   --color-dark-ice: oklch(97% 0.02 290);
 
+  --color-light-paper: oklch(99.3% 0.006 290);
   --color-light-violet: oklch(50% 0.3 290);
   --color-light-lavender: oklch(70% 0.2 290);
   --color-light-snow: oklch(96% 0.03 290);
@@ -74,277 +75,14 @@
   --leading-base: 1.375rem;
   --leading-sm: 1.25rem;
   --leading-xs: 1.125rem;
-
-  --font-Roboto: Roboto, sans-serif;
-  --font-Lato: Lato, sans-serif;
-
-  --animate-rotate-left: rotateLeft ease-in 1s alternate;
-  --animate-rotate-right: rotateRight ease-in 1s alternate;
-  --animate-rotate-left-logo: rotateLeft linear 160s alternate infinite;
-  --animate-rotate-right-logo: rotateRight ease-in-out 15s alternate infinite;
-  --animate-tools-slide-in: toolsSlideIn 0.5s ease-in-out forwards;
-  --animate-tools-slide-out: toolsSlideOut 0.5s ease-in-out forwards;
-  --animate-theme-switch-slide-in: themeInAnimation 0.5s ease-in-out forwards;
-  --animate-theme-switch-slide-out: themeOutAnimation 0.5s ease-in-out forwards;
-  --animate-slide-in-from-top: slideDown 0.5s ease-in-out;
-  --animate-slide-in-from-bottom: slideUp 0.5s ease-in-out forwards;
-  --animate-appear: appear 0.5s ease-in-out;
+  /* The 3D background fades in when it has loaded */
   --animate-cosmos-appear: appear 2s ease-in-out;
-  --animate-page-appear-right: slideInRight 0.6s ease-in-out forwards;
-  --animate-page-appear-left: slideInLeft 0.3s ease-in-out;
-  --animate-cog-spin: cogSpin 10s cubic-bezier(0, 1.6, 0.68, 1.1) infinite
-    forwards;
-  --animate-return-cog-spin: rotateLeft 0.5s ease-out forwards;
-  --animate-out-cog-spin: rotateRight 0.5s ease-out forwards;
-  --animate-blur-in-out: blurInOut 0.3s ease-in-out forwards;
-  --animate-blur-in-out-heavy: blurInOutHeavy 0.3s ease-in-out forwards;
-
-  @keyframes filler {
-  }
-
-  @keyframes slideRight {
-    0% {
-      translate: -100%;
-      opacity: 0%;
-    }
-    100% {
-      translate: 0%;
-      opacity: 100%;
-    }
-  }
-  @keyframes slideLeft {
-    0% {
-      translate: 100%;
-      opacity: 0%;
-    }
-    100% {
-      translate: 0%;
-      opacity: 100%;
-    }
-  }
-  @keyframes slideUp {
-    0% {
-      transform: translateY(0%);
-      opacity: 100%;
-    }
-    100% {
-      translate: translateY(100%);
-      opacity: 0%;
-    }
-  }
-  @keyframes slideDown {
-    0% {
-      transform: translateY(-100%);
-      opacity: 0%;
-    }
-    100% {
-      translate: translateY(0%);
-      opacity: 100%;
-    }
-  }
   @keyframes appear {
     0% {
       opacity: 0%;
     }
     100% {
       opacity: 100%;
-    }
-  }
-  @keyframes themeInAnimation {
-    0% {
-      translate: -100%;
-      scale: 0;
-      opacity: 0%;
-      display: hidden;
-    }
-    100% {
-      translate: -0%;
-      scale: 1;
-      opacity: 100%;
-      display: block;
-    }
-  }
-  @keyframes themeOutAnimation {
-    0% {
-      translate: -0%;
-      scale: 1;
-      opacity: 100%;
-      display: hidden;
-    }
-    100% {
-      translate: -100%;
-      scale: 0;
-      opacity: 0%;
-      display: block;
-    }
-  }
-  @keyframes slideInRight {
-    0% {
-      translate: -100%;
-      opacity: 0%;
-      display: hidden;
-    }
-    100% {
-      translate: -0%;
-      opacity: 100%;
-      display: block;
-    }
-  }
-  @keyframes slideInLeft {
-    0% {
-      translate: 100%;
-      opacity: 0%;
-      display: hidden;
-    }
-    100% {
-      translate: 0%;
-      opacity: 100%;
-      display: block;
-    }
-  }
-  @keyframes slideOutRight {
-    0% {
-      translate: -0%;
-      opacity: 100%;
-      display: hidden;
-    }
-    100% {
-      translate: -100%;
-      opacity: 0%;
-    }
-  }
-  @keyframes slideOutLeft {
-    0% {
-      translate: 0%;
-      opacity: 100%;
-      display: hidden;
-    }
-    100% {
-      translate: 50%;
-      opacity: 0%;
-      display: block;
-    }
-  }
-  @keyframes toolsSlideIn {
-    0% {
-      translate: 0% -280%;
-      display: hidden;
-    }
-    100% {
-      translate: 0% 0%;
-      display: fixed;
-    }
-  }
-  @keyframes toolsSlideOut {
-    0% {
-      translate: 0% 0%;
-      display: fixed;
-    }
-    100% {
-      translate: -200% 0%;
-      display: hidden;
-    }
-  }
-  @keyframes scroll {
-    0% {
-      transform: translateX(0);
-    }
-    100% {
-      transform: translateX(-100%);
-    }
-  }
-  @keyframes reverseScroll {
-    0% {
-      transform: translateX(-100%);
-    }
-    100% {
-      transform: translateX(0);
-    }
-  }
-  @keyframes fadeIn {
-    0% {
-      opacity: 0;
-    }
-    100% {
-      opacity: 100%;
-    }
-  }
-  @keyframes rotateLeft {
-    0% {
-      transform: rotate(0deg);
-    }
-    100% {
-      transform: rotate(-360deg);
-    }
-  }
-  @keyframes rotateRight {
-    0% {
-      transform: rotate(0deg);
-    }
-    100% {
-      transform: rotate(360deg);
-    }
-  }
-  @keyframes cogSpin {
-    0% {
-      transform: rotate(0deg);
-    }
-    10% {
-      transform: rotate(36deg);
-    }
-    20% {
-      transform: rotate(72deg);
-    }
-    30% {
-      transform: rotate(108deg);
-    }
-    40% {
-      transform: rotate(144deg);
-    }
-    50% {
-      transform: rotate(180deg);
-    }
-    60% {
-      transform: rotate(216deg);
-    }
-    70% {
-      transform: rotate(252deg);
-    }
-    80% {
-      transform: rotate(288deg);
-    }
-    90% {
-      transform: rotate(324deg);
-    }
-    100% {
-      transform: rotate(360deg);
-    }
-  }
-
-  @keyframes blurInOut {
-    0% {
-      filter: blur(10px);
-    }
-    100% {
-      filter: blur(0px);
-    }
-  }
-
-  @keyframes blurInOut {
-    0% {
-      filter: blur(10px);
-    }
-    100% {
-      filter: blur(0px);
-    }
-  }
-
-  @keyframes blurInOutHeavy {
-    0% {
-      filter: blur(15px);
-    }
-    100% {
-      filter: blur(0px);
     }
   }
 }
@@ -400,70 +138,55 @@
   }
 }
 
-@layer utilities {
-  @tailwind;
-}
-
-@layer utilities {
-  :root {
-    --background: #ffffff;
-    --foreground: #171717;
+@layer components {
+  /* Buttons. Links wrap these in a <span>, so the look lives in classes. */
+  .button-style {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5
+           text-p leading-p font-semibold cursor-pointer
+           transition duration-200 ease-out active:translate-y-px;
   }
 
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background: #0a0a0a;
-      --foreground: #ededed;
-    }
+  .button-style-alternative {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5
+           text-sm leading-sm font-semibold cursor-pointer
+           transition duration-200 ease-out active:translate-y-px;
   }
 
-  @layer components {
-    /* @tailwind; */
-    .button-style {
-      @apply sm:text-p text-sm sm:leading-p leading-sm rounded-full transition duration-200 ease-linear hover:scale-[1.05] active:scale-95 px-6 py-4 font-bold uppercase shadow-lg cursor-pointer flex justify-center items-center;
-    }
-
-    .button-style-alternative {
-      @apply text-p0 leading-p0 rounded-full transition duration-200 ease-linear hover:scale-[1.05] active:scale-95 px-4 py-2 font-bold uppercase shadow-lg cursor-pointer flex justify-center items-center;
-    }
-
-    .glass-morphism {
-      @apply bg-light-cloud/50 hover:bg-light-mist/60 
-             border border-light-dusk 
-             dark:bg-dark-onyx/50 dark:hover:bg-dark-shadow/60 
-             dark:border-dark-shadow backdrop-blur-[2px];
-    }
-
-    .glass-morphism-ui {
-      @apply bg-light-mist/50 transition duration-200
-             dark:bg-dark-onyx/50 backdrop-blur-sm;
-    }
-
-    .glass-morphism-panel {
-      @apply bg-light-cloud/50 border border-light-dusk
-             dark:bg-dark-onyx/50 dark:border-dark-shadow backdrop-blur-[2px];
-    }
-
-    .glass-morphism-tool_bar {
-      @apply bg-light-cloud/50 hover:bg-light-mist/60 backdrop-blur-sm
-             border border-light-dusk border-b-2 border-l-0 dark:bg-dark-onyx/50 dark:hover:bg-dark-shadow/60 dark:border-dark-shadow
-             rounded-r-4xl p-3 pr-5;
-    }
-
-    .glass-morphism-button {
-      @apply bg-light-snow text-light-ash hover:bg-light-violet hover:text-light-snow outline outline-light-dusk hover:outline-hidden dark:bg-dark-onyx/70 dark:text-dark-frost dark:hover:bg-dark-lavender/90  dark:outline-dark-shadow backdrop-blur-sm;
-    }
-
-    .glass-morphism-button-inverse {
-      @apply bg-light-violet text-light-snow hover:bg-light-snow hover:text-light-ash outline-light-dusk hover:outline
-             dark:bg-dark-lavender/90 dark:text-dark-midnight dark:hover:bg-dark-onyx/70 dark:hover:text-dark-ice
-             dark:outline-dark-shadow backdrop-blur-sm;
-    }
+  /* Secondary button: a light surface with a border */
+  .glass-morphism,
+  .glass-morphism-button {
+    @apply bg-light-paper text-light-obsidian border border-light-cloud shadow-sm
+           hover:border-light-violet hover:text-light-violet
+           dark:bg-dark-onyx dark:text-dark-ice dark:border-dark-shadow
+           dark:hover:border-dark-lavender dark:hover:text-dark-lavender;
   }
 
-  body {
-    color: var(--foreground);
-    background: var(--background);
-    font-family: Arial, Helvetica, sans-serif;
+  /* Primary button: filled violet */
+  .glass-morphism-button-inverse {
+    @apply bg-light-violet text-light-paper shadow-md shadow-light-violet/25
+           hover:bg-dark-deep-violet hover:shadow-lg hover:shadow-light-violet/30
+           dark:bg-dark-lavender dark:text-dark-midnight dark:shadow-none
+           dark:hover:bg-dark-glacier;
+  }
+
+  /* Header, footer and the mobile CTA bar */
+  .glass-morphism-ui {
+    @apply bg-light-snow/80 backdrop-blur-md
+           dark:bg-dark-midnight/80;
+  }
+
+  /* Cards and panels: a slightly raised surface */
+  .glass-morphism-panel {
+    @apply bg-light-paper/85 border border-light-cloud
+           shadow-[0_1px_2px_oklch(50%_0.1_290/0.05),0_12px_32px_-16px_oklch(50%_0.2_290/0.25)]
+           dark:bg-dark-onyx/70 dark:border-dark-slate dark:shadow-none
+           backdrop-blur-[2px];
+  }
+
+  /* A full-width tinted band behind a section, for rhythm on long pages */
+  .section-band {
+    @apply w-screen flex justify-center px-4 py-16 sm:px-6 sm:py-24 lg:px-12
+           bg-light-mist/70 border-y border-light-cloud/70
+           dark:bg-dark-onyx/40 dark:border-dark-slate/60;
   }
 }

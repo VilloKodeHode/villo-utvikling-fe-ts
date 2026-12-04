@@ -9,10 +9,10 @@ const LogoComponent = () => {
     <Link
       aria-label={t("homeLink")}
       href="/"
-      className="relative hover:scale-105 duration-1000 group mt-4">
+      className="relative block w-fit mr-6 shrink-0 group">
       <LogoText />
-      <LogoIconLeft className="h-20 -right-1 -top-5" />
-      <LogoIconRight className="h-20 -right-7.5 -top-5" />
+      <LogoIconLeft className="h-13 -right-0.5 -top-3" />
+      <LogoIconRight className="h-13 -right-5 -top-3" />
     </Link>
   );
 };

@@ -13,8 +13,8 @@ export const FaqSection = ({ content }: ComponentProps) => {
         {content?.items.map((item) => (
           <details
             key={item.question}
-            className="rounded-lg group glass-morphism-panel">
-            <summary className="flex items-center justify-between gap-4 p-5 font-bold rounded-lg cursor-pointer list-none [&::-webkit-details-marker]:hidden text-light-obsidian dark:text-dark-ice hover:text-light-violet dark:hover:text-dark-lavender focus-visible:outline-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender">
+            className="rounded-2xl group glass-morphism-panel">
+            <summary className="flex items-center justify-between gap-4 p-5 font-bold rounded-2xl cursor-pointer list-none [&::-webkit-details-marker]:hidden text-light-obsidian dark:text-dark-ice hover:text-light-violet dark:hover:text-dark-lavender focus-visible:outline-2 focus-visible:outline-light-violet dark:focus-visible:outline-dark-lavender">
               {item.question}
               <ChevronDownIcon className="transition-transform group-open:rotate-180" />
             </summary>

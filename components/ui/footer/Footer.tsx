@@ -1,8 +1,7 @@
-import { ThemedP } from "@components/atoms/ThemedText";
 import type { DictionaryContent } from "@app-types/PageProps";
 import { Link, landingSlugs, type Locale } from "@i18n/routing";
+import LogoComponent from "@components/atoms/Logo";
 import {
-  ContactLogoLink,
   FacebookLogoLink,
   GithubLogoLink,
   LinkedInLogoLink,
@@ -21,59 +20,55 @@ export default function Footer({
 }) {
   const year = new Date().getFullYear();
   const linkStyle =
-    "underline-offset-4 hover:underline hover:text-light-violet dark:hover:text-dark-lavender";
+    "text-light-charcoal dark:text-dark-glacier underline-offset-4 hover:underline hover:text-light-violet dark:hover:text-dark-lavender";
+  const headingStyle =
+    "mb-3 text-sm font-bold tracking-wide uppercase text-light-obsidian dark:text-dark-ice";
 
   return (
-    <footer
-      className={`z-1 relative py-24 sm:px-6 lg:px-12 px-4
-       glass-morphism-ui`}>
-      <div className="absolute w-0 left-0 top-0 h-0.5 duration-1000 transition-[width] dark:w-full bg-dark-slate" />
-      <div className="absolute w-full right-0 top-0 h-0.5 duration-1000 transition-[width] dark:w-0 bg-light-cloud" />
-      <div className="flex flex-col items-center justify-center w-full gap-4 sm:justify-between sm:flex-row">
-        <div
-          className={`flex flex-col gap-2
-            text-light-snow dark:text-dark-ice
-          `}>
+    <footer className="relative z-1 border-t bg-light-mist/70 border-light-cloud dark:bg-dark-onyx/50 dark:border-dark-slate">
+      <div className="grid gap-10 px-4 py-14 mx-auto max-w-6xl sm:px-6 sm:py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr]">
+        <div className="grid content-start gap-5">
+          <LogoComponent />
+          <p className="max-w-xs text-light-charcoal dark:text-dark-glacier">
+            {content.tagline}
+          </p>
           <div className="flex gap-4">
-            <ContactLogoLink />
             <LinkedInLogoLink />
             <GithubLogoLink />
             <FacebookLogoLink />
           </div>
-          <address className="not-italic flex flex-col gap-2">
-            <ThemedP>
-              {content.emailLabel}:{" "}
-              <a
-                className={linkStyle}
-                href={`mailto:${business.email}`}>
-                {business.email}
-              </a>
-            </ThemedP>
-            <ThemedP>
-              {content.phoneLabel}:{" "}
-              <a
-                className={linkStyle}
-                href={`tel:${business.phone}`}>
-                {business.phoneDisplay}
-              </a>
-            </ThemedP>
-            <ThemedP>
-              {content.addressLabel}: {business.streetAddress},{" "}
+        </div>
+
+        <div>
+          <h2 className={headingStyle}>{content.contactTitle}</h2>
+          <address className="grid gap-2 not-italic">
+            <a
+              className={linkStyle}
+              href={`mailto:${business.email}`}
+              aria-label={`${content.emailLabel}: ${business.email}`}>
+              {business.email}
+            </a>
+            <a
+              className={linkStyle}
+              href={`tel:${business.phone}`}
+              aria-label={`${content.phoneLabel}: ${business.phoneDisplay}`}>
+              {business.phoneDisplay}
+            </a>
+            <p className="text-light-charcoal dark:text-dark-glacier">
+              {business.streetAddress}
+              <br />
               {business.postalCode} {business.locality}
-            </ThemedP>
+            </p>
           </address>
         </div>
+
         {/* Links to the local landing pages for industries and places */}
         <nav
           aria-label={landingPages.footerNavLabel}
-          className="flex gap-12">
+          className="grid grid-cols-2 gap-8">
           {landingPages.groups.map((group) => (
-            <div
-              key={group.title}
-              className="grid content-start gap-2">
-              <p className="font-bold text-light-obsidian dark:text-dark-ice">
-                {group.title}
-              </p>
+            <div key={group.title}>
+              <h2 className={headingStyle}>{group.title}</h2>
               <ul className="grid gap-2">
                 {group.items.map((key: string) => (
                   <li key={key}>
@@ -82,7 +77,7 @@ export default function Footer({
                         pathname: "/[landing]",
                         params: { landing: landingSlugs[key][lang] },
                       }}
-                      className={`text-light-charcoal dark:text-dark-frost ${linkStyle}`}>
+                      className={linkStyle}>
                       {landingPages.items[key].linkLabel}
                     </Link>
                   </li>
@@ -91,18 +86,16 @@ export default function Footer({
             </div>
           ))}
         </nav>
-        <div
-          className={`flex items-center text-center
-            text-light-ash dark:text-white
-          `}>
-          <div className="grid gap-2">
-            <p className="text-h4">{`© ${year} ${business.name}`}</p>
-            <Link
-              href="/privacy"
-              className={`text-light-charcoal dark:text-dark-frost ${linkStyle}`}>
-              {content.privacyLink}
-            </Link>
-          </div>
+      </div>
+
+      <div className="border-t border-light-cloud dark:border-dark-slate">
+        <div className="flex flex-wrap items-center justify-between gap-4 px-4 py-6 mx-auto text-sm max-w-6xl sm:px-6 text-light-charcoal dark:text-dark-glacier">
+          <p>{`© ${year} ${business.name}`}</p>
+          <Link
+            href="/privacy"
+            className={linkStyle}>
+            {content.privacyLink}
+          </Link>
         </div>
       </div>
     </footer>

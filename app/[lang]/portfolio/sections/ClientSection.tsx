@@ -12,7 +12,7 @@ export const ClientsSection = ({ content }: ComponentProps) => {
         {content?.projects.map((project) => (
           <li
             key={project.name}
-            className="flex flex-col gap-4 p-6 rounded-lg glass-morphism-panel">
+            className="flex flex-col gap-4 p-6 rounded-2xl glass-morphism-panel">
             <div className="grid h-32 p-4 rounded-lg place-items-center bg-light-snow/70 dark:bg-dark-midnight/50">
               <Image
                 src={project.imageUrl}
@@ -31,7 +31,7 @@ export const ClientsSection = ({ content }: ComponentProps) => {
               {project.name}
             </ThemedH4>
             <ThemedP className="grow">{project.jobDone}</ThemedP>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-2">
               {project.caseStudy && (
                 <Link
                   href={{
@@ -39,7 +39,7 @@ export const ClientsSection = ({ content }: ComponentProps) => {
                     params: { slug: project.caseStudy },
                   }}
                   className="rounded-full">
-                  <ArrowCTA>{content.readCaseStudy}</ArrowCTA>
+                  <ArrowCTA className="px-5!">{content.readCaseStudy}</ArrowCTA>
                 </Link>
               )}
               <a
@@ -47,7 +47,7 @@ export const ClientsSection = ({ content }: ComponentProps) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full">
-                <ExternalCTA>
+                <ExternalCTA className="px-5!">
                   {content.visitSite}
                   <span className="sr-only"> ({content.newTab})</span>
                 </ExternalCTA>

@@ -33,7 +33,10 @@ export default async function PortfolioPage({ params }: PageProps) {
         title={content.title}
         intro={content.description}
       />
-      <CaseStudyTeaserSection content={dictionary.home.caseStudy} />
+      <CaseStudyTeaserSection
+        content={dictionary.home.caseStudy}
+        screenshot={dictionary.caseStudies.items.bavakt.screenshots[2]}
+      />
       <ClientsSection content={content.customer_projects} />
       <TestemonialsSection content={content.testimonials} />
       <EmploymentSection content={content.employment} />

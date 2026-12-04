@@ -2,7 +2,7 @@
 export const LogoIconLeft = ({className}) => {
   return (
     <svg
-      className={`-z-10 absolute w-fit lg:p-1 group-hover:-rotate-360 ease-out origin-center duration-1000 ${className}`}
+      className={`-z-10 absolute w-fit group-hover:-rotate-360 ease-out origin-center duration-1000 ${className}`}
       width="239"
       height="239"
       viewBox="0 0 239 239"
@@ -20,7 +20,7 @@ export const LogoIconLeft = ({className}) => {
 export const LogoIconRight = ({className}) => {
   return (
     <svg
-      className={`z-20 w-fit absolute lg:p-1 ease-out group-hover:-rotate-360 duration-1000 ${className}`}
+      className={`z-20 w-fit absolute ease-out group-hover:-rotate-360 duration-1000 ${className}`}
       width="239"
       height="239"
       viewBox="0 0 239 239"
@@ -38,7 +38,7 @@ export const LogoIconRight = ({className}) => {
 export const LogoText = () => {
   return (
     <svg
-    className="z-20 h-16 lg:p-1 w-fit animate-page-appear-right duration-1000"
+    className="z-20 h-10 w-fit"
       width="573"
       height="182"
       viewBox="0 0 573 182"
