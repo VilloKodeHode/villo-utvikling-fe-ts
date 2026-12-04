@@ -191,24 +191,31 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           </section>
         )}
 
-        {item.testimonial?.quote && (
+        {/* The quote, or "coming soon" while waiting for the client's text */}
+        {(item.testimonial?.quote || item.testimonial?.comingSoon) && (
           <section className="grid gap-4">
             <ThemedH3
               as="h2"
               className="font-bold">
               {content.testimonialTitle}
             </ThemedH3>
-            <figure className="grid gap-4 p-6 rounded-lg sm:p-10 glass-morphism-panel">
-              <blockquote>
-                <ThemedPLarge className="italic">
-                  {item.testimonial.quote}
-                </ThemedPLarge>
-              </blockquote>
-              <figcaption className="text-light-obsidian dark:text-dark-ice">
-                <span className="font-bold">{item.testimonial.person}</span>,{" "}
-                {item.testimonial.personTitle}
-              </figcaption>
-            </figure>
+            {item.testimonial.quote ? (
+              <figure className="grid gap-4 p-6 rounded-lg sm:p-10 glass-morphism-panel">
+                <blockquote>
+                  <ThemedPLarge className="italic">
+                    {item.testimonial.quote}
+                  </ThemedPLarge>
+                </blockquote>
+                <figcaption className="text-light-obsidian dark:text-dark-ice">
+                  <span className="font-bold">{item.testimonial.person}</span>,{" "}
+                  {item.testimonial.personTitle}
+                </figcaption>
+              </figure>
+            ) : (
+              <ThemedP className="p-6 italic rounded-lg sm:p-10 glass-morphism-panel">
+                {content.testimonialComingSoon}
+              </ThemedP>
+            )}
           </section>
         )}
       </article>

@@ -1074,9 +1074,10 @@
     "builtTitle": "What I built",
     "resultTitle": "The result",
     "testimonialTitle": "What the client says",
+    "testimonialComingSoon": "Coming soon.",
     "items": {
       "bavakt": {
-        "_todo": "TODO(Joakim): The challenge, result and quote from Bavakt are missing. The sections are shown once the fields are filled in.",
+        "_todo": "TODO(Joakim): The quote from Bavakt is on its way. Put the text in testimonial.quote and the name in testimonial.person, and remove comingSoon.",
         "metadata": {
           "title": "Bavakt AS: website and service form",
           "description": "How Villo Utvikling built a new website and a service request form for Bavakt AS, a pool service company in Sandefjord, Norway."
@@ -1090,7 +1091,7 @@
         "delivered": "Website and service form",
         "tech": "Next.js and Sanity",
         "url": "https://www.bavakt.no/",
-        "problem": "",
+        "problem": "Bavakt needed a website that clearly shows what they do. A few months after the website was finished, they came back with a new request: a service form that makes it easy for new customers to get in touch, and that brings Bavakt more requests.",
         "solution": "A website that shows the services clearly, and a service form that asks for what Bavakt needs to answer a request.",
         "built": [
           "Website with services, about us, a gallery, contact details and opening hours",
@@ -1099,8 +1100,9 @@
           "Sanity as the CMS, so Bavakt can update content such as the photo gallery themselves",
           "Mobile-friendly"
         ],
-        "result": "",
+        "result": "The website is live at bavakt.no. Customers can send a service request whenever it suits them, and Bavakt knows what the job is about before they reply. Bavakt has received more requests, which has led to more paid jobs. They can update the image gallery and other content themselves in Sanity, without going through me.",
         "testimonial": {
+          "comingSoon": true,
           "quote": "",
           "person": "",
           "personTitle": "Bavakt AS"

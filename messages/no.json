@@ -1070,9 +1070,10 @@
     "builtTitle": "Dette laget jeg",
     "resultTitle": "Resultatet",
     "testimonialTitle": "Hva kunden sier",
+    "testimonialComingSoon": "Kommer snart.",
     "items": {
       "bavakt": {
-        "_todo": "TODO(Joakim): Utfordring, resultat og sitat fra Bavakt mangler. Seksjonene vises først når feltene er fylt ut.",
+        "_todo": "TODO(Joakim): Sitatet fra Bavakt kommer. Legg teksten i testimonial.quote og navnet i testimonial.person, og fjern comingSoon.",
         "metadata": {
           "title": "Bavakt AS: nettside og serviceskjema",
           "description": "Slik laget Villo Utvikling ny nettside og et serviceskjema for Bavakt AS, som driver bassengservice i Sandefjord."
@@ -1086,7 +1087,7 @@
         "delivered": "Nettside og serviceskjema",
         "tech": "Next.js og Sanity",
         "url": "https://www.bavakt.no/",
-        "problem": "",
+        "problem": "Bavakt trengte en nettside som viser tydelig hva de gjør. Noen måneder etter at nettsiden var ferdig, kom de tilbake med et nytt ønske: et serviceskjema som gjør det enkelt for nye kunder å ta kontakt, og som gir Bavakt flere henvendelser.",
         "solution": "En nettside som viser tjenestene tydelig, og et serviceskjema som spør om det Bavakt trenger for å svare på en henvendelse.",
         "built": [
           "Nettside med tjenester, om oss, galleri, kontaktinformasjon og åpningstider",
@@ -1095,8 +1096,9 @@
           "Sanity som CMS, så Bavakt kan oppdatere innhold som bildegalleriet selv",
           "Tilpasset mobil"
         ],
-        "result": "",
+        "result": "Nettsiden er i drift på bavakt.no. Kundene kan sende en servicehenvendelse når det passer dem, og Bavakt vet hva saken gjelder før de svarer. Bavakt har fått flere henvendelser, og det har gitt flere betalte oppdrag. Bildegalleriet og annet innhold kan de oppdatere selv i Sanity, uten å gå via meg.",
         "testimonial": {
+          "comingSoon": true,
           "quote": "",
           "person": "",
           "personTitle": "Bavakt AS"
